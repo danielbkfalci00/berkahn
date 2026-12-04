@@ -236,6 +236,30 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
     return next;
   }
 
+  // Ctrl+Z: cada ação do quadro empilha a função que a desfaz.
+  const undoStackRef = useRef<Array<{ label: string; run: () => void }>>([]);
+  const undoingRef = useRef(false);
+  function pushUndo(label: string, run: () => void) {
+    if (undoingRef.current) return;
+    undoStackRef.current = [...undoStackRef.current.slice(-19), { label, run }];
+  }
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (!(event.ctrlKey || event.metaKey) || event.shiftKey || event.key.toLowerCase() !== "z") return;
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("input, textarea, select, [contenteditable='true']")) return;
+      const last = undoStackRef.current.at(-1);
+      if (!last) return;
+      event.preventDefault();
+      undoStackRef.current = undoStackRef.current.slice(0, -1);
+      undoingRef.current = true;
+      try { last.run(); } finally { undoingRef.current = false; }
+      setSuccess(`Desfeito: ${last.label}.`);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
   function commitStatus(id: string, status: LeadStatus, reason?: string) {
     if (statusMutationRef.current) return;
     const previous = stageLeads?.find((lead) => lead.id === id)
@@ -262,6 +286,8 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
         const result = await updateLeadStatus(id, status, reason);
         if (!result.ok) throw new Error(result.error || "Não foi possível alterar a etapa.");
         setStatusResult({ leadId: id, message: `Etapa de “${previous.nome}” atualizada.`, failed: false });
+        // Voltar para "Perdido" exigiria o motivo de novo; esse caso não entra na pilha.
+        if (previous.status !== "desqualificado") pushUndo(`etapa de “${previous.nome}”`, () => commitStatus(id, previous.status));
         router.refresh();
       } catch (error) {
         // Server refreshes replace these rows without the optimistic token.
@@ -312,6 +338,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
           resumoStatus: next.resumo_status || "",
         });
       if (!result.ok) throw new Error(result.error || "Não foi possível salvar.");
+      pushUndo(`edição de “${previous.nome}”`, () => { void saveOperations(id, rollback); });
       router.refresh();
       return true;
     } catch (failure) {
@@ -329,6 +356,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
     try {
       const result = await setLeadNextAction(id, iso ?? undefined);
       if (!result.ok) throw new Error(result.error || "Não foi possível salvar a próxima ação.");
+      pushUndo(`lembrete de “${previous.nome}”`, () => { void saveNextAction(id, previous.proxima_acao_em); });
       router.refresh();
       return true;
     } catch (failure) {
