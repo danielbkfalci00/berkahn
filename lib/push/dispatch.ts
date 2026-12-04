@@ -88,7 +88,7 @@ export async function dispatchLeadPushNotifications(options: { budgetMs?: number
     const overdue = notification.tipo === "proxima_acao_vencida";
     const feedback = notification.tipo === "novo_feedback";
     const resolved = !feedback && (!lead || Boolean(lead.arquivado_em || lead.anonimizado_em)
-      || (overdue && (["convertido", "desqualificado"].includes(lead.status) || !lead.proxima_acao_em || Date.parse(lead.proxima_acao_em) >= Date.now())));
+      || (overdue && (["convertido", "berkahn_obra", "desqualificado"].includes(lead.status) || !lead.proxima_acao_em || Date.parse(lead.proxima_acao_em) >= Date.now())));
     if (resolved) {
       const { error } = await supabase.from("lead_notification_outbox").update({ estado: "skipped_resolved", atualizado_em: new Date().toISOString(), ultimo_erro: null }).eq("id", notification.id);
       if (error) throw new Error(`push resolved: ${error.message}`);

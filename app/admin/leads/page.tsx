@@ -9,13 +9,13 @@ export const dynamic = "force-dynamic";
 const PAGE_SIZE = 25;
 const LOCAL_STAGE_LIMIT = 200;
 // Estados que encerram o funil: ação vencida neles não é pendência, igual ao push (028).
-const CLOSED_STATUSES = "(convertido,desqualificado)";
+const CLOSED_STATUSES = "(convertido,berkahn_obra,desqualificado)";
 // Qualificado pelo estado atual: qualificado_em nunca é limpo pela RPC (024), então
 // contar pelo carimbo somaria leads que depois foram desqualificados ou voltaram atrás.
-const QUALIFIED_STATUSES: LeadStatus[] = ["qualificado", "proposta_enviada", "proposta_execucao", "on_hold_projeto", "convertido"];
-// A fila não precisa transportar mensagem, atribuição, UTM ou histórico de cada
-// lead. Esses campos continuam disponíveis na rota de detalhe.
-const LEAD_COLUMNS = "id,nome,email,telefone,tipo_captacao,status,prioridade,resumo_status,tags,proxima_acao_em,visualizado_em,lead_responsaveis(id,nome),lead_artifacts(count)";
+const QUALIFIED_STATUSES: LeadStatus[] = ["qualificado", "proposta_enviada", "proposta_execucao", "on_hold_projeto", "convertido", "berkahn_obra"];
+// A fila leva a mensagem (capa do card) e o último contato, mas não atribuição,
+// UTM ou histórico. Esses campos continuam disponíveis na rota de detalhe.
+const LEAD_COLUMNS = "id,nome,email,telefone,tipo_captacao,status,prioridade,mensagem,resumo_status,tags,proxima_acao_em,ultimo_contato_em,visualizado_em,lead_responsaveis(id,nome),lead_artifacts(count)";
 
 function toLeadListItem(row: unknown): LeadListItem {
   const raw = row as Omit<LeadListItem, "responsavel" | "artifact_count"> & {
@@ -129,7 +129,7 @@ export default async function LeadsPage({ searchParams }: PageProps) {
   if (responsiblesResult.error) throw new Error(`Falha ao carregar responsáveis: ${responsiblesResult.error.message}`);
 
   const allStageLeads = localStageEnabled ? (data ?? []).map(toLeadListItem) : null;
-  const matchedStageLeads = allStageLeads?.filter((lead) => params.status ? lead.status === params.status : params.situacao === "todos" || !["convertido", "desqualificado"].includes(lead.status));
+  const matchedStageLeads = allStageLeads?.filter((lead) => params.status ? lead.status === params.status : params.situacao === "todos" || !["convertido", "berkahn_obra", "desqualificado"].includes(lead.status));
   const total = matchedStageLeads?.length ?? count ?? 0;
   if (matchedStageLeads && page > Math.max(1, Math.ceil(total / PAGE_SIZE))) {
     const next = new URLSearchParams(Object.entries(params).filter((entry): entry is [string, string] => typeof entry[1] === "string"));
