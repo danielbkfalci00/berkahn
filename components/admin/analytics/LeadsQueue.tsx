@@ -259,7 +259,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  });
+  }, []);
 
   function commitStatus(id: string, status: LeadStatus, reason?: string) {
     if (statusMutationRef.current) return;
