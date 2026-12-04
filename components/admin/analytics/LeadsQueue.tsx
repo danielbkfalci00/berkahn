@@ -244,6 +244,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
     undoStackRef.current = [...undoStackRef.current.slice(-19), { label, run }];
   }
   useEffect(() => {
+    if (typeof window === "undefined") return;
     function onKey(event: KeyboardEvent) {
       if (!(event.ctrlKey || event.metaKey) || event.shiftKey || event.key.toLowerCase() !== "z") return;
       const target = event.target as HTMLElement | null;
