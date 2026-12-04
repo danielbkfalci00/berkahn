@@ -249,6 +249,7 @@ export type LeadStatus =
   | "proposta_execucao"
   | "on_hold_projeto"
   | "convertido"
+  | "berkahn_obra"
   | "desqualificado";
 
 export type AdminRole = "owner" | "comercial" | "conteudo" | "viewer";

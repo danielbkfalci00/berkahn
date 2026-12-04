@@ -235,7 +235,7 @@ export async function registerLeadAttendance(id: string, input: { nota: string; 
   if (!input.nota.trim()) return { ok: false, error: "Registre o resultado do atendimento." };
   const admin = await requireCommercialAdmin();
   if (!admin) return { ok: false, error: "Não autorizado." };
-  const terminal = input.status === "convertido" || input.status === "desqualificado";
+  const terminal = input.status === "convertido" || input.status === "berkahn_obra" || input.status === "desqualificado";
   const { error } = await admin.supabase.rpc("register_lead_attendance", {
     p_id: id, p_nota: input.nota.trim(), p_status: input.status,
     p_proxima_acao_em: terminal ? null : input.proximaAcaoEm || null,

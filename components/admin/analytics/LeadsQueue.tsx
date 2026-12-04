@@ -7,7 +7,7 @@ import * as DialogPrimitive from "@radix-ui/react-dialog";
 import {
   Archive, ChevronLeft, ChevronRight, Clock3, ExternalLink,
   FileText, FolderOpen, GripVertical, LayoutList, Link2, Mail, MessageCircle,
-  Phone, Plus, RefreshCw, SlidersHorizontal, Trash2, Upload, UserRound, X,
+  ChevronDown, Phone, Plus, RefreshCw, SlidersHorizontal, Trash2, Upload, UserRound, X,
 } from "lucide-react";
 import {
   DndContext, KeyboardSensor, PointerSensor, closestCenter, useDraggable,
@@ -38,7 +38,7 @@ import {
   type ManualLeadInput,
   type LeadPreviewDetails,
 } from "@/app/admin/leads/actions";
-import { InlineSummary, LeadContactEditor, PrioritySelect, ResponsibleSelect, TagEditor, TAG_SUGGESTIONS_ID } from "@/components/admin/analytics/LeadEditors";
+import { FollowUpPicker, InlineSummary, LastContactChip, LeadContactEditor, PrioritySelect, ResponsibleSelect, TagEditor, TAG_SUGGESTIONS_ID } from "@/components/admin/analytics/LeadEditors";
 import { createClient } from "@/lib/supabase/client";
 import { normalizeLeadPhone } from "@/lib/contact";
 import { commercialHref, leadHref, leadsReturnTo } from "@/lib/admin/return-to";
@@ -53,10 +53,15 @@ const STATUS: Array<{ value: LeadStatus; label: string }> = [
   { value: "qualificado", label: "Estimativa" },
   { value: "proposta_enviada", label: "Proposta Projeto" },
   { value: "proposta_execucao", label: "Proposta Execução" },
-  { value: "on_hold_projeto", label: "On Hold (Desenvolvimento Projeto)" },
-  { value: "convertido", label: "Convertido" },
+  { value: "on_hold_projeto", label: "On hold · projeto" },
+  { value: "convertido", label: "Berkahn Projetos" },
+  { value: "berkahn_obra", label: "Berkahn Obra" },
   { value: "desqualificado", label: "Perdido" },
 ];
+
+// Estados que encerram o funil: sem próxima ação nem lembrete (mesma regra da RPC e do push).
+const CLOSED: LeadStatus[] = ["convertido", "berkahn_obra", "desqualificado"];
+const isClosed = (status: LeadStatus) => CLOSED.includes(status);
 
 const INPUT_CLASS = "min-h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-neutral-900 outline-none focus:border-neutral-900 focus:ring-2 focus:ring-neutral-200";
 
@@ -108,7 +113,8 @@ export interface LeadKpis {
 export type LeadListItem = Pick<
   AnalyticsLead,
   "id" | "nome" | "email" | "telefone" | "status" | "prioridade" |
-  "responsavel" | "resumo_status" | "tags" | "artifact_count" | "visualizado_em" | "proxima_acao_em"
+  "responsavel" | "resumo_status" | "tags" | "artifact_count" | "visualizado_em" | "proxima_acao_em" |
+  "mensagem" | "ultimo_contato_em"
 > & { tipo_captacao: "contato" | "material" };
 
 interface LeadsQueueProps {
@@ -332,6 +338,25 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
     }
   }
 
+  // "Falei com o lead hoje": registra o contato (atualiza ultimo_contato_em) e
+  // já deixa a próxima retomada marcada, numa única RPC.
+  async function logContact(id: string, nextIso: string | null): Promise<boolean> {
+    const previous = findLead(id);
+    if (!previous) return false;
+    setError(null);
+    patchEverywhere(id, { ultimo_contato_em: new Date().toISOString(), proxima_acao_em: nextIso });
+    try {
+      const result = await registerLeadAttendance(id, { nota: "Contato registrado pelo CRM.", status: previous.status, proximaAcaoEm: nextIso ?? undefined });
+      if (!result.ok) throw new Error(result.error || "Não foi possível registrar o contato.");
+      router.refresh();
+      return true;
+    } catch (failure) {
+      patchEverywhere(id, { ultimo_contato_em: previous.ultimo_contato_em, proxima_acao_em: previous.proxima_acao_em });
+      setError(failure instanceof Error ? failure.message : "Falha de conexão.");
+      return false;
+    }
+  }
+
   function submitManual(event: React.FormEvent) {
     event.preventDefault();
     setError(null);
@@ -381,7 +406,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
     [...searchParams.keys()].every((key) => key === "view" || key === "status" || key === "page" || key === "situacao");
   const localPage = Math.max(1, Number.parseInt(searchParams.get("page") || "1", 10) || 1);
   const stageMatches = localStageMode
-    ? stageLeads.filter((lead) => searchParams.get("status") ? lead.status === searchParams.get("status") : searchParams.get("situacao") === "todos" || !["convertido", "desqualificado"].includes(lead.status))
+    ? stageLeads.filter((lead) => searchParams.get("status") ? lead.status === searchParams.get("status") : searchParams.get("situacao") === "todos" || !isClosed(lead.status))
     : null;
   const visibleLeads = stageMatches?.slice((localPage - 1) * 25, localPage * 25) ?? leads;
   const visibleTotal = stageMatches?.length ?? total;
@@ -459,6 +484,10 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
       <div className="flex items-center gap-1 border-b border-neutral-200" aria-label="Visualização dos leads">
         <ViewTab href={withView(searchParams, "inbox")} active={view === "inbox"}><LayoutList className="h-4 w-4" /> Inbox</ViewTab>
         <ViewTab href={withView(searchParams, "kanban")} active={view === "kanban"}><GripVertical className="h-4 w-4" /> Kanban</ViewTab>
+        <button ref={filtersToggleRef} type="button" aria-expanded={filtersOpen} aria-controls="lead-filters" onClick={() => setFiltersOpen((value) => !value)} className={`ml-auto mb-1 inline-flex min-h-9 items-center gap-2 rounded-full px-3 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-neutral-900 ${filtersOpen || activeFilterCount > 0 ? "bg-neutral-900 text-white hover:bg-neutral-700" : "text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900"}`}>
+          <SlidersHorizontal className="h-4 w-4" aria-hidden /> Filtros{activeFilterCount > 0 && <span className="rounded-full bg-white/20 px-1.5 text-xs tabular-nums">{activeFilterCount}</span>}
+          <ChevronDown className={`hidden h-3.5 w-3.5 transition-transform md:block ${filtersOpen ? "rotate-180" : ""}`} aria-hidden />
+        </button>
       </div>
 
       {view === "inbox" && <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 md:hidden" aria-label="Filtrar por etapa">
@@ -513,10 +542,8 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
       {success && <p role="status" className="rounded-md border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-800">{success}</p>}
       {statusResult && <p role={statusResult.failed ? "alert" : "status"} className={`rounded-md border px-3 py-2 text-sm ${statusResult.failed ? "border-red-200 bg-red-50 text-red-700" : "border-emerald-200 bg-emerald-50 text-emerald-800"}`}>{statusResult.message}</p>}
 
-      <button ref={filtersToggleRef} type="button" aria-expanded={filtersOpen} aria-controls="lead-filters" onClick={() => setFiltersOpen((value) => !value)} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-neutral-300 bg-white px-4 text-sm font-medium md:hidden"><SlidersHorizontal className="h-4 w-4" /> Filtros{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}</button>
-
       {filtersOpen && <div aria-hidden="true" onClick={closeFilters} className="fixed inset-0 z-40 bg-neutral-950/30 md:hidden" />}
-      <form key={currentQuery} ref={filterPanelRef} onSubmit={applyFilters} id="lead-filters" role={filtersOpen ? "dialog" : undefined} aria-modal={filtersOpen ? true : undefined} aria-label={filtersOpen ? "Filtrar leads" : undefined} className={`${filtersOpen ? "grid" : "hidden"} fixed inset-x-3 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-50 max-h-[70vh] gap-3 overflow-y-auto rounded-lg border border-neutral-200 bg-white p-4 shadow-2xl md:static md:grid md:max-h-none md:grid-cols-2 md:shadow-none lg:grid-cols-4 xl:grid-cols-5`}>
+      <form key={currentQuery} ref={filterPanelRef} onSubmit={applyFilters} id="lead-filters" role={filtersOpen ? "dialog" : undefined} aria-modal={filtersOpen ? true : undefined} aria-label={filtersOpen ? "Filtrar leads" : undefined} className={`${filtersOpen ? "grid" : "hidden"} fixed inset-x-3 bottom-[calc(5rem+env(safe-area-inset-bottom))] z-50 max-h-[70vh] gap-3 overflow-y-auto rounded-lg border border-neutral-200 bg-white p-4 shadow-2xl md:static md:max-h-none md:grid-cols-2 md:bg-neutral-50/60 md:shadow-none lg:grid-cols-4 xl:grid-cols-5`}>
         <div className="flex items-center justify-between md:hidden"><p className="text-sm font-semibold text-neutral-900">Filtros</p><button type="button" onClick={closeFilters} aria-label="Fechar filtros" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md text-neutral-500 hover:text-neutral-900"><X className="h-5 w-5" /></button></div>
         <input type="hidden" name="view" value={view} />
         {searchParams.get("meus") === "1" && <input type="hidden" name="meus" value="1" />}
@@ -533,8 +560,8 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
         <label className="flex items-center gap-2 text-xs text-neutral-600"><input type="checkbox" name="semResponsavel" value="1" defaultChecked={searchParams.get("semResponsavel") === "1"} /> Sem responsável</label>
         <label className="flex items-center gap-2 text-xs text-neutral-600"><input type="checkbox" name="semAcao" value="1" defaultChecked={searchParams.get("semAcao") === "1"} /> Sem próxima ação</label>
         <label className="flex items-center gap-2 text-xs text-neutral-600"><input type="checkbox" name="arquivados" value="1" defaultChecked={searchParams.get("arquivados") === "1"} /> Arquivados</label>
-        <button className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-neutral-300 text-sm font-medium hover:bg-neutral-50"><RefreshCw className="h-4 w-4" /> Aplicar</button>
-        <Link href={`?view=${view}`} className="inline-flex min-h-11 items-center justify-center text-sm text-neutral-600 underline-offset-4 hover:underline">Limpar filtros</Link>
+        <button className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-neutral-900 text-sm font-medium text-white hover:bg-neutral-700"><RefreshCw className="h-4 w-4" /> Aplicar</button>
+        <Link href={`?view=${view}`} onClick={() => setFiltersOpen(false)} className="inline-flex min-h-11 items-center justify-center text-sm text-neutral-600 underline-offset-4 hover:underline">Limpar filtros</Link>
       </form>
 
       <datalist id={TAG_SUGGESTIONS_ID}>{tagSuggestions.map((tag) => <option key={tag} value={tag} />)}</datalist>
@@ -542,7 +569,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
         <>
           {total > leads.length && <p className="rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-900">Esta página do Kanban mostra {leads.length} de {total} leads, por próxima ação e prioridade. Use a paginação para ver os demais.</p>}
           <p className="text-xs text-neutral-500 md:hidden">Deslize para ver as etapas. Toque no card para abrir a prévia.</p>
-          <LeadKanban leads={leads} pendingLeadId={pendingLeadId} responsibles={responsibles} onStatusChange={changeStatus} onSaveOperations={saveOperations} onOpen={openLead} />
+          <LeadKanban leads={leads} pendingLeadId={pendingLeadId} onStatusChange={changeStatus} onSaveOperations={saveOperations} onSaveNextAction={saveNextAction} onLogContact={logContact} onOpen={openLead} />
         </>
       ) : (
         <LeadInbox leads={visibleLeads} pendingLeadId={pendingLeadId} onStatusChange={changeStatus} onOpen={openLead} />
@@ -560,6 +587,7 @@ export function LeadsQueue({ initialLeads, allStageLeads, total, page, pageCount
         responsibles={responsibles}
         onSaveOperations={saveOperations}
         onSaveNextAction={saveNextAction}
+        onLogContact={logContact}
         onContactSaved={(id, patch) => { patchEverywhere(id, patch); router.refresh(); }}
         pending={pendingLeadId !== null}
         savingStatus={pendingLeadId === activeLead?.id}
@@ -624,7 +652,7 @@ function priorityMeta(priority: LeadPriority) {
   return { label: "Normal", className: "border-neutral-200 bg-neutral-50 text-neutral-600" };
 }
 
-function LeadQuickView({ lead, preview, onClose, onRestoreFocus, onStatusChange, responsibles, onSaveOperations, onSaveNextAction, onContactSaved, pending, savingStatus, error, success }: {
+function LeadQuickView({ lead, preview, onClose, onRestoreFocus, onStatusChange, responsibles, onSaveOperations, onSaveNextAction, onLogContact, onContactSaved, pending, savingStatus, error, success }: {
   lead: LeadListItem | null;
   preview: { id: string; status: "loading" } |
     { id: string; status: "ok"; data: LeadPreviewDetails } |
@@ -635,6 +663,7 @@ function LeadQuickView({ lead, preview, onClose, onRestoreFocus, onStatusChange,
   responsibles: LeadResponsible[];
   onSaveOperations: SaveOperations;
   onSaveNextAction: (id: string, iso: string | null) => Promise<boolean>;
+  onLogContact: (id: string, nextIso: string | null) => Promise<boolean>;
   onContactSaved: (id: string, patch: { nome: string; email: string | null; telefone: string | null }) => void;
   pending: boolean;
   savingStatus: boolean;
@@ -694,15 +723,16 @@ function LeadQuickView({ lead, preview, onClose, onRestoreFocus, onStatusChange,
           </div>
         </header>
         <div className="min-h-0 flex-1 space-y-6 overflow-y-auto px-5 py-5">
+          {lead.mensagem && <blockquote className="rounded-lg bg-neutral-50 px-4 py-3 text-sm leading-relaxed text-neutral-800"><p className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-neutral-400">Mensagem do lead</p><p className="whitespace-pre-wrap break-words">{lead.mensagem}</p></blockquote>}
+          {!isClosed(lead.status) && <section className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-neutral-200 px-3 py-2.5" aria-label="Contato e retomada">
+            <div className="min-w-0"><p className="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Último contato</p><LastContactChip size="md" value={lead.ultimo_contato_em} label={`Último contato com ${lead.nome}`} onLogContact={(iso) => void onLogContact(lead.id, iso)} /></div>
+            <div className="text-right"><p className="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Retomar</p><FollowUpPicker size="md" value={lead.proxima_acao_em} label={`Retomar contato com ${lead.nome}`} onChange={(iso) => void onSaveNextAction(lead.id, iso)} /></div>
+          </section>}
           <section className="space-y-3 border-b border-neutral-200 pb-5" aria-label="Edição rápida">
             <div className="grid grid-cols-2 gap-3">
               <label className="col-span-2 space-y-1 text-xs font-medium text-neutral-600"><span>Etapa</span><select value={lead.status} onChange={(event) => onStatusChange(lead.id, event.target.value as LeadStatus)} disabled={pending} className={INPUT_CLASS}>{STATUS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}</select></label>
               <label className="space-y-1 text-xs font-medium text-neutral-600"><span>Urgência</span><span className="block"><PrioritySelect size="md" value={lead.prioridade} label={`Urgência de ${lead.nome}`} onChange={(prioridade) => void onSaveOperations(lead.id, { prioridade })} /></span></label>
               <label className="space-y-1 text-xs font-medium text-neutral-600"><span>Responsável</span><ResponsibleSelect size="md" value={lead.responsavel?.id ?? null} responsibles={responsibles} label={`Responsável por ${lead.nome}`} onChange={(responsavel) => void onSaveOperations(lead.id, { responsavel })} /></label>
-              <label className="col-span-2 space-y-1 text-xs font-medium text-neutral-600"><span>Próxima ação</span><input key={`${lead.id}-${lead.proxima_acao_em}`} type="datetime-local" defaultValue={isoToLocalInput(lead.proxima_acao_em)} onBlur={(event) => {
-                const iso = localInputToIso(event.currentTarget.value) ?? null;
-                if (iso !== (lead.proxima_acao_em ? new Date(lead.proxima_acao_em).toISOString() : null)) void onSaveNextAction(lead.id, iso);
-              }} className={INPUT_CLASS} /></label>
             </div>
             <div className="space-y-1"><p className="text-xs font-medium text-neutral-600">Descrição</p><InlineSummary value={lead.resumo_status} label={`Descrição de ${lead.nome}`} rows={4} onSave={(resumo_status) => onSaveOperations(lead.id, { resumo_status })} className="border-neutral-300 bg-white text-sm" /></div>
             <div className="space-y-1"><p className="text-xs font-medium text-neutral-600">Tags</p><TagEditor tags={lead.tags ?? []} label={`Tags de ${lead.nome}`} onChange={(tags) => void onSaveOperations(lead.id, { tags })} /></div>
@@ -728,7 +758,7 @@ function LeadQuickView({ lead, preview, onClose, onRestoreFocus, onStatusChange,
                 <div><dt className="text-neutral-500">Recebido</dt><dd className="mt-0.5 text-neutral-900">{LEAD_DATE_SHORT.format(new Date(details.criado_em))}</dd></div>
                 <div><dt className="text-neutral-500">Canal</dt><dd className="mt-0.5 text-neutral-900">{details.canal}</dd></div>
               </dl>
-              {details.mensagem && <div><p className="text-xs text-neutral-500">Mensagem</p><p className="mt-1 whitespace-pre-wrap break-words text-sm leading-relaxed text-neutral-800">{details.mensagem}</p></div>}
+              {details.mensagem && !lead.mensagem && <div><p className="text-xs text-neutral-500">Mensagem</p><p className="mt-1 whitespace-pre-wrap break-words text-sm leading-relaxed text-neutral-800">{details.mensagem}</p></div>}
               {details.pagina_origem && <p className="break-all text-xs text-neutral-500">Origem: {details.pagina_origem}</p>}
             </>}
           </section>
@@ -750,7 +780,7 @@ function LeadInbox({ leads, pendingLeadId, onStatusChange, onOpen }: { leads: Le
     {leads.length === 0 ? <p className="px-4 py-10 text-center text-sm text-neutral-500">Nenhum lead corresponde aos filtros.</p> : leads.map((lead) => {
       const priority = priorityMeta(lead.prioridade);
       // Mesma regra do filtro e do push (028): lead encerrado não tem ação vencida.
-      const overdue = Boolean(lead.proxima_acao_em && new Date(lead.proxima_acao_em) < new Date() && lead.status !== "convertido" && lead.status !== "desqualificado");
+      const overdue = Boolean(lead.proxima_acao_em && new Date(lead.proxima_acao_em) < new Date() && !isClosed(lead.status));
       return <article key={lead.id} className="relative grid gap-3 border-b py-4 pl-4 pr-10 text-sm transition-colors last:border-0 hover:bg-neutral-50 focus-within:bg-neutral-50 lg:grid-cols-[1fr_1.4fr_.75fr_.85fr_.8fr_.25fr] lg:items-center lg:pr-4">
         <Link href={leadHref(lead.id, `/admin/leads?${params.toString()}`)} prefetch={false} onClick={(event) => {
           if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
@@ -779,9 +809,10 @@ function LeadInbox({ leads, pendingLeadId, onStatusChange, onOpen }: { leads: Le
 
 type KanbanProps = {
   pendingLeadId: string | null;
-  responsibles: LeadResponsible[];
   onStatusChange: (id: string, status: LeadStatus) => void;
   onSaveOperations: SaveOperations;
+  onSaveNextAction: (id: string, iso: string | null) => Promise<boolean>;
+  onLogContact: (id: string, nextIso: string | null) => Promise<boolean>;
   onOpen: (lead: LeadListItem, trigger: HTMLElement) => void;
 };
 
@@ -798,6 +829,8 @@ function LeadKanban({ leads, ...rest }: KanbanProps & { leads: LeadListItem[] })
   const panRef = useRef<{ x: number; left: number; id: number } | null>(null);
   function startPan(event: React.PointerEvent<HTMLDivElement>) {
     if (event.pointerType !== "mouse" || event.button !== 0) return;
+    // Menus em portal (retomada, último contato) propagam eventos pela árvore React.
+    if (!event.currentTarget.contains(event.target as Node)) return;
     if ((event.target as Element).closest(PAN_IGNORE_SELECTOR)) return;
     event.preventDefault();
     event.currentTarget.setPointerCapture(event.pointerId);
@@ -812,24 +845,53 @@ function LeadKanban({ leads, ...rest }: KanbanProps & { leads: LeadListItem[] })
     panRef.current = null;
     if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
   }
-  return <div onPointerDown={startPan} onPointerMove={movePan} onPointerUp={endPan} onPointerCancel={endPan} className="-mx-4 overflow-x-auto overscroll-x-contain px-4 pb-2 snap-x snap-mandatory md:mx-0 md:cursor-grab md:px-0 md:snap-none md:active:cursor-grabbing" aria-label="Kanban de leads">
+  // O quadro tem rolagem própria nos dois eixos: assim o cabeçalho de cada raia
+  // fica preso no topo enquanto se desce pelos cards (sticky precisa do mesmo
+  // contêiner de rolagem; com overflow-x só no quadro, ele não grudaria na página).
+  return <div onPointerDown={startPan} onPointerMove={movePan} onPointerUp={endPan} onPointerCancel={endPan} className="-mx-4 max-h-[calc(100dvh-9rem)] overflow-auto overscroll-contain px-4 pb-2 snap-x snap-mandatory md:mx-0 md:cursor-grab md:px-0 md:snap-none md:active:cursor-grabbing" aria-label="Kanban de leads">
     <DndContext id="leads-kanban" sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
-      <div className="flex gap-3">
+      <div className="flex items-start gap-3">
         {STATUS.map((status) => <KanbanColumn key={status.value} status={status} leads={leads.filter((lead) => lead.status === status.value)} {...rest} />)}
       </div>
     </DndContext>
   </div>;
 }
 
+const COLUMN_ACCENT: Partial<Record<LeadStatus, string>> = {
+  novo: "bg-blue-500",
+  convertido: "bg-emerald-500",
+  berkahn_obra: "bg-emerald-700",
+  desqualificado: "bg-neutral-400",
+};
+
 function KanbanColumn({ status, leads, pendingLeadId, ...rest }: KanbanProps & { status: { value: LeadStatus; label: string }; leads: LeadListItem[] }) {
   const { setNodeRef, isOver } = useDroppable({ id: status.value });
-  return <section ref={setNodeRef} className={`w-[min(80vw,17rem)] shrink-0 snap-start min-h-[360px] rounded-lg border p-3 transition-colors ${isOver ? "border-neutral-900 bg-neutral-100" : "border-neutral-200 bg-neutral-50"}`}>
-    <div className="mb-3 flex items-center justify-between"><h2 className="text-xs font-semibold uppercase tracking-wider text-neutral-700">{status.label}</h2><span className="rounded-full bg-white px-2 py-0.5 text-xs text-neutral-500">{leads.length}</span></div>
-    <div className="space-y-2">{leads.map((lead) => <KanbanCard key={lead.id} lead={lead} disabled={pendingLeadId !== null} responsibles={rest.responsibles} onSaveOperations={rest.onSaveOperations} onOpen={rest.onOpen} />)}</div>
+  const due = leads.filter((lead) => !isClosed(lead.status) && followUpDue(lead.proxima_acao_em)).length;
+  return <section ref={setNodeRef} aria-label={status.label} className={`w-[min(80vw,17.5rem)] shrink-0 snap-start min-h-[360px] rounded-xl border transition-colors ${isOver ? "border-neutral-900 bg-neutral-100" : "border-neutral-200 bg-neutral-50"}`}>
+    <header className={`sticky top-0 z-30 flex items-center justify-between gap-2 rounded-t-xl border-b px-3 py-2.5 backdrop-blur ${isOver ? "border-neutral-300 bg-neutral-100/95" : "border-neutral-200/70 bg-neutral-50/95"}`}>
+      <h2 className="flex min-w-0 items-center gap-2 text-xs font-semibold uppercase tracking-wider text-neutral-700"><span aria-hidden className={`h-2 w-2 shrink-0 rounded-full ${COLUMN_ACCENT[status.value] ?? "bg-neutral-300"}`} /><span className="truncate">{status.label}</span></h2>
+      <span className="flex shrink-0 items-center gap-1.5">
+        {due > 0 && <span title={`${due} para retomar hoje ou atrasado${due === 1 ? "" : "s"}`} className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold text-amber-800"><Clock3 className="h-3 w-3" aria-hidden />{due}</span>}
+        <span className="rounded-full bg-white px-2 py-0.5 text-xs tabular-nums text-neutral-500">{leads.length}</span>
+      </span>
+    </header>
+    <div className="space-y-2 p-2.5">{leads.length === 0 ? <p className="py-8 text-center text-xs text-neutral-400">Arraste um card para cá</p> : leads.map((lead) => <KanbanCard key={lead.id} lead={lead} disabled={pendingLeadId !== null} {...rest} />)}</div>
   </section>;
 }
 
-function KanbanCard({ lead, disabled, responsibles, onSaveOperations, onOpen }: { lead: LeadListItem; disabled: boolean; responsibles: LeadResponsible[]; onSaveOperations: SaveOperations; onOpen: (lead: LeadListItem, trigger: HTMLElement) => void }) {
+function followUpDue(iso: string | null): boolean {
+  if (!iso) return false;
+  const end = new Date();
+  end.setHours(23, 59, 59, 999);
+  return Date.parse(iso) <= end.getTime();
+}
+
+const PRIORITY_DOT: Partial<Record<LeadPriority, { className: string; label: string }>> = {
+  urgente: { className: "bg-red-500", label: "Urgente" },
+  alta: { className: "bg-amber-500", label: "Prioridade alta" },
+};
+
+function KanbanCard({ lead, disabled, onSaveOperations, onSaveNextAction, onLogContact, onOpen }: Omit<KanbanProps, "pendingLeadId" | "onStatusChange"> & { lead: LeadListItem; disabled: boolean }) {
   const params = useSearchParams();
   const { attributes, listeners, setNodeRef, setActivatorNodeRef, transform, isDragging } = useDraggable({ id: lead.id, data: { status: lead.status }, disabled });
   // Soltar o card dispara um click no link de prévia; ignora esse click.
@@ -838,21 +900,30 @@ function KanbanCard({ lead, disabled, responsibles, onSaveOperations, onOpen }: 
     onDragEnd: (event) => { if (event.active.id === lead.id) droppedAtRef.current = Date.now(); },
     onDragCancel: (event) => { if (event.active.id === lead.id) droppedAtRef.current = Date.now(); },
   });
-  return <article ref={setNodeRef} onPointerDown={listeners?.onPointerDown as React.PointerEventHandler | undefined} style={{ transform: CSS.Translate.toString(transform) }} className={`group relative md:cursor-grab ${isDragging ? "md:cursor-grabbing" : ""} rounded-md border border-neutral-200 bg-white p-3 shadow-sm hover:border-neutral-400 focus-within:border-neutral-900 ${isDragging ? "z-20 opacity-70 shadow-lg" : ""}`}>
+  const priority = PRIORITY_DOT[lead.prioridade];
+  const closed = isClosed(lead.status);
+  return <article ref={setNodeRef} onPointerDown={listeners?.onPointerDown as React.PointerEventHandler | undefined} style={{ transform: CSS.Translate.toString(transform) }} className={`group relative md:cursor-grab ${isDragging ? "md:cursor-grabbing" : ""} rounded-lg border border-neutral-200 bg-white p-3 shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition-[border-color,box-shadow] hover:border-neutral-300 hover:shadow-md focus-within:border-neutral-900 ${isDragging ? "z-40 opacity-80 shadow-xl" : ""}`}>
     <Link href={leadHref(lead.id, `/admin/leads?${params.toString()}`)} prefetch={false} draggable={false} onClick={(event) => {
       if (Date.now() - droppedAtRef.current < 400) { event.preventDefault(); return; }
       if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
         event.preventDefault();
         onOpen(lead, event.currentTarget);
       }
-    }} aria-label={`Pré-visualizar ${lead.nome}`} className="absolute inset-0 z-10 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900" />
-    <div className="flex items-start justify-between gap-2"><span className="min-w-0 truncate pt-1 text-sm font-semibold text-neutral-900" title={lead.nome}>{lead.nome}</span><button type="button" aria-label={`Mover ${lead.nome}`} ref={setActivatorNodeRef} data-drag-handle onKeyDown={listeners?.onKeyDown as React.KeyboardEventHandler | undefined} className="relative z-20 hidden -mr-2 -mt-2 min-h-9 min-w-9 shrink-0 cursor-grab touch-none items-center justify-center rounded text-neutral-400 hover:bg-neutral-100 hover:text-neutral-700 md:inline-flex" {...attributes}><GripVertical className="h-4 w-4" /></button></div>
-    <div className="-mx-2"><InlineSummary compact value={lead.resumo_status} label={`Descrição de ${lead.nome}`} onSave={(resumo_status) => onSaveOperations(lead.id, { resumo_status })} /></div>
-    <div className="-mx-1.5"><TagEditor compact tags={lead.tags ?? []} label={`Tags de ${lead.nome}`} onChange={(tags) => void onSaveOperations(lead.id, { tags })} /></div>
-    <div className="mt-2 flex min-w-0 items-center gap-2 border-t border-neutral-100 pt-2">
-      <PrioritySelect value={lead.prioridade} label={`Urgência de ${lead.nome}`} onChange={(prioridade) => void onSaveOperations(lead.id, { prioridade })} />
-      <ResponsibleSelect value={lead.responsavel?.id ?? null} responsibles={responsibles} label={`Responsável por ${lead.nome}`} onChange={(responsavel) => void onSaveOperations(lead.id, { responsavel })} />
+    }} aria-label={`Pré-visualizar ${lead.nome}`} className="absolute inset-0 z-10 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900" />
+    <div className="flex items-start justify-between gap-2">
+      <span className="flex min-w-0 items-center gap-1.5 pt-0.5">
+        {!lead.visualizado_em && <span className="h-2 w-2 shrink-0 rounded-full bg-blue-600" title="Não visualizado" />}
+        {priority && <span className={`h-2 w-2 shrink-0 rounded-full ${priority.className}`} title={priority.label} aria-label={priority.label} />}
+        <span className="truncate text-sm font-semibold text-neutral-900" title={lead.nome}>{lead.nome}</span>
+      </span>
+      <button type="button" aria-label={`Mover ${lead.nome}`} ref={setActivatorNodeRef} data-drag-handle onKeyDown={listeners?.onKeyDown as React.KeyboardEventHandler | undefined} className="relative z-20 -mr-2 -mt-1.5 hidden min-h-8 min-w-8 shrink-0 cursor-grab touch-none items-center justify-center rounded text-neutral-300 opacity-0 transition-opacity hover:bg-neutral-100 hover:text-neutral-700 focus-visible:opacity-100 group-hover:opacity-100 md:inline-flex" {...attributes}><GripVertical className="h-4 w-4" /></button>
     </div>
+    {lead.mensagem && <p className="mt-1.5 line-clamp-3 whitespace-pre-line text-[13px] leading-snug text-neutral-700" title={lead.mensagem}>{lead.mensagem}</p>}
+    <div className={`-mx-2 ${lead.mensagem ? "mt-1" : "mt-0.5"} [&_button]:text-neutral-500`}><InlineSummary compact value={lead.resumo_status} label={`Descrição de ${lead.nome}`} onSave={(resumo_status) => onSaveOperations(lead.id, { resumo_status })} /></div>
+    {!closed && <div className="mt-2 flex min-w-0 items-center justify-between gap-2 border-t border-neutral-100 pt-2">
+      <LastContactChip value={lead.ultimo_contato_em} label={`Último contato com ${lead.nome}`} disabled={disabled} onLogContact={(iso) => void onLogContact(lead.id, iso)} />
+      <FollowUpPicker value={lead.proxima_acao_em} label={`Retomar contato com ${lead.nome}`} disabled={disabled} onChange={(iso) => void onSaveNextAction(lead.id, iso)} />
+    </div>}
   </article>;
 }
 
@@ -987,7 +1058,7 @@ export function LeadDetail({
   }
 
   const phoneDigits = normalizeLeadPhone(lead.telefone);
-  const terminal = status === "convertido" || status === "desqualificado";
+  const terminal = isClosed(status);
   const utmEntries = Object.entries(lead.utm || {}).filter(([, value]) => value);
   const backPath = leadsReturnTo(params.get("returnTo"));
   const detailHref = leadHref(lead.id, backPath);
@@ -998,7 +1069,7 @@ export function LeadDetail({
           <Link href={backPath} className="inline-flex min-h-11 items-center text-sm text-neutral-500 hover:text-neutral-900">← Voltar para leads</Link>
           <h1 className="mt-2 text-2xl font-semibold text-neutral-900">{lead.nome}</h1>
           <p className="text-sm text-neutral-500">Recebido em {LEAD_DATE_MEDIUM.format(new Date(lead.criado_em))} · {STATUS.find((item) => item.value === lead.status)?.label}</p>
-          <p className={`mt-3 inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm ${lead.proxima_acao_em && new Date(lead.proxima_acao_em) < new Date() && !["convertido", "desqualificado"].includes(lead.status) ? "bg-red-50 font-medium text-red-800" : "bg-neutral-100 text-neutral-700"}`}><Clock3 className="h-4 w-4" /> Próxima ação: {lead.proxima_acao_em ? LEAD_DATE_SHORT.format(new Date(lead.proxima_acao_em)) : "não agendada"}</p>
+          <p className={`mt-3 inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm ${lead.proxima_acao_em && new Date(lead.proxima_acao_em) < new Date() && !isClosed(lead.status) ? "bg-red-50 font-medium text-red-800" : "bg-neutral-100 text-neutral-700"}`}><Clock3 className="h-4 w-4" /> Próxima ação: {lead.proxima_acao_em ? LEAD_DATE_SHORT.format(new Date(lead.proxima_acao_em)) : "não agendada"}</p>
         </div>
         <div className="grid w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:flex-wrap">
           {phoneDigits && <a href={`tel:+${phoneDigits}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-neutral-300 bg-white px-3 text-sm font-medium"><Phone className="h-4 w-4" /> Ligar</a>}
@@ -1018,7 +1089,7 @@ export function LeadDetail({
               run(() => activityType === "agendamento" ? setLeadNextAction(lead.id, localInputToIso(nextAction)) : activityType === "nota" ? registerLeadActivity(lead.id, "nota", note) : registerLeadAttendance(lead.id, { nota: note, status, proximaAcaoEm: localInputToIso(nextAction), motivo: reason }), () => { setNote(""); setSavedAttendance(true); if (terminal) setNextAction(""); });
             }}>
               <fieldset disabled={isPending} className="space-y-3" onChange={() => setSavedAttendance(false)}>
-                <Field label="Tipo de registro"><select value={activityType} onChange={(event) => setActivityType(event.target.value as "nota" | "contato" | "agendamento")} className={INPUT_CLASS}><option value="contato">Contato realizado</option><option value="nota">Nota interna</option><option value="agendamento" disabled={["convertido", "desqualificado"].includes(lead.status)}>Agendar sem contato realizado</option></select></Field>
+                <Field label="Tipo de registro"><select value={activityType} onChange={(event) => setActivityType(event.target.value as "nota" | "contato" | "agendamento")} className={INPUT_CLASS}><option value="contato">Contato realizado</option><option value="nota">Nota interna</option><option value="agendamento" disabled={isClosed(lead.status)}>Agendar sem contato realizado</option></select></Field>
                 {activityType !== "agendamento" && <Field label={activityType === "contato" ? "Resultado do contato" : "Nota"}><textarea required maxLength={4000} value={note} onChange={(event) => setNote(event.target.value)} placeholder="O que ficou combinado?" className={`${INPUT_CLASS} min-h-24 py-2`} /></Field>}
                 {activityType === "contato" && <>
                   <Field label="Etapa após o contato"><select value={status} onChange={(event) => setStatus(event.target.value as LeadStatus)} className={INPUT_CLASS}>{STATUS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}</select></Field>

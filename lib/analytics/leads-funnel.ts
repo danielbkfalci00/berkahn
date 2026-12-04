@@ -94,7 +94,7 @@ function agrupar(
     if (!bruto) continue;
     const atual = mapa.get(bruto) ?? { total: 0, convertidos: 0 };
     atual.total++;
-    if (lead.convertido_em || lead.status === "convertido") atual.convertidos++;
+    if (lead.convertido_em || lead.status === "convertido" || lead.status === "berkahn_obra") atual.convertidos++;
     mapa.set(bruto, atual);
   }
   return Array.from(mapa.entries())
@@ -121,7 +121,7 @@ export function construirFunilLeads(leads: LeadParaFunil[] | undefined): FunilLe
     degraus[i].perda = 0;
   }
 
-  const convertidos = todos.filter((lead) => lead.convertido_em || lead.status === "convertido").length;
+  const convertidos = todos.filter((lead) => lead.convertido_em || lead.status === "convertido" || lead.status === "berkahn_obra").length;
 
   return {
     degraus,

@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
+import { BellOff, BellPlus, BellRing, CalendarDays, MessageCircle } from "lucide-react";
 import { updateLeadContact, type LeadContactInput, type LeadPreviewDetails } from "@/app/admin/leads/actions";
 import type { LeadPriority, LeadResponsible, LeadSegment } from "@/types/analytics";
 
@@ -261,4 +263,151 @@ export function LeadContactEditor({ lead, details, onSaved }: {
 
 function ContactField({ label, className = "", children }: { label: string; className?: string; children: React.ReactNode }) {
   return <label className={`space-y-1 text-xs font-medium text-neutral-600 ${className}`}><span>{label}</span>{children}</label>;
+}
+
+// ── Retomada de contato ────────────────────────────────────────────────────
+// Dois chips no rodapé do card e na prévia: quando foi o último contato e quando
+// retomar. A data de retomada é a proxima_acao_em; no dia, o cron de push (028)
+// avisa o responsável. Atalhos marcam 9h do dia escolhido, no fuso do navegador.
+
+const DAY_MS = 86_400_000;
+const FOLLOW_UP_HOUR = 9;
+const WEEKDAY = new Intl.DateTimeFormat("pt-BR", { weekday: "short", day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" });
+const SHORT_DAY = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" });
+
+const FOLLOW_UP_SHORTCUTS: Array<{ days: number; label: string }> = [
+  { days: 1, label: "Amanhã" },
+  { days: 3, label: "Em 3 dias" },
+  { days: 7, label: "Em 1 semana" },
+  { days: 14, label: "Em 2 semanas" },
+  { days: 30, label: "Em 1 mês" },
+];
+
+function startOfDay(date: Date): number {
+  return new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime();
+}
+
+export function followUpAt(days: number, now = new Date()): string {
+  const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + days, FOLLOW_UP_HOUR);
+  return date.toISOString();
+}
+
+function dayDiff(iso: string, now: Date): number {
+  return Math.round((startOfDay(new Date(iso)) - startOfDay(now)) / DAY_MS);
+}
+
+export type FollowUpTone = "none" | "overdue" | "today" | "soon" | "later";
+
+export function followUpMeta(iso: string | null, now = new Date()): { tone: FollowUpTone; label: string } {
+  if (!iso || Number.isNaN(Date.parse(iso))) return { tone: "none", label: "Retomar" };
+  const diff = dayDiff(iso, now);
+  if (diff < 0) return { tone: "overdue", label: diff === -1 ? "Atrasado 1 dia" : `Atrasado ${-diff} dias` };
+  if (diff === 0) return { tone: "today", label: "Hoje" };
+  if (diff === 1) return { tone: "soon", label: "Amanhã" };
+  if (diff < 7) return { tone: "soon", label: `Em ${diff} dias` };
+  return { tone: "later", label: SHORT_DAY.format(new Date(iso)) };
+}
+
+export function lastContactLabel(iso: string | null, now = new Date()): string {
+  if (!iso || Number.isNaN(Date.parse(iso))) return "Sem contato";
+  const diff = -dayDiff(iso, now);
+  if (diff <= 0) return "Hoje";
+  if (diff === 1) return "Ontem";
+  if (diff < 7) return `Há ${diff} dias`;
+  if (diff < 30) return `Há ${Math.floor(diff / 7)} sem`;
+  return `Há ${Math.floor(diff / 30)} mês${diff >= 60 ? "es" : ""}`;
+}
+
+const TONE_CLASS: Record<FollowUpTone, string> = {
+  none: "border-dashed border-neutral-300 text-neutral-500 hover:border-neutral-500 hover:text-neutral-800",
+  overdue: "border-red-200 bg-red-50 text-red-700 hover:border-red-400",
+  today: "border-amber-200 bg-amber-50 text-amber-800 hover:border-amber-400",
+  soon: "border-neutral-200 bg-white text-neutral-700 hover:border-neutral-400",
+  later: "border-neutral-200 bg-white text-neutral-500 hover:border-neutral-400",
+};
+
+const MENU_CLASS = "z-[200] min-w-[13rem] rounded-xl border border-neutral-200 bg-white p-1.5 text-sm shadow-xl outline-none data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95";
+const ITEM_CLASS = "flex min-h-10 cursor-pointer select-none items-center justify-between gap-6 rounded-lg px-2.5 text-neutral-800 outline-none data-[highlighted]:bg-neutral-100";
+
+function chipClass(tone: FollowUpTone, size: "sm" | "md") {
+  return `relative z-20 inline-flex shrink-0 items-center gap-1.5 rounded-full border font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 disabled:opacity-50 ${size === "md" ? "min-h-10 px-3.5 text-sm" : "min-h-7 px-2.5 text-[11px]"} ${TONE_CLASS[tone]}`;
+}
+
+export function FollowUpPicker({ value, label, disabled, onChange, size = "sm" }: {
+  value: string | null;
+  label: string;
+  disabled?: boolean;
+  onChange: (iso: string | null) => void;
+  size?: "sm" | "md";
+}) {
+  const meta = followUpMeta(value);
+  const now = new Date();
+  return <DropdownMenu.Root>
+    <DropdownMenu.Trigger asChild disabled={disabled}>
+      <button type="button" data-no-drag aria-label={`${label}: ${value ? meta.label : "sem data"}`} title={value ? `Retomar contato · ${WEEKDAY.format(new Date(value))}` : "Agendar retomada de contato"} className={chipClass(meta.tone, size)}>
+        {meta.tone === "none" ? <BellPlus className="h-3.5 w-3.5" aria-hidden /> : <BellRing className="h-3.5 w-3.5" aria-hidden />}
+        {meta.label}
+      </button>
+    </DropdownMenu.Trigger>
+    <DropdownMenu.Portal>
+      <DropdownMenu.Content align="end" sideOffset={6} collisionPadding={12} data-no-drag className={MENU_CLASS}>
+        <DropdownMenu.Label className="px-2.5 pb-1 pt-1.5 text-[11px] font-semibold uppercase tracking-wider text-neutral-400">Retomar contato</DropdownMenu.Label>
+        {FOLLOW_UP_SHORTCUTS.map((item) => {
+          const iso = followUpAt(item.days, now);
+          return <DropdownMenu.Item key={item.days} onSelect={() => onChange(iso)} className={ITEM_CLASS}>
+            <span>{item.label}</span><span className="text-xs capitalize text-neutral-400">{WEEKDAY.format(new Date(iso))}</span>
+          </DropdownMenu.Item>;
+        })}
+        <div className="px-2.5 py-1.5">
+          <label className="flex items-center justify-between gap-3 text-neutral-800">
+            <span className="inline-flex items-center gap-2"><CalendarDays className="h-4 w-4 text-neutral-400" aria-hidden />Outra data</span>
+            <input
+              type="date"
+              min={new Date(now.getTime() - now.getTimezoneOffset() * 60_000).toISOString().slice(0, 10)}
+              onKeyDown={(event) => event.stopPropagation()}
+              onChange={(event) => {
+                const [y, m, d] = event.currentTarget.value.split("-").map(Number);
+                if (y && m && d) onChange(new Date(y, m - 1, d, FOLLOW_UP_HOUR).toISOString());
+              }}
+              className="h-8 rounded-md border border-neutral-300 px-2 text-xs text-neutral-700 outline-none focus:border-neutral-900"
+            />
+          </label>
+        </div>
+        {value && <>
+          <DropdownMenu.Separator className="my-1 h-px bg-neutral-100" />
+          <DropdownMenu.Item onSelect={() => onChange(null)} className={`${ITEM_CLASS} text-neutral-500`}><span className="inline-flex items-center gap-2"><BellOff className="h-4 w-4" aria-hidden />Remover lembrete</span></DropdownMenu.Item>
+        </>}
+        <p className="px-2.5 pb-1 pt-1.5 text-[11px] text-neutral-400">Você recebe um aviso no dia, às 9h.</p>
+      </DropdownMenu.Content>
+    </DropdownMenu.Portal>
+  </DropdownMenu.Root>;
+}
+
+export function LastContactChip({ value, label, disabled, onLogContact, size = "sm" }: {
+  value: string | null;
+  label: string;
+  disabled?: boolean;
+  /** Registra contato feito agora e já agenda (ou limpa) a próxima retomada. */
+  onLogContact: (nextIso: string | null) => void;
+  size?: "sm" | "md";
+}) {
+  const now = new Date();
+  const text = lastContactLabel(value, now);
+  return <DropdownMenu.Root>
+    <DropdownMenu.Trigger asChild disabled={disabled}>
+      <button type="button" data-no-drag aria-label={`${label}: ${text}. Registrar contato`} title={value ? `Último contato · ${WEEKDAY.format(new Date(value))}` : "Nenhum contato registrado"} className={`relative z-20 inline-flex min-w-0 items-center gap-1.5 rounded-full font-medium text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 disabled:opacity-50 ${size === "md" ? "min-h-10 px-3 text-sm" : "-ml-1.5 min-h-7 px-1.5 text-[11px]"}`}>
+        <MessageCircle className="h-3.5 w-3.5 shrink-0" aria-hidden />
+        <span className="truncate">{text}</span>
+      </button>
+    </DropdownMenu.Trigger>
+    <DropdownMenu.Portal>
+      <DropdownMenu.Content align="start" sideOffset={6} collisionPadding={12} data-no-drag className={MENU_CLASS}>
+        <DropdownMenu.Label className="px-2.5 pb-1 pt-1.5 text-[11px] font-semibold uppercase tracking-wider text-neutral-400">Falei com o lead hoje</DropdownMenu.Label>
+        {FOLLOW_UP_SHORTCUTS.slice(1, 4).map((item) => <DropdownMenu.Item key={item.days} onSelect={() => onLogContact(followUpAt(item.days, now))} className={ITEM_CLASS}>
+          <span>Retomar {item.label.toLowerCase()}</span><span className="text-xs capitalize text-neutral-400">{WEEKDAY.format(new Date(followUpAt(item.days, now)))}</span>
+        </DropdownMenu.Item>)}
+        <DropdownMenu.Item onSelect={() => onLogContact(null)} className={`${ITEM_CLASS} text-neutral-500`}><span>Sem próxima data</span></DropdownMenu.Item>
+      </DropdownMenu.Content>
+    </DropdownMenu.Portal>
+  </DropdownMenu.Root>;
 }
