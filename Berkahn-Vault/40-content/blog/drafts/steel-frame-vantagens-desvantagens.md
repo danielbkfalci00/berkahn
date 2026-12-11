@@ -1,21 +1,21 @@
 ---
 tipo: draft-content
 criado: 2026-09-06
-atualizado: 2026-09-06
+atualizado: 2026-12-11
 tags:
   - project/blog
   - status/draft
   - domain/steel-frame
   - domain/normas
-ai_summary: "Pauta n.10 do lote 10, reposicionamento da URL publicada steel-frame-vantagens-desvantagens, que está em Crawled - currently not indexed desde 13/04/2026. A página deixa de ser listicle equilibrado e vira triagem em três camadas: o que já não se sustenta, o que é verdade e cobra preço, e o que as reclamações públicas mostram, que é falha de contrato e não do aço. O achado exclusivo é a ausência de programa setorial do PBQP-H para o perfil de steel frame, contra 82% de conformidade medida na chapa de gesso. Fecha com a lista literal do que a Berkahn não resolve."
+ai_summary: "Pauta n.10 do lote 10, reposicionamento da URL publicada steel-frame-vantagens-desvantagens, que está em Crawled - currently not indexed desde 13/04/2026. A página deixa de ser listicle equilibrado e vira triagem em três camadas: o que já não se sustenta, o que é verdade e cobra preço, e o que as reclamações públicas mostram, que é falha de contrato e não do aço. O achado exclusivo é a ausência de programa setorial do PBQP-H para o perfil de steel frame, contra 89% de conformidade medida na chapa de gesso. Fecha com a lista literal do que a Berkahn não resolve."
 status: draft
 projeto: blog
 slug: steel-frame-vantagens-desvantagens
 data_publicacao: ""
-title: "Desvantagens do steel frame: o que é verdade, o que mudou e o que a gente não resolve"
-seo_title: "Desvantagens do Steel Frame: o que é verdade em 2026"
+title: "Desvantagens reais do steel frame e quando não escolher o sistema"
+seo_title: "Desvantagens do steel frame: 3 reais e quando não usar"
 description: "As desvantagens do steel frame separadas em três camadas, com norma, artigo de lei e o que nas reclamações públicas é falha de contrato e não do sistema."
-seo_description: "Desvantagens do steel frame em três camadas: o que já não se sustenta, o que é verdade e cobra preço, e o que nas reclamações é falha de contrato, não do aço."
+seo_description: "Custo inicial, projeto fechado e mão de obra escassa são as 3 desvantagens reais do steel frame. Veja quando não escolher o sistema e o que exigir em contrato."
 palavras_chave:
   - desvantagens do steel frame
   - steel frame vantagens e desvantagens
@@ -37,9 +37,9 @@ contextos_aplicados:
 material_visual_slug: cover.webp
 ---
 
-Vinte programas setoriais medem e publicam a conformidade de produtos da construção civil no Brasil, do cimento à tinta. A chapa de gesso que fecha a parede de uma casa em Light Steel Frame está entre eles, com 82% de conformidade. O perfil de aço que sustenta essa mesma casa não está em nenhum.
+Vinte e um programas setoriais medem e publicam a conformidade de produtos da construção civil no Brasil, do cimento à tinta. A chapa de gesso que fecha a parede de uma casa em Light Steel Frame está entre eles, com 89% de conformidade na consulta de dezembro de 2026. O perfil de aço que sustenta essa mesma casa não está em nenhum.
 
-Isso não é um argumento contra o sistema, e sim o retrato do problema de quem procura por desvantagem e encontra sete listas equilibradas, escritas por quem não constrói, repetindo os mesmos clichês sem citar uma única norma. Light Steel Frame é o sistema construtivo que usa perfis leves de aço galvanizado formados a frio como estrutura, com fechamento em placas. Quem chega até a palavra desvantagem já leu sobre velocidade de obra e desperdício, e agora quer saber se desiste. O que falta é a triagem, em três camadas. O que já não se sustenta, o que é verdade e cobra um preço, e o que aparece nas reclamações públicas sem ter nada a ver com aço.
+Isso não é um argumento contra o sistema, e sim o retrato do problema de quem procura por desvantagem e encontra sete listas equilibradas, repetindo os mesmos clichês sem citar uma única norma. Light Steel Frame é o sistema construtivo que usa perfis leves de aço galvanizado formados a frio como estrutura, com fechamento em placas. Quem chega até a palavra desvantagem já leu sobre velocidade de obra e desperdício, e agora quer saber se desiste. O que falta é a triagem, em três camadas, e uma resposta direta sobre quando o sistema não é a escolha certa. O que já não se sustenta, o que é verdade e cobra um preço, o que aparece nas reclamações públicas sem ter nada a ver com aço e, por fim, os cenários em que vale escolher outro sistema.
 
 [STATS:conformidade-perfil-2026]
 
@@ -81,11 +81,25 @@ O Código de Defesa do Consumidor, a Lei 8.078 de 1990, corre em paralelo e com 
 
 A ABNT NBR 17170, publicada em dezembro de 2022, fecha o argumento pelo lado de quem constrói. Ela trata justamente das garantias que a legislação não detalha e diz, na seção 7, que em edificação por encomenda de um proprietário convém que o construtor apresente as condições e prazos de garantia no próprio documento que formaliza a prestação do serviço. Na entrega, o construtor deve entregar o documento com itens abrangidos, condições de abrangência, condições que acarretam perda da garantia e data de início. A seção 6.4 lista onze situações capazes de derrubar a garantia, e várias delas dependem de o construtor ter entregado manual e termo antes. Quem não entrega esses documentos está criando as condições para que a própria garantia seja discutida depois.
 
-Falta a peça de produto, que é a mesma da abertura. Os Programas Setoriais da Qualidade do PBQP-H medem e publicam conformidade de material de construção, com indicador médio de 84,26% na consulta de setembro de 2026. O perfil estrutural do steel frame não é medido por nenhum dos vinte programas ativos, e a placa cimentícia também não. Isso não condena o sistema, mas transfere a responsabilidade inteira para a especificação e para quem compra o perfil. Sem índice público, o único filtro que sobra é o certificado do fabricante contra a NBR 15253 e a disposição de exigir esse certificado na hora da compra. A lista completa dos programas ativos está publicada no [portal do PBQP-H](https://pbqp-h.cidades.gov.br/sistemas/simac/programas-setoriais-da-qualidade-psq/).
+Falta a peça de produto, que é a mesma da abertura. Os Programas Setoriais da Qualidade do PBQP-H medem e publicam conformidade de material de construção, com indicador médio de 85,65% na consulta de dezembro de 2026. O perfil estrutural do steel frame não é medido por nenhum dos vinte e um programas listados, e a placa cimentícia também não. Isso não condena o sistema, mas transfere a responsabilidade inteira para a especificação e para quem compra o perfil. Sem índice público, o único filtro que sobra é o certificado do fabricante contra a NBR 15253 e a disposição de exigir esse certificado na hora da compra. A lista completa dos programas ativos está publicada no [portal do PBQP-H](https://pbqp-h.cidades.gov.br/sistemas/simac/programas-setoriais-da-qualidade-psq/).
+
+## Quando não escolher steel frame
+
+Juntando as três camadas, os cenários em que o sistema deixa de ser a melhor escolha ficam bem definidos, e nenhum deles depende de achismo sobre o aço.
+
+O primeiro é o projeto que ainda não está decidido. Numa casa de 250 m² com quatro suítes, mudar a posição de um banheiro depois dos painéis cortados significa refazer peça de fábrica, com aditivo de prazo e de preço. Se a família quer resolver o layout ao longo da obra, a alvenaria tolera melhor esse ritmo.
+
+O segundo é o orçamento que só fecha pelo menor preço de largada. O custo inicial por metro quadrado tende a ser maior, e o retorno vem de prazo menor, obra seca e previsibilidade. Quando esses ganhos não pesam na decisão, como em quem não paga aluguel durante a obra nem tem data para mudar, a conta perde o principal argumento.
+
+O terceiro é a região sem equipe treinada nem fornecedor de perfil certificado em raio viável. Sistema industrializado montado por equipe improvisada carrega os riscos da industrialização sem os benefícios.
+
+O quarto é o programa que pede grandes vãos livres sem apoio ou muitos pavimentos. Acima do enquadramento direto da NBR 16970, o projeto passa a combinar o LSF com aço laminado ou concreto, o que é viável, mas deixa de ser uma decisão simples de sistema.
+
+Fora desses quatro cenários, as desvantagens viram itens de projeto e de contrato, e é nesse ponto que a escolha consciente faz diferença.
 
 ## O que a gente não resolve
 
-O fechamento honesto de um artigo sobre limitação é dizer quais são as nossas. São quatro, sem rodeio.
+O fechamento honesto de um artigo sobre limitação é dizer quais são as nossas. São sete, sem rodeio.
 
 Não existe no Brasil programa setorial que publique a conformidade do perfil de steel frame, e nós não temos como oferecer um selo público que não existe. O que fazemos é especificar a NBR 15253, exigir o certificado do fabricante e entregar esse documento para o cliente conferir.
 
@@ -93,7 +107,13 @@ Nós não começamos obra sem projeto executivo fechado. Se a intenção é deci
 
 Nós não absorvemos mudança de layout depois do painel montado sem aditivo de prazo e de preço. Isso fica dito antes da assinatura, não depois do problema.
 
-Nós não entregamos obra sem manual de uso, operação e manutenção e sem termo de garantia com data de início, itens abrangidos e condições de perda. É obrigação de quem constrói, e a garantia de quem contrata só começa a valer com esse papel na mão.
+Nenhum contrato com a Berkahn prevê entrega sem manual de uso, operação e manutenção e sem termo de garantia com data de início, itens abrangidos e condições de perda. É obrigação de quem constrói, e a garantia de quem contrata só começa a valer com esse papel na mão.
+
+Nós não assumimos obra iniciada por outra construtora ou por autoconstrução, porque herdaríamos decisões e erros que não acompanhamos.
+
+Nós não fechamos preço exato de metro quadrado por telefone. Uma média de referência ajuda a começar a conversa, e o valor final depende de projeto, terreno e escopo.
+
+Nós não vendemos kit de Light Steel Frame para terceiros montarem. A atuação é de construtora, do projeto à entrega das chaves.
 
 ## O que pedir por escrito antes de assinar
 
@@ -121,12 +141,12 @@ Quem chegou até aqui não quer ser convencido, quer decidir. A decisão fica be
 
 **Elementos visuais/interativos sugeridos:**
 
-1. `[STATS:conformidade-perfil-2026]` — três StatHighlight logo após a abertura. Valores inteiros porque o CountUp usa `Math.floor`: `20` (programas setoriais ativos no PBQP-H), `82` com sufixo ` %` (conformidade dos componentes para drywall) e `0` (programas que medem o perfil de aço do steel frame). É o dado exclusivo do artigo e o único que nenhum concorrente de primeira página tem.
-2. `[TABLE:triagem-objecoes]` — três colunas, objeção que circula, veredito e onde está a resposta. Substitui o bloco de bullets do artigo anterior. Cada linha é veredito de uma linha, nunca refutação, porque a refutação já está em `mitos-verdades-steel-frame`. A coluna de destino é texto simples porque o `DataTable` não renderiza markdown nas células.
-3. `[TABLE:instrumentos-contrato]` — sete linhas ligando reclamação típica ao dispositivo, ao que ele garante e ao prazo para agir. É a tabela que não existe em nenhuma página da SERP e é a espinha da camada 3. `highlightColumn: 3` no prazo, porque o prazo é o que o leitor perde.
-4. `[CHECKLIST:exigir-por-escrito]` — objeto singular no JSONB, o renderer ignora o id e não faz `.find`. Sete itens derivados da seção 7 da NBR 17170 e dos artigos 615, 618 e 619 do Código Civil.
-5. `[FAQ:desvantagens-steel-frame]` — cinco perguntas tiradas do que a SERP não responde.
-6. `[CTA:desvantagens-steel-frame]` — CTA final em `dialog`, segmento residencial. `ctaLocation` é derivado do slug, não enviar.
+1. `[STATS:conformidade-perfil-2026]`: três StatHighlight logo após a abertura. Valores inteiros porque o CountUp usa `Math.floor`: `21` (programas setoriais ativos no PBQP-H), `89` com sufixo ` %` (conformidade dos componentes para drywall) e `0` (programas que medem o perfil de aço do steel frame). É o dado exclusivo do artigo e o único que nenhum concorrente de primeira página tem.
+2. `[TABLE:triagem-objecoes]`: três colunas, objeção que circula, veredito e onde está a resposta. Substitui o bloco de bullets do artigo anterior. Cada linha é veredito de uma linha, nunca refutação, porque a refutação já está em `mitos-verdades-steel-frame`. A coluna de destino é texto simples porque o `DataTable` não renderiza markdown nas células.
+3. `[TABLE:instrumentos-contrato]`: sete linhas ligando reclamação típica ao dispositivo, ao que ele garante e ao prazo para agir. É a tabela que não existe em nenhuma página da SERP e é a espinha da camada 3. `highlightColumn: 3` no prazo, porque o prazo é o que o leitor perde.
+4. `[CHECKLIST:exigir-por-escrito]`: objeto singular no JSONB, o renderer ignora o id e não faz `.find`. Sete itens derivados da seção 7 da NBR 17170 e dos artigos 615, 618 e 619 do Código Civil.
+5. `[FAQ:desvantagens-steel-frame]`: cinco perguntas tiradas do que a SERP não responde.
+6. `[CTA:desvantagens-steel-frame]`: CTA final em `dialog`, segmento residencial. `ctaLocation` é derivado do slug, não enviar.
 
 **Internal links sugeridos:**
 - mitos e verdades do steel frame → `/atualidades/mitos-verdades-steel-frame`
@@ -145,7 +165,9 @@ Capa 1200x800, sem texto embutido. Prompt gerado no passo 2 do `/artigo`, e a me
 
 **Observações para implementação:**
 
-Contagem do corpo publicável: 1.587 palavras, dentro do teto de 2.500.
+Atualização de 11/12/2026: números do PBQP-H reverificados (21 programas, 89% drywall, IC médio 85,65%), nova seção "Quando não escolher steel frame" com o ângulo de casa de 250 m², lista "o que a gente não resolve" alinhada às sete do ar, meta title sem ano. Os componentes JSONB do post no ar precisam ser copiados e o STATS atualizado para 21 e 89.
+
+Contagem do corpo publicável: cerca de 1.900 palavras, dentro do teto de 2.500.
 
 Público priorizado: residencial alto padrão em fase de decisão, especificamente quem já pesquisou o sistema, já leu as vantagens e está a um passo de desistir. É o único público que digita a palavra desvantagem. A leitura secundária é de quem já contratou e quer saber o que exigir por escrito.
 

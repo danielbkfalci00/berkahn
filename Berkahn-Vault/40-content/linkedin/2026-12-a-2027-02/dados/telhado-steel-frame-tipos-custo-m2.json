@@ -1,0 +1,325 @@
+{
+  "title": "Telhado em steel frame: tipos e custo por m²",
+  "slug": "telhado-steel-frame-tipos-custo-m2",
+  "excerpt": "Quanto custa o telhado em steel frame por m², tipo por tipo, com as composições SINAPI de São Paulo e a conta de uma casa de 250 m² que vira 318 m² de cobertura.",
+  "content": "O telhado em steel frame custa de R$ 128,88 a R$ 277,05 por m² de superfície inclinada, somando trama de aço e telha pelas composições SINAPI de São Paulo de julho de 2026, sem BDI. Esse m² não é o da casa. Numa casa de 250 m² em planta, a cobertura chega a 318 m², 27% a mais que a área construída.\n\nÉ essa diferença de área que torna duas propostas incomparáveis. O m² da casa é área construída em projeção horizontal. O do telhado é a superfície inclinada, que inclui os beirais e fica fora da área construída. A seguir, a conta camada por camada, com código, mês e premissas declarados.\n\n[STATS:telhado-em-numeros]\n\n## O metro quadrado do telhado não é o da casa\n\nA ABNT NBR 6120, norma que fixa as cargas para o cálculo de estruturas, trata o mesmo telhado de duas formas, com o peso das telhas na superfície inclinada e o peso do conjunto na projeção horizontal. As duas áreas são grandezas distintas.\n\nO caso de referência deste texto é uma casa de 250 m² em planta, retângulo de 20 por 12,5 metros, coberta por duas águas a 30% de inclinação, com beiral de 0,80 m nos quatro lados. A projeção com beiral vira 304,6 m², e dividida pelo cosseno de 16,7° a superfície inclinada chega a 318,0 m². O beiral acrescenta 21,8% sobre a área construída, e a inclinação soma mais 4,4% sobre a projeção.\n\n[TABLE:fator-denominador]\n\nO efeito prático aparece quando uma proposta cota em R$ por m² de telhado e o comprador multiplica esse valor pelos 250 m² da casa. O total estimado fica 21% abaixo do que a obra vai custar.\n\n## O que o SINAPI publica sobre cobertura\n\nO SINAPI, sistema nacional de pesquisa de custos mantido pela [Caixa](https://www.caixa.gov.br/poder-publico/modernizacao-gestao/sinapi/Paginas/default.aspx), publica composições com preço por estado e por mês. Para cobertura há trama, telhamento, calha e rufo.\n\n[TABLE:sinapi-cobertura-2026]\n\nTrês ressalvas valem para a tabela inteira. Nenhum valor inclui BDI, então composição de referência não é preço de contrato. Todos são desonerados, e misturar desonerado com onerado produz soma sem sentido. São preços de São Paulo, que na telha cerâmica ficam no extremo superior do país, com R$ 119,68/m² contra média nacional de R$ 72,09.\n\n## Tipos de telhado e custo por m²\n\nSomando trama e telha, os três sistemas com composição pública ficam assim, por m² de superfície inclinada.\n\n[CHART:custo-por-tipo]\n\nA telha termoacústica de 30 mm é a mais cara por m², com R$ 277,05, e a cerâmica capa e canal vem logo atrás, com R$ 262,85. A telha de aço simples de 0,5 mm fecha em R$ 128,88, menos da metade das outras duas. A shingle não aparece no gráfico porque não tem composição SINAPI, assunto da seção adiante.\n\n## A telha decide o preço da estrutura\n\nA trama de aço para telha de encaixe de cerâmica ou de concreto custa R$ 143,17/m². A trama para telha ondulada de fibrocimento, metálica, plástica ou termoacústica custa R$ 51,99/m². São 2,75 vezes de diferença para vencer o mesmo vão.\n\nA explicação está no peso. Pela NBR 6120, telha cerâmica pesa em torno de 0,45 kN/m², perto de 46 kg/m², e a telha de aço fica entre 0,06 e 0,14 kN/m². Telha pesada exige ripas, caibros e terças, e telha leve exige só terças. Na cobertura cerâmica, a trama responde por 54% do custo por m².\n\n[CHART:custo-por-camada]\n\nO erro típico de planilha é somar a composição 92568, que é trama com ripas e caibros para telha de encaixe, com telhamento metálico. Isso infla a opção metálica e apaga a diferença que decide o projeto.\n\n## A conta fechada da casa de 250 m²\n\nSomando a superfície de 318,0 m², mais 43,2 metros de calha nos beirais longos e 28,2 metros de rufo, o subsistema de cobertura da casa de referência fica assim.\n\n[TABLE:caso-referencia-cobertura]\n\nEntre a opção mais barata e a mais cara há um fator de 2,0 sobre a mesma casa. Os R$ 5.666 de calha e rufo são iguais nos três sistemas. Com o CUB paulista R8-N de novembro de 2026 em R$ 2.247,41/m², segundo o [SindusCon-SP](https://sindusconsp.com.br/servicos/cub/), a cobertura pesa entre 8% e 17% do custo por m² de referência. Para o custo da obra inteira, veja [o custo por m² do sistema construtivo](/atualidades/custo-steel-frame-m2-2026).\n\n## O ponto cego do orçamento de shingle\n\nA telha mais associada ao Light Steel Frame, sistema construtivo de perfis leves de aço galvanizado formados a frio, é a que não tem âncora pública de preço. Em consulta de setembro de 2026, o SINAPI não tinha composição de telhamento com telha shingle asfáltica, e o insumo de chapa de OSB da base, código 44673, estava inativo.\n\nPela [ficha técnica do fabricante](https://www.aecweb.com.br/produto/telha-shingle-landmark/36860), a telha pesa 12 kg/m², aceita inclinação superior a 16% (9,5°) e exige deck de OSB, subcobertura, manta autoaderente, cumeeira de ventilação e pregaria específica. O que circula em reais é faixa de distribuidor, entre R$ 180 e R$ 350 por m² com instalação, referência de junho de 2026, sem fonte declarada e sem dizer sobre qual área divide. Serve para negociar, não para orçar.\n\n## O que muda em Light Steel Frame\n\nO SINAPI não tem composição de cobertura em LSF. As composições 92568 e 92580 são tramas de aço, a melhor referência pública disponível, mas nenhuma segue a ABNT NBR 16970 ou a NBR 14762, que trata dos perfis formados a frio.\n\nEm LSF a escolha da telha deixa de ser compra e vira projeto. A estrutura da cobertura continua a das paredes, e o caminho de cargas desce pelos mesmos montantes, como na [parede em light steel frame](/atualidades/anatomia-parede-steel-frame). Trocar cerâmica por metálica com o projeto fechado é refazer espaçamento de terças e caibros e revisar contraventamento. Beiral e borda são as regiões de maior sucção de vento, e a fixação segue a NBR 6123, como mostra o texto sobre [resistência a vento forte](/atualidades/steel-frame-aguenta-vento-forte).\n\nUma exigência costuma ficar fora do orçamento. Pela ABNT NBR 15575-5, cobertura com declividade acima de 30% exige dispositivos de segurança ancorados na estrutura principal, com pontos de ancoragem indicados no projeto. Como a telha cerâmica colonial pede 35%, escolher cerâmica costuma levar o telhado para essa faixa.\n\n## Como pedir um orçamento que dê para comparar\n\nDuas propostas para a mesma casa costumam divergir porque uma cotou sobre a projeção em planta e a outra sobre a superfície inclinada com beiral. A diferença de denominador aparece como diferença de margem, e quem acompanha os [custos que estouram durante a obra](/atualidades/custos-ocultos-construcao-2026) sabe onde isso termina.\n\n[CHECKLIST:orcamento-telhado]\n\nCom esses oito itens escritos na proposta, a decisão volta a ser sobre telha, camadas e execução.\n\n## Perguntas frequentes\n\n[FAQ:telhado-steel-frame]\n\nEscolher a telha antes de dimensionar a trama, e declarar sobre qual área o preço foi dividido, resolve a maior parte da confusão que a busca por preço de cobertura produz.\n\n[CTA:telhado-steel-frame]\n",
+  "category": "Mercado e Custos",
+  "tags": [
+    "telhado steel frame",
+    "custo por m²",
+    "SINAPI",
+    "telha shingle",
+    "cobertura"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 7,
+  "featured": false,
+  "meta_title": "Telhado steel frame: R$ 129 a R$ 277 por m² (SINAPI SP)",
+  "meta_description": "Telhado em steel frame custa de R$ 129 a R$ 277 por m² inclinado no SINAPI SP. Veja os tipos e a conta de uma casa de 250 m² com 318 m² de cobertura real.",
+  "answer_summary": "O telhado em steel frame custa de R$ 128,88 a R$ 277,05 por m² de superfície inclinada, somando trama de aço e telha pelas composições SINAPI de São Paulo de julho de 2026, sem BDI. A telha de aço de 0,5 mm fica em R$ 128,88, a cerâmica capa e canal em R$ 262,85 e a termoacústica de 30 mm em R$ 277,05. Esse m² não é o da casa. Numa casa de 250 m² em planta, com duas águas a 30% e beiral de 0,80 m, a cobertura chega a 318 m², 27% a mais. A trama para telha cerâmica custa 2,75 vezes a da telha metálica, e a telha shingle não tem composição SINAPI.",
+  "components": {
+    "stats": [
+      {
+        "id": "telhado-em-numeros",
+        "stats": [
+          {
+            "value": 27,
+            "suffix": " %",
+            "label": "Telhado maior que a casa",
+            "description": "Casa de 250 m² em planta, duas águas a 30% e beiral de 0,80 m: 318 m² de cobertura."
+          },
+          {
+            "value": 143,
+            "prefix": "R$ ",
+            "suffix": "/m²",
+            "label": "Trama para telha cerâmica",
+            "description": "Composição 92568, SINAPI, referência São Paulo, julho de 2026, desonerado, sem BDI."
+          },
+          {
+            "value": 52,
+            "prefix": "R$ ",
+            "suffix": "/m²",
+            "label": "Trama para telha metálica",
+            "description": "Composição 92580 (R$ 51,99), SINAPI, referência São Paulo, julho de 2026, desonerado, sem BDI."
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": "fator-denominador",
+        "caption": "Fator de área por inclinação (1/cosseno do ângulo). Cálculo geométrico.",
+        "headers": [
+          "Inclinação",
+          "Ângulo",
+          "Fator",
+          "Área a mais sobre a projeção"
+        ],
+        "rows": [
+          [
+            "15%",
+            "8,5°",
+            "1,011",
+            "+1,1%"
+          ],
+          [
+            "20%",
+            "11,3°",
+            "1,020",
+            "+2,0%"
+          ],
+          [
+            "25%",
+            "14,0°",
+            "1,031",
+            "+3,1%"
+          ],
+          [
+            "30%",
+            "16,7°",
+            "1,044",
+            "+4,4%"
+          ],
+          [
+            "35%",
+            "19,3°",
+            "1,059",
+            "+5,9%"
+          ],
+          [
+            "40%",
+            "21,8°",
+            "1,077",
+            "+7,7%"
+          ],
+          [
+            "50%",
+            "26,6°",
+            "1,118",
+            "+11,8%"
+          ]
+        ]
+      },
+      {
+        "id": "sinapi-cobertura-2026",
+        "caption": "Composições SINAPI, referência São Paulo, julho de 2026, valores desonerados, sem BDI. Fonte: Caixa.",
+        "headers": [
+          "Código",
+          "Serviço",
+          "Preço"
+        ],
+        "rows": [
+          [
+            "92568",
+            "Trama de aço com ripas, caibros e terças, para telha de encaixe cerâmica ou de concreto",
+            "R$ 143,17/m²"
+          ],
+          [
+            "92580",
+            "Trama de aço com terças, para telha ondulada, metálica, plástica ou termoacústica",
+            "R$ 51,99/m²"
+          ],
+          [
+            "94447",
+            "Telhamento com telha cerâmica capa e canal tipo paulista",
+            "R$ 119,68/m²"
+          ],
+          [
+            "94216",
+            "Telhamento com telha metálica termoacústica de 30 mm",
+            "R$ 225,06/m²"
+          ],
+          [
+            "94213",
+            "Telhamento com telha de aço ou alumínio de 0,5 mm",
+            "R$ 76,89/m²"
+          ],
+          [
+            "94228",
+            "Calha em chapa de aço galvanizado nº 24, desenvolvimento de 50 cm",
+            "R$ 95,61/m"
+          ],
+          [
+            "94231",
+            "Rufo em chapa de aço galvanizado nº 24, corte de 25 cm",
+            "R$ 54,45/m"
+          ]
+        ]
+      },
+      {
+        "id": "caso-referencia-cobertura",
+        "caption": "Casa de 250 m² em planta (20 x 12,5 m), duas águas a 30%, beiral de 0,80 m, 318,0 m² de superfície, 43,2 m de calha e 28,2 m de rufo. SINAPI, referência São Paulo, julho de 2026, desonerado, sem BDI. CUB R8-N de novembro de 2026, R$ 2.247,41/m² (SindusCon-SP).",
+        "headers": [
+          "Sistema",
+          "Trama + telha por m²",
+          "Total do subsistema",
+          "Por m² construído",
+          "Fração do CUB R8-N"
+        ],
+        "rows": [
+          [
+            "Cerâmica capa e canal",
+            "R$ 262,85",
+            "R$ 89.244",
+            "R$ 356,98",
+            "15,9%"
+          ],
+          [
+            "Metálica termoacústica 30 mm",
+            "R$ 277,05",
+            "R$ 93.759",
+            "R$ 375,04",
+            "16,7%"
+          ],
+          [
+            "Telha de aço 0,5 mm",
+            "R$ 128,88",
+            "R$ 46.646",
+            "R$ 186,58",
+            "8,3%"
+          ]
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "custo-por-tipo",
+        "type": "bar",
+        "title": "Custo do telhado por tipo, trama + telha (R$/m² inclinado, SINAPI SP jul/2026)",
+        "data": [
+          {
+            "name": "Termoacústica 30 mm",
+            "R$/m²": 277.05
+          },
+          {
+            "name": "Cerâmica capa e canal",
+            "R$/m²": 262.85
+          },
+          {
+            "name": "Telha de aço 0,5 mm",
+            "R$/m²": 128.88
+          }
+        ],
+        "config": {
+          "xAxisKey": "name",
+          "dataKeys": [
+            "R$/m²"
+          ],
+          "colors": [
+            "#18181b"
+          ]
+        }
+      },
+      {
+        "id": "custo-por-camada",
+        "type": "bar",
+        "title": "Trama contra telha por sistema (R$/m², SINAPI SP jul/2026)",
+        "data": [
+          {
+            "name": "Cerâmica capa e canal",
+            "Trama": 143.17,
+            "Telha": 119.68
+          },
+          {
+            "name": "Termoacústica 30 mm",
+            "Trama": 51.99,
+            "Telha": 225.06
+          },
+          {
+            "name": "Telha de aço 0,5 mm",
+            "Trama": 51.99,
+            "Telha": 76.89
+          }
+        ],
+        "config": {
+          "xAxisKey": "name",
+          "dataKeys": [
+            "Trama",
+            "Telha"
+          ],
+          "colors": [
+            "#18181b",
+            "#a1a1aa"
+          ]
+        }
+      }
+    ],
+    "checklist": {
+      "id": "orcamento-telhado",
+      "title": "Oito itens para a proposta de telhado ser comparável",
+      "items": [
+        {
+          "label": "Área de cobertura em m²",
+          "description": "E sobre qual área o preço foi dividido: projeção em planta ou superfície inclinada com beiral."
+        },
+        {
+          "label": "Medidas da planta e do beiral",
+          "description": "Em metros, para conferir a área declarada."
+        },
+        {
+          "label": "Inclinação adotada",
+          "description": "Em porcentagem, porque define o fator de área e a exigência de ancoragem acima de 30%."
+        },
+        {
+          "label": "Telha e peso",
+          "description": "Modelo escolhido e peso em kg/m²."
+        },
+        {
+          "label": "Tipo de trama",
+          "description": "E para qual telha ela foi dimensionada."
+        },
+        {
+          "label": "Calhas e rufos",
+          "description": "Em metros lineares e material."
+        },
+        {
+          "label": "Deck, subcobertura e manta",
+          "description": "Quando o sistema exige essas camadas."
+        },
+        {
+          "label": "Base de preço",
+          "description": "Desonerado ou onerado, mês de referência e BDI aplicado."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "id": "telhado-steel-frame",
+        "title": "Perguntas frequentes sobre telhado em steel frame",
+        "questions": [
+          {
+            "question": "Quanto custa o telhado de uma casa de 250 m² em steel frame?",
+            "answer": "No caso de referência, com 318 m² de cobertura, o subsistema fica entre R$ 46,6 mil com telha de aço simples e R$ 93,8 mil com telha termoacústica, pelas composições SINAPI de São Paulo de julho de 2026, sem BDI. Projeto, inclinação e beiral mudam a conta."
+          },
+          {
+            "question": "O m² do telhado é o mesmo da casa?",
+            "answer": "Não. O telhado é medido na superfície inclinada e inclui os beirais. Numa casa de 250 m² com beiral de 0,80 m e inclinação de 30%, a cobertura tem 318 m²."
+          },
+          {
+            "question": "Por que a trama para telha cerâmica custa mais?",
+            "answer": "Porque a telha cerâmica pesa perto de 46 kg/m² e exige ripas, caibros e terças. A telha metálica pede só terças, e a trama custa R$ 51,99/m² contra R$ 143,17/m²."
+          },
+          {
+            "question": "Telha shingle tem preço no SINAPI?",
+            "answer": "Na consulta de setembro de 2026, não havia composição de telhamento com shingle, e o insumo de OSB da base estava inativo. As faixas em circulação são de distribuidor."
+          },
+          {
+            "question": "Telhado precisa de ponto de ancoragem?",
+            "answer": "Pela ABNT NBR 15575-5, coberturas com declividade acima de 30% exigem dispositivos de segurança ancorados na estrutura principal, indicados no projeto."
+          }
+        ]
+      }
+    ],
+    "ctas": [
+      {
+        "id": "telhado-steel-frame",
+        "label": "PRÓXIMO PASSO",
+        "title": "Compare propostas de telhado na mesma base",
+        "description": "Se você tem duas ou mais propostas de cobertura, a Berkahn confere área, beiral, inclinação e telha de cada uma para que a comparação seja sobre o mesmo m².",
+        "actionType": "dialog",
+        "actionText": "Falar com a Berkahn",
+        "defaultSegment": "residencial"
+      }
+    ]
+  }
+}
