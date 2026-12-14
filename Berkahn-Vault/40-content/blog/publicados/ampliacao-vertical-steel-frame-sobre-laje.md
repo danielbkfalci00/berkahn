@@ -1,14 +1,14 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/lsf
   - domain/steel-frame
 ai_summary: "Artigo novo sobre ampliação vertical em steel frame sobre laje existente (pauta 1ad3bcc0, slot 21 de 22/02/2027): diagnóstico estrutural, três arranjos de apoio, alvará de reforma com acréscimo de área em SP e quando não compensa. Sem números de peso não verificados."
-status: draft
+status: published
 projeto: blog
 slug: ampliacao-vertical-steel-frame-sobre-laje
 title: "Subir um andar sobre a laje existente com steel frame"
@@ -27,6 +27,9 @@ answer_summary: "Dá para construir um andar sobre a laje existente com Light St
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
+data_publicacao: 2026-12-14
+supabase_id: c943e3b6-6bd3-4290-a0e2-751f8f35d9d7
+url_final: "https://www.berkahn.com.br/atualidades/ampliacao-vertical-steel-frame-sobre-laje"
 ---
 
 Dá para construir um andar sobre a laje existente com Light Steel Frame quando um engenheiro confirma, por laudo e cálculo, que laje, vigas, pilares e fundação aguentam a nova carga. A estrutura leve de aço galvanizado reduz esse peso em relação a paredes de tijolo, e por isso costuma ser a primeira opção estudada para subir um pavimento sem demolir a casa.

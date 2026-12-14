@@ -1,14 +1,14 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/normas
   - domain/lsf
 ai_summary: "Pauta 0c6e6dc4, fundo de funil para janeiro. Contrato de obra com ART ou RRT por atividade, cronograma com pagamento por etapa medida e cláusulas alinhadas aos artigos 618 a 623 do Código Civil. Sem concorrência interna; linka cronograma, orçamento, custos ocultos, construtora e aprovação na prefeitura."
-status: draft
+status: published
 projeto: blog
 slug: contrato-obra-art-rrt-cronograma
 title: "Contrato de obra: ART, RRT e cronograma que protegem o dono"
@@ -30,6 +30,9 @@ contextos_aplicados:
   - seo-aeo-strategy
   - steel-frame-domain
 material_visual_slug: cover.webp
+data_publicacao: 2026-12-14
+supabase_id: 6a9de8ae-1076-4836-8402-bf7eb12f00fb
+url_final: "https://www.berkahn.com.br/atualidades/contrato-obra-art-rrt-cronograma"
 ---
 
 Um contrato de obra que protege o dono da casa tem três peças verificáveis antes da primeira parcela: a ART do engenheiro (Lei 6.496/1977) ou o RRT do arquiteto (Lei 12.378/2010) para cada atividade técnica, um cronograma físico e financeiro em que o pagamento acompanha etapas medidas, e cláusulas que repetem o que o Código Civil já garante, como os cinco anos irredutíveis de responsabilidade pela solidez da obra.

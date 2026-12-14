@@ -6,7 +6,7 @@ tags:
   - project/blog
   - project/linkedin
   - status/active
-ai_summary: "Handoff de 14/12/2026 do lote de conteúdo de dezembro a fevereiro: 23 posts de LinkedIn escritos, 4 artigos atualizados no ar, 9 gráficos horizontais animados, 10 artigos novos com capa escolhida e prontos para publicar depois do merge, 4 decisões do Bruno e um bloqueio de vínculo no card de steel frame contra alvenaria."
+ai_summary: "Handoff de 14/12/2026 do lote de conteúdo de dezembro a fevereiro: 23 posts de LinkedIn escritos, 4 artigos atualizados no ar, 9 gráficos horizontais animados, 6 dos 10 artigos novos publicados e 4 esperando conferência ou decisão, 4 decisões do Bruno e um bloqueio de vínculo no card de steel frame contra alvenaria."
 status: active
 projeto: blog
 ---
@@ -16,7 +16,7 @@ projeto: blog
 > [!tip] Por onde começar
 > 1. Carrossel do cronograma (post 03): sai em **21/12** e só tem o roteiro.
 > 2. Foto nova para o post 19 (revenda), que sai em **23/12**.
-> 3. Publicar os 10 artigos novos, passo a passo abaixo. O primeiro post deles é em 04/01.
+> 3. Publicar os 4 artigos novos que faltam (07, 08, 17 e 22), depois da conferência ou decisão de cada um. O post 07 sai em 04/01.
 
 Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [[copy-sem-travessao]] · [[workflow-conteudo]] · [[quadro-conteudo]].
 
@@ -63,19 +63,19 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 | 06 | 30/12 | construir-em-2027-vale-a-pena | e5126d1a-5caf-46aa-9dc9-9cd5d7bb27a0 | gráfico | atualizado |
 | 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, capa pronta |
 | 08 | 07/01 | preco-steel-frame-cub-incc-2023-2026 | 5965ee71-4cf0-4eac-95da-6aec8450a3c3 | gráfico | novo, capa pronta |
-| 09 | 11/01 | contrato-obra-art-rrt-cronograma | 0c6e6dc4-6339-4891-b328-317f2e0c58d2 | carrossel | novo, capa pronta |
-| 10 | 14/01 | laje-seca-steel-frame | 51d15b78-68f3-4d80-b587-5dbad8a6c68e | foto | novo, capa pronta |
+| 09 | 11/01 | contrato-obra-art-rrt-cronograma | 0c6e6dc4-6339-4891-b328-317f2e0c58d2 | carrossel | publicado em 14/12 |
+| 10 | 14/01 | laje-seca-steel-frame | 51d15b78-68f3-4d80-b587-5dbad8a6c68e | foto | publicado em 14/12 |
 | 11 | 18/01 | steel-frame-vantagens-desvantagens | 09e83ca8-d1a5-4bfc-92fa-982d92633588 | foto | no ar, revisão em espera |
 | 12 | 21/01 | steel-frame-vs-alvenaria | **sem card, ver bloqueio** | gráfico | no ar, revisão em espera |
 | 13 | 25/01 | orcamento-obra-steel-frame | 69c22026-aa4d-4ef0-a75f-2d17319c09a0 | foto | atualizado |
 | 14 | 28/01 | steel-frame-esquenta-conforto-termico | 7994d19a-9891-4598-8547-88e385a11c48 | gráfico | no ar, zona climática a conferir |
-| 15 | 01/02 | iptu-2027-sao-paulo-casa-nova | 93659929-799d-46f8-95b3-d923e922b360 | foto | novo, capa pronta |
-| 16 | 04/02 | selic-2027-financiamento-construcao | 5db52d60-dc13-43ad-afc1-546afea238c4 | gráfico | novo, capa pronta |
+| 15 | 01/02 | iptu-2027-sao-paulo-casa-nova | 93659929-799d-46f8-95b3-d923e922b360 | foto | publicado em 14/12 |
+| 16 | 04/02 | selic-2027-financiamento-construcao | 5db52d60-dc13-43ad-afc1-546afea238c4 | gráfico | publicado em 14/12 |
 | 17 | 10/02 | checklist-fiscalizar-obra-steel-frame | 3228a4d7-484b-47c4-a330-7a22c238f78c | carrossel | novo, capa pronta |
-| 18 | 12/02 | obra-epoca-de-chuva-steel-frame | a24b9612-3bbd-409e-b7f1-1afcc6ed1ce4 | gráfico | novo, capa pronta |
+| 18 | 12/02 | obra-epoca-de-chuva-steel-frame | a24b9612-3bbd-409e-b7f1-1afcc6ed1ce4 | gráfico | publicado em 14/12 |
 | 19 | **23/12** | casa-steel-frame-valoriza-revenda | b2536b68-2de8-4228-930f-f698d814e973 | foto | no ar |
 | 20 | 18/02 | acustica-entrepiso-steel-frame | 10139838-a908-48ed-b321-985d9914c18d | gráfico | no ar |
-| 21 | 22/02 | ampliacao-vertical-steel-frame-sobre-laje | 1ad3bcc0-7faf-4af8-8d2b-4b6062a09fde | foto | novo, capa pronta |
+| 21 | 22/02 | ampliacao-vertical-steel-frame-sobre-laje | 1ad3bcc0-7faf-4af8-8d2b-4b6062a09fde | foto | publicado em 14/12 |
 | 22 | 25/02 | ence-obrigatoria-etiqueta-eficiencia-casa | 181cfeae-17c8-4a35-9b55-1109f60a5279 | gráfico | novo, capa pronta |
 | 23 | 28/02 | vida-util-casa-steel-frame | 239dc13e-9d89-41fb-a908-23683a9e0f96 | foto | no ar |
 
@@ -99,12 +99,12 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Próximos passos, em ordem
 
-1. Mergear o PR da branch `conteudo/calendario-18-dez`, com o ok do Bruno, e esperar o deploy. Ele leva as 10 capas `public/images/img_blog/<slug>/cover.webp`. **Não publicar antes disso**: publicar sem a capa no ar foi o que causou os 404 do PR #164.
-2. Conferir HTTP 200 nas 10 capas em `https://www.berkahn.com.br/images/img_blog/<slug>/cover.webp`.
-3. Em cada artigo novo, com a pauta da tabela:
+1. Feito: PR #166 mergeado em 14/12 e as 10 capas respondem 200 em produção.
+2. Feito: 09, 10, 15, 16, 18 e 21 publicados em 14/12 com a autorização do Bruno. Antes, foram conferidos na fonte: faixas, trava e isenções do IPTU nas Leis 15.889/2013 e 18.330/2025; Selic, Copom de 09/12 e taxas do crédito imobiliário no Banco Central.
+3. Em cada artigo que falta (07, 08, 17 e 22), com a pauta da tabela:
    - `node scripts/conteudo/pauta.mjs capa <id> --canal=blog --arquivo=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/capas/<slug>-blog.jpg` e o mesmo com `--canal=linkedin` e `<slug>-linkedin.jpg`
-   - `node scripts/conteudo/pauta.mjs produzir <id> --arquivo=Berkahn-Vault/40-content/blog/drafts/<slug>.md --dados=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/dados/<slug>.json` (ele regrava o `cover.webp` local com a mesma imagem)
-4. `aprovar <id> --canais=blog --confirmar-aprovacao-humana` e `publicar <id>`. O Bruno já autorizou publicar o blog todo, mas o 17 (checklist) espera a resposta dele sobre o plano de inspeção, e o 07, o 08 e o 22 têm fonte a conferir na lista de revalidação. Publicar o 09 antes do 17, que linka para ele.
+   - `node scripts/conteudo/pauta.mjs produzir <id> --arquivo=Berkahn-Vault/40-content/blog/drafts/<slug>.md --dados=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/dados/<slug>.json` (ele regrava o `cover.webp` local com a mesma foto recomprimida: desfazer com `git checkout` e ficar com o arquivo que já está em produção)
+4. `aprovar <id> --canais=blog --confirmar-aprovacao-humana` e `publicar <id>`. O Bruno já autorizou publicar o blog todo, mas o 17 (checklist) espera a resposta dele sobre o plano de inspeção, e o 07, o 08 e o 22 têm fonte a conferir na lista de revalidação. O 09, que o 17 cita, já está no ar.
 5. Conferir cada página com HTTP 200 e commitar os `.md` que o CLI move para `publicados/`.
 6. Fazer as artes dos carrosséis 03, 09 e 17, que hoje são só roteiro, na mesma linguagem visual dos gráficos (fundo #F4F2EC, Manrope, preto). **O 03 sai em 21/12.** Escolher tema para 15/02.
 7. Gravar texto, capa e data dos posts 03 a 23 nos cards.
@@ -115,10 +115,11 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 - 28/12 e 25/01: CUB R1-A de novembro na tabela oficial do SindusCon-SP. O valor de outubro veio do Portal Dori. O patch do artigo de alto padrão está em `notas/05.md`.
 - 30/12: Focus de 21 e 28/12 e INCC-M de dezembro. Atualizar texto, artigo e gráfico 06 juntos.
+- Janeiro: quando sair o edital do IPTU 2027, atualizar datas e a FAQ "Quando chega o IPTU 2027?" no artigo 15.
 - 28/01: conferir no texto final da NBR 15575-4 o limite de 2,50 usado no gráfico 14, lido na minuta de 2021.
 - 04/01: lançamentos (36%), custo de até 7% e FGV vieram de reportagem secundária. Definição da CBS esperada do Senado até 15/12. Decidir o 301 de `tendencias-construcao-modular-2025` e a pauta `97c76168`.
 - 07/01: série do CUB veio de agregador; conferir no SindusCon-SP.
-- 04/02: Selic, Focus e SGS 20774 depois do Copom de 27/01. Refazer o gráfico 16, que vai até 11/12.
+- 04/02: Selic, Focus e SGS 20774 depois do Copom de 27/01. Refazer o gráfico 16, que vai até 11/12, e atualizar o artigo 16, que já está no ar.
 - 25/02: título da pauta 22 no quadro diz 2028, e a escala da etiqueta precisa da INI-R vigente.
 - 28/02: o artigo de vida útil ainda cita 4 e 8 anos sem confirmação na NBR 15575. O post já saiu sem esses números.
 
@@ -127,10 +128,11 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 - Desempenho de 10/11 a 07/12: 1.162 cliques (+43%), 69,7 mil impressões (+68%), CTR 1,67%, posição 5,5; WhatsApp 22 (eram 14) e formulários 7 (eram 4).
 - Títulos com CTR fraco ainda sem revisão: `quanto-custa-projeto-casa`, `entrada-financiamento-construcao`, `steel-frame-vs-alvenaria`.
 - Uma URL com UTM foi indexada. Em 14/12 o canonical dessa página já apontava para a URL limpa, então basta acompanhar no GSC.
-- Pôr em `steel-frame-laje-de-concreto` um link para `laje-seca-steel-frame` quando esse for publicado.
+- Pôr em `steel-frame-laje-de-concreto` um link para `laje-seca-steel-frame` (publicado em 14/12).
 
 ## Fora deste lote
 
+- `app/sitemap.ts` só é refeito no deploy. Artigo publicado pelo CLI entra no sitemap no deploy seguinte.
 - Segurança: `app/admin/documentacoes/[slug]/raw/route.ts` serve HTML sem CSP `sandbox`. Não corrigido.
 - As capas do Codex de novembro (83 MB) só existem no checkout principal, sem versionamento: `Docs/banco-imagens/capas-blog/2026-11-codex/`. As originais de dezembro estão na mesma situação.
 

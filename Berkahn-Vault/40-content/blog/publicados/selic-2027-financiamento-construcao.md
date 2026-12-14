@@ -1,14 +1,14 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/lsf
   - domain/financiamento
 ai_summary: "Pauta nova (slot 16 de 04/02/2027): Selic 13,75% após Copom de 09/12/2026, crédito imobiliário PF 10,69% (SGS 20774, out/2026) e 14,05% em taxas de mercado (SGS 20772), simulação de R$ 1 milhão em 240 meses. Revalidar após Copom de 27/01/2027. Liga o cluster de financiamento."
-status: draft
+status: published
 projeto: blog
 slug: selic-2027-financiamento-construcao
 title: "Copom e Selic em 2027: quanto custa financiar a obra"
@@ -29,6 +29,9 @@ answer_summary: "Com a Selic em 13,75% ao ano, mantida pelo Copom em 9 de dezemb
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
+data_publicacao: 2026-12-14
+supabase_id: 53fe6565-2ffb-474b-9f13-0e7dc4d62980
+url_final: "https://www.berkahn.com.br/atualidades/selic-2027-financiamento-construcao"
 ---
 
 Com a Selic em 13,75% ao ano, mantida pelo Copom em 9 de dezembro de 2026, o crédito imobiliário para pessoa física custou em média 10,69% ao ano em outubro de 2026, e 14,05% nas linhas com taxas de mercado, segundo o Banco Central. Para R$ 1 milhão financiado em 20 anos, a primeira parcela no SAC fica entre R$ 12,3 mil e R$ 15,2 mil, conforme a linha de crédito.
