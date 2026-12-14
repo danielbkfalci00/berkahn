@@ -8,7 +8,7 @@ tags:
   - domain/custos
   - domain/lsf
 ai_summary: "Artigo novo da pauta 5965ee71: série CUB SindusCon-SP x INCC-M em base 100 de jan/2023 a nov/2026 (117,5 x 123,8), CUB R8-N nov/2026 R$ 2.247,41/m². Explica a diferença dos índices e como corrigir orçamento antigo. Remete o preço do m² ao artigo custo-steel-frame-m2-2026."
-status: draft
+status: published
 projeto: blog
 slug: preco-steel-frame-cub-incc-2023-2026
 title: "Preço do steel frame 2023 a 2026: o que CUB e INCC mostram"
@@ -26,6 +26,9 @@ author: Equipe Berkahn
 date: 2027-01-07
 answer_summary: "De janeiro de 2023 a novembro de 2026, o custo de construir subiu 17,5% pelo CUB do SindusCon-SP e 23,8% pelo INCC-M da FGV. O CUB R8-N fechou novembro de 2026 em R$ 2.247,41 por m², com alta de 6,1% em 12 meses. Nenhum dos dois índices mede o preço do Light Steel Frame, que depende do orçamento por etapa. Eles servem para corrigir um orçamento antigo antes de compará-lo a uma proposta nova. O INCC-M é o índice usual de reajuste em contrato, e o CUB é a referência do metro quadrado no mês."
 pauta_id: 5965ee71-4cf0-4eac-95da-6aec8450a3c3
+data_publicacao: 2026-12-14
+supabase_id: b4345866-e2a2-458d-864f-b58dda6a95cf
+url_final: "https://www.berkahn.com.br/atualidades/preco-steel-frame-cub-incc-2023-2026"
 ---
 
 De janeiro de 2023 a novembro de 2026, o custo de construir subiu 17,5% pelo CUB do SindusCon-SP, que mede São Paulo, e 23,8% pelo INCC-M da FGV, que é nacional. Em valores, o CUB residencial de referência (R8-N) fechou novembro de 2026 em R$ 2.247,41 por m², e a alta de 12 meses ficou em 6,1%.
