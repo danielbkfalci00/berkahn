@@ -1,25 +1,23 @@
-import sharp from 'sharp';
-const d=[['Termoacústica 30 mm',277.05],['Cerâmica capa e canal',262.85],['Telha de aço 0,5 mm',128.88]];
-const W=1080,H=1350,F="Manrope, 'Segoe UI', Arial, sans-serif";
-const x0=70,x1=1010,vmax=300,X=v=>x0+(x1-x0)*v/vmax;
-const fmt=v=>'R$ '+v.toFixed(2).replace('.',',');
-let g='';
-for(let v=0;v<=300;v+=50){g+=`<line x1="${X(v)}" x2="${X(v)}" y1="330" y2="960" stroke="#EDEDED" stroke-width="2"/><text x="${X(v)}" y="1000" font-size="28" fill="#666" text-anchor="middle">${v}</text>`;}
-let b='';
-d.forEach(([n,v],i)=>{const y=350+i*200;const c=i==2?'#999':'#1A1A1A';
-b+=`<text x="${x0+14}" y="${y+34}" font-size="32" font-weight="700" fill="#000">${n}</text>
-<rect x="${x0}" y="${y+56}" width="${X(v)-x0}" height="84" fill="${c}"/>
-<text x="${X(v)-20}" y="${y+110}" font-size="34" font-weight="800" fill="#FFF" text-anchor="end">${fmt(v)}</text>`;});
-const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" font-family="${F}">
-<rect width="100%" height="100%" fill="#FFFFFF"/>
-<text x="70" y="120" font-size="56" font-weight="800" fill="#000">Quanto custa o telhado por m²</text>
-<text x="70" y="172" font-size="30" fill="#4D4D4D">R$/m² de telhado inclinado (trama + telha)</text>
-<text x="70" y="214" font-size="30" fill="#4D4D4D">São Paulo, jul/2026, desonerado, sem BDI</text>
-${g}<line x1="${x0}" x2="${x0}" y1="330" y2="960" stroke="#000" stroke-width="3"/>${b}
-<text x="${(x0+x1)/2}" y="1044" font-size="28" fill="#666" text-anchor="middle">R$ por m² de telhado</text>
-<text x="70" y="1120" font-size="28" fill="#4D4D4D">Shingle: sem composição no SINAPI.</text>
-<text x="70" y="1166" font-size="28" fill="#4D4D4D">Casa de referência de 250 m² com 318 m² de telhado.</text>
-<text x="70" y="1252" font-size="28" fill="#666">Fonte: SINAPI/Caixa, ref. SP jul/2026, sem BDI.</text>
-<text x="1010" y="1300" font-size="30" font-weight="800" fill="#000" text-anchor="end">berkahn.com.br</text>
-</svg>`;
-await sharp(Buffer.from(svg)).png().toFile('Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/graficos/04-telhado-steel-frame-tipos-custo-m2.png');
+import { exportar } from './base.mjs';
+const dados = [['Termoacústica', 277.05], ['Cerâmica', 262.85], ['Aço simples', 128.88]];
+const maior = Math.max(...dados.map(d => d[1]));
+await exportar('04-telhado-steel-frame-tipos-custo-m2', {
+  titulo: ['Quanto custa', 'o telhado por m²'],
+  subtitulo: 'Estrutura e telha, em São Paulo',
+  fonteDados: 'SINAPI/Caixa, jul/2026. Por m² inclinado, desonerado, sem BDI.',
+  css: `.lin{height:190px}.topo{display:flex;justify-content:space-between;align-items:baseline}
+.nome{font-size:42px;font-weight:500;letter-spacing:-.025em}
+.val{font-size:68px;font-weight:600;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.val small{font-size:34px;font-weight:500;letter-spacing:-.02em;margin-right:10px;color:#666}
+.trilho{position:relative;margin-top:14px;height:18px}.trilho:before{content:"";position:absolute;left:0;top:8px;height:2px;width:100%;background:#D9D6CC;transform-origin:left;transform:scaleX(var(--t,1))}
+.barra{position:absolute;inset:0;background:#000;transform-origin:left}`,
+  corpo: dados.map(([n, v], i) => `<div class="abs lin" style="top:${420 + i * 196}px" data-v="${v}" data-f="${v / maior}">
+<div class="topo"><span class="nome">${n}</span><span class="val"><small>R$</small><b style="font-weight:inherit">${v}</b></span></div><div class="trilho"><div class="barra"></div></div></div>`).join(''),
+  seek: `(t,k)=>{todos('.lin').forEach((e,i)=>{
+    const u=t-i*.3, entra=sai(u/.6), g=sai((u-.1)/1.4)*k;
+    const nome=e.querySelector('.nome'), val=e.querySelector('.val');
+    nome.style.opacity=k<1?1:entra; nome.style.transform='translateY('+(k<1?0:(1-entra)*18)+'px)';
+    e.querySelector('.trilho').style.setProperty('--t',k<1?1:entra);
+    e.querySelector('.barra').style.transform='scaleX('+e.dataset.f*g+')';
+    val.style.opacity=clamp(g*5); e.querySelector('b').textContent=num(e.dataset.v*g);
+  });const f=k<1?1:sai((t-1.3)/.8);todos('.fonte').forEach(e=>e.style.opacity=f)}`,
+}, 2.3);
