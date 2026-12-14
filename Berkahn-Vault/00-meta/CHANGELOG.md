@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-05-21
-atualizado: 2026-09-16
+atualizado: 2026-12-14
 tags:
   - status/active
 ai_summary: Auditoria de mudanças estruturais do vault Berkahn. Append-only — toda decisão arquitetural significativa é registrada aqui.
@@ -11,6 +11,17 @@ status: active
 # Vault CHANGELOG
 
 Histórico de mudanças estruturais do vault. Append-only.
+
+## 2026-12-14: gráficos animados e carrossel do LinkedIn
+
+- `40-content/linkedin/2026-12-a-2027-02/graficos/fontes/` passou a gerar as peças de dado
+  do LinkedIn a partir do código: `base.mjs` (vídeo MP4, GIF e PNG), `pecas.mjs` (barras,
+  linhas e colunas) e `carrossel.mjs` (PDF)
+- Formato aprovado pelo Bruno: 1920x1080, limpo, com movimento, primeiro quadro completo
+  para servir de capa. O formato vertical 1080x1350 continua só para foto
+- `app/sitemap.ts` só é refeito no deploy: publicar pelo CLI exige um deploy depois para o
+  artigo entrar no sitemap
+- Estado do lote em [[handoff-2026-12-14-conteudo-dez-fev]]
 
 ## 2026-09-16 — Calibragem narrativa do LinkedIn v1.4
 

@@ -5,14 +5,14 @@ atualizado: 2026-12-14
 tags:
   - project/linkedin
   - status/active
-ai_summary: Hub do LinkedIn. A pauta de projeto integrado foi reconciliada como publicada em 30/09/2026; a próxima peça na ordem do quadro é instalações internacionais para casas de alto padrão.
+ai_summary: Hub do LinkedIn. Calendário de 23 posts até 28/02/2027 em andamento (ver handoff de 14/12/2026), com 16 e 18/12 agendados. Histórico: a pauta de projeto integrado foi reconciliada como publicada em 30/09/2026; a próxima peça na ordem do quadro é instalações internacionais para casas de alto padrão.
 status: active
 projeto: linkedin
-kpi_publicados: 4
+kpi_publicados: 9
 kpi_meta_publicados_semanal: 1
 kpi_engajamento_medio: 0
 kpi_artigos_linkados: 0
-kpi_atualizado_em: 2026-07-29
+kpi_atualizado_em: 2026-12-14
 contextos_aplicados:
   - berkahn-brand
   - copy-sem-travessao
@@ -41,7 +41,7 @@ manualmente no LinkedIn; o chip de status é livre, mas somente URL e data compr
 As quatro pastas em `40-content/linkedin/` são legado imutável. A pasta de ICMS
 foi reconciliada no banco sem apagar os arquivos.
 
-Contagem verificada em 2026-07-29 contra `main` — o `kpi_publicados: 1` anterior estava parado desde maio.
+Em 14/12/2026 o quadro tem 9 posts com data de publicação registrada. Contagem anterior verificada em 2026-07-29 contra `main` — o `kpi_publicados: 1` anterior estava parado desde maio.
 
 ## Bloqueios ativos
 
@@ -54,6 +54,8 @@ Contagem verificada em 2026-07-29 contra `main` — o `kpi_publicados: 1` anteri
 > [!info] Handoff de 14/12/2026
 > Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].
 > Tem precedência sobre os itens mais antigos abaixo.
+> Agendados pelo Bruno: 16/12 (litoral) e 18/12 (telhado, primeiro vídeo de gráfico). Carrossel de 21/12 aprovado. O post de 23/12 (revenda) espera a foto de casa pronta.
+> Formato aprovado para gráfico e carrossel: horizontal 1920x1080, limpo, com movimento quando for vídeo. Motor em `40-content/linkedin/2026-12-a-2027-02/graficos/fontes/`.
 
 > [!info] Handoff de sessão em 27/10/2026
 > Contexto completo em [[handoff-2026-10-27-claude-code]]. Os três itens
@@ -62,7 +64,7 @@ Contagem verificada em 2026-07-29 contra `main` — o `kpi_publicados: 1` anteri
 - [x] Pauta `777926d7` (fachada) confirmada publicada: texto final girou em
   três rodadas com o grupo MKT Berkahn (gancho por pergunta, parede em
   camadas em vez de "oca"), registrado em `linkedin_publicado_em`
-- [ ] @bruno Confirmar se o post de `f4d25753` (instalações hidráulicas e elétricas) foi publicado em 30/09 como combinado; o card segue `produzido`, sem URL nem data #pendencia
+- [x] Post de `f4d25753` (instalações hidráulicas e elétricas) publicado em 30/09/2026, conforme o card, conferido em 14/12
 - [x] Conferidos em 25/10 os posts de `159d3128` (automação) e `0820e59d` (instalações internacionais): texto e capa já passam no `check-linkedin.mjs` e no `check-lote-linkedin.mjs`, sem precisar de nova calibragem
 - [ ] @bruno Publicar `159d3128` e `0820e59d` e registrar URL/data reais #pendencia
 

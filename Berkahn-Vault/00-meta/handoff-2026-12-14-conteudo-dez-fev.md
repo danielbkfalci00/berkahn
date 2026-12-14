@@ -14,9 +14,24 @@ projeto: blog
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
 
 > [!tip] Por onde começar
-> 1. Feito em 14/12: carrossel do cronograma (post 03, **21/12**) em `graficos/03-cronograma-obra-steel-frame.pdf`. Aprovado pelo Bruno em 14/12; ele agenda.
-> 2. Foto nova para o post 19 (revenda), que sai em **23/12**. O banco foi revisto em 14/12 e não tem casa pronta gerada que sirva. Prompt em `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`; o Bruno gera no Codex.
-> 3. Publicar os 4 artigos novos que faltam (07, 08, 17 e 22), depois da conferência ou decisão de cada um. O post 07 sai em 04/01.
+> 1. **23/12, post 19 (revenda):** falta a foto de casa pronta. O Bruno gera no Codex com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`. Quando sair, escolher a melhor, conferir o recorte 1080x1350 e entregar com o texto `19-2026-12-23.txt`. O banco foi revisto e não tem foto que sirva.
+> 2. **28/12 e 30/12, posts 05 e 06:** conferir os números antes (ver Revalidar).
+> 3. **04/01 e 07/01, posts 07 e 08:** conferir as fontes e publicar os dois artigos antes da data de cada post. Faltam também os artigos 17 e 22.
+> 4. **11/01, post 09:** fazer a arte do carrossel.
+
+## Situação em 14/12/2026, fim do dia
+
+| Post | Data | Situação |
+|---|---|---|
+| 01 construtora | 13/12 | sem confirmação de que saiu |
+| 02 litoral | 16/12 | **agendado pelo Bruno** |
+| 04 telhado | 18/12 | **agendado pelo Bruno** |
+| 03 cronograma | 21/12 | carrossel aprovado e entregue, falta ele agendar |
+| 19 revenda | 23/12 | texto pronto, falta a foto |
+| 05 alto padrão | 28/12 | texto entregue, conferir o CUB antes |
+| 06 vale a pena em 2027 | 30/12 | texto e vídeo entregues, conferir Focus e INCC-M antes |
+
+Agendamento confirmado no chat, sem URL. Os cards só recebem data de publicação depois que o post sair.
 
 Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [[copy-sem-travessao]] · [[workflow-conteudo]] · [[quadro-conteudo]].
 
@@ -29,15 +44,15 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Onde está tudo
 
-- Worktree: `.worktrees/conteudo-dez`, já mergeada até o PR #165; o restante saiu da branch `conteudo/calendario-18-dez`. Para seguir, criar branch nova a partir de `origin/main` depois do merge dela. Tem `.env.local` e `node_modules` (junction para `.worktrees/feedback-triage/node_modules`; não apagar aquela worktree antes desta).
+- Worktree: `.worktrees/conteudo-dez`, tudo mergeado até o PR #168. Para seguir, criar branch nova a partir de `origin/main`. Tem `.env.local` e `node_modules` (junction para `.worktrees/feedback-triage/node_modules`; não apagar aquela worktree antes desta).
 - Pacote: `Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/`
   - `NN-<data>.txt`: texto de cada post
   - `NN-carrossel.md`: roteiro dos slides de 03, 09 e 17
-  - `graficos/`: MP4, GIF e PNG horizontais (1920x1080) de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/`, rodar da raiz da worktree. Motor em `base.mjs`, peças (barras, linhas, colunas) em `pecas.mjs`
+  - `graficos/`: MP4, GIF e PNG horizontais (1920x1080) de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/`, rodar da raiz da worktree. Motor em `base.mjs`, peças (barras, linhas, colunas) em `pecas.mjs`. Carrossel em PDF: `carrossel.mjs` é o motor e `03.mjs` o modelo; sai `<nome>.pdf` e um PNG por slide
   - `capas/`: foto escolhida de cada artigo novo, `<slug>-blog.jpg` e `<slug>-linkedin.jpg`. As outras 4 variações de cada um estão só no checkout principal, em `Docs/banco-imagens/capas-blog/2026-12-codex/`, com `INDEX.md`
   - `dados/<slug>.json`: payload do `produzir`
   - `notas/NN.md`: fontes e pendências de cada post
-  - `prompts/` e [[PROMPT-CODEX]]: capas dos 10 artigos novos
+  - `prompts/` e [[PROMPT-CODEX]]: capas dos 10 artigos novos e a foto do post 19
   - [[pendencias-verificadores]] e [[dados-desempenho-dez-2026]]
 - Drafts: `Berkahn-Vault/40-content/blog/drafts/`.
 - O checkout principal está em `codex/admin-performance-mobile`, antigo e com mais de 260 arquivos não commitados. Não mergear essa branch nem limpar a pasta. `secrets/` (GA4 e GSC) só existe lá, então scripts de analytics rodam com cwd nele.
@@ -45,11 +60,12 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 ## Feito
 
 - PR #164 mergeado em 14/12 por ordem do Bruno (`c080fd7`): capas de 6 artigos que davam 404. As 6 respondem 200 em produção.
+- PRs #165 a #168 mergeados em 14/12: pacote de conteúdo, capas dos 10 artigos, gráficos animados, registro dos 6 artigos publicados e carrossel 03.
+- Publicados em 14/12: `contrato-obra-art-rrt-cronograma`, `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova`, `selic-2027-financiamento-construcao`, `obra-epoca-de-chuva-steel-frame`, `ampliacao-vertical-steel-frame-sobre-laje`. Todos no sitemap.
 - Atualizados e no ar: `cronograma-obra-steel-frame`, `telhado-steel-frame-tipos-custo-m2`, `construir-em-2027-vale-a-pena`, `orcamento-obra-steel-frame`.
 - Os 23 posts passaram no `check-linkedin` e no `check-lote-linkedin`.
-- Entregues ao Bruno no chat: textos 01 a 06 e os 9 vídeos de gráfico. **Faltam entregar os textos 07 a 23 e as fotos.** O texto do 19 vai antes, por causa de 23/12.
-- O 02 foi agendado por ele para 16/12. Do 04 (18/12) ele recebeu o vídeo horizontal e o texto, sem confirmar o agendamento. Do 01 (13/12) não há confirmação; o card segue `aprovado`, sem data de publicação.
-- Nenhum vídeo foi testado no LinkedIn por nós. Subir o MP4: o GIF horizontal deixa um rastro leve.
+- Entregues ao Bruno no chat: textos 01 a 06, os 9 vídeos de gráfico e o PDF do carrossel 03. **Faltam entregar os textos 07 a 23 e as fotos.** O 19 vai antes, por causa de 23/12.
+- O Bruno agendou o vídeo do telhado sem apontar problema. Os outros vídeos e o PDF não foram testados por nós no LinkedIn. Subir o MP4: o GIF horizontal deixa um rastro leve.
 
 ## Calendário
 
@@ -58,7 +74,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 | 01 | 13/12 | construtora-steel-frame-sao-paulo | fc9db61b-9f82-4ad9-aee8-ec0978966a0b | foto | no ar |
 | 02 | 16/12, agendado pelo Bruno | steel-frame-litoral-maresia | 5753baf4-8617-4f25-827f-5bf85743a773 | foto | no ar |
 | 03 | 21/12 | cronograma-obra-steel-frame | d13686e3-413a-479e-a2f4-104f1acbcf4c | carrossel | atualizado |
-| 04 | **18/12** | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
+| 04 | 18/12, agendado pelo Bruno | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
 | 05 | 28/12 | casa-alto-padrao-steel-frame | 543ac6b4-c2fe-48ea-8c98-0c92ed233153 | foto | no ar, patch de números pendente |
 | 06 | 30/12 | construir-em-2027-vale-a-pena | e5126d1a-5caf-46aa-9dc9-9cd5d7bb27a0 | gráfico | atualizado |
 | 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, capa pronta |
@@ -109,7 +125,8 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 6. Fazer as artes dos carrosséis 09 (11/01) e 17 (10/02), que hoje são só roteiro, com `graficos/fontes/carrossel.mjs` e o 03 (`fontes/03.mjs`) de modelo. Escolher tema para 15/02.
 7. Gravar texto, capa e data dos posts 03 a 23 nos cards.
 8. Entregar ao Bruno os posts 07 a 23 com as imagens.
-9. Pedir indexação no Search Console dos 4 atualizados e dos 10 novos.
+9. Pedir indexação no Search Console dos 4 atualizados e dos 6 novos já no ar; dos outros 4, depois de publicar. É tarefa do Bruno.
+10. Depois de 16, 18 e 21/12, confirmar com o Bruno o que saiu e registrar data e URL nos cards 02, 04 e 03.
 
 ## Revalidar antes de cada data
 
