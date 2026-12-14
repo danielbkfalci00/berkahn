@@ -5,10 +5,10 @@ atualizado: 2026-12-14
 tags:
   - project/blog
   - status/active
-ai_summary: Hub do Blog — 43 posts publicados e 47 trilhas. Cinco solicitações editoriais dos sócios foram reconciliadas no quadro em 16/09: três pautas novas e duas incorporadas a cards existentes, sem duplicação.
+ai_summary: Hub do Blog. 71 posts publicados (Supabase, 14/12/2026). Cinco solicitações editoriais dos sócios foram reconciliadas no quadro em 16/09: três pautas novas e duas incorporadas a cards existentes, sem duplicação.
 status: active
 projeto: blog
-kpi_publicados: 43
+kpi_publicados: 71
 kpi_drafts_aguardando_capa: 0
 kpi_meta_publicados_semanal: 1
 kpi_indexados_google: 33
@@ -48,6 +48,9 @@ subagents_uteis:
 > Hub do projeto Blog. Atualizado semanalmente via `/standup` (segunda 9h) e `/wrap-up` (sexta 17h). Source of truth do estado do projeto.
 
 ## Status atual
+
+> [!info] Atualizado em 14/12/2026
+> **71 artigos publicados** no Supabase, contados nesta data. Seis são de 14/12: contrato de obra, laje seca, IPTU 2027, Selic 2027, obra na chuva e ampliação vertical. Quatro foram atualizados no mesmo dia: cronograma, telhado, construir em 2027 e orçamento. Os números de indexação e tráfego deste hub seguem com a data do snapshot de cada um; os mais recentes estão em [[dados-desempenho-dez-2026]].
 
 Dados de publicação e pipeline verificados em 2026-09-16 contra Supabase; indexação permanece no snapshot GSC de 2026-07-30.
 
@@ -112,6 +115,7 @@ Tráfego seguiu crescendo: 1.179 users em junho, 1.407 nos primeiros 26 dias de 
 > [!info] Handoff de 14/12/2026
 > Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].
 > Tem precedência sobre os itens mais antigos abaixo.
+> Faltam publicar 4 artigos do lote: tendências 2027 (post em 04/01), preço e CUB (07/01), checklist de obra (10/02) e ENCE (25/02).
 
 > [!info] Handoff de sessão em 27/10/2026
 > A sessão de conteúdo foi encerrada por troca de conta do Claude Code.
