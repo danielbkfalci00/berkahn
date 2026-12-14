@@ -72,7 +72,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 > [!info] Remanejo de 14/12/2026
 > O Bruno agendou o 02 para 16/12 e pediu mais um post em 18/12. O 04 (telhado) saiu de 23/12 para 18/12 e o 19 (revenda) saiu de 15/02 para 23/12. **15/02 ficou vago** e precisa de um tema novo.
-> Em 14/12 o Bruno pediu o gráfico 04 animado: usar o `.gif` (ou `.mp4`) de `graficos/`, gerado por `graficos/fontes/04.mjs`. O layout novo (limpo, letra grande, sem nada importante abaixo de y=1110, onde ficam os controles do player) está em `graficos/fontes/base.mjs`. Depois do ok dele, levar aos gráficos 06, 08, 12, 14, 16, 18, 20 e 22, que ele já pediu animados.
+> Em 14/12 o Bruno pediu o gráfico 04 animado: usar o `.gif` (ou `.mp4`) de `graficos/`, gerado por `graficos/fontes/04.mjs`. O layout novo (limpo, letra grande, horizontal em 1920x1080 a pedido dele, primeiro quadro completo para servir de capa, nada importante abaixo de y=880, onde ficam os controles do player) está em `graficos/fontes/base.mjs`. Depois do ok dele, levar aos gráficos 06, 08, 12, 14, 16, 18, 20 e 22, que ele já pediu animados.
 > A foto do 19 mostra obra parada com lama, ruim para falar de revenda: trocar por casa pronta antes de 23/12.
 
 > [!warning] O quadro não reflete este calendário
