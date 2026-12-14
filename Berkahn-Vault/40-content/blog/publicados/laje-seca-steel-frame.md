@@ -1,14 +1,15 @@
 ---
+
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/lsf
   - domain/steel-frame
 ai_summary: "Artigo dedicado à laje seca em steel frame (pauta 51d15b78, slot 10 de 14/01/2027): o que é, camadas, custo de referência SINAPI 10/2026 e o problema acústico do ruído de impacto. Complementa steel-frame-laje-de-concreto e acustica-entrepiso-steel-frame sem repetir a comparação dos três tipos."
-status: draft
+status: published
 projeto: blog
 slug: laje-seca-steel-frame
 title: "Laje seca em steel frame: como é, quanto custa e como fica a acústica"
@@ -32,6 +33,9 @@ contextos_aplicados:
   - copy-sem-travessao
   - steel-frame-domain
 material_visual_slug: cover.webp
+data_publicacao: 2026-12-14
+supabase_id: 0f95819b-1cc9-4f59-a9d9-4a93c667e397
+url_final: "https://www.berkahn.com.br/atualidades/laje-seca-steel-frame"
 ---
 
 Laje seca em steel frame é um piso montado com placas estruturais parafusadas sobre vigas de aço galvanizado, sem concreto e sem tempo de cura. O painel de 40 mm com faces cimentícias custa R$ 155,08 por m² no SINAPI de outubro de 2026, só o material, e suporta até 500 kg/m² com três apoios, segundo o fabricante.

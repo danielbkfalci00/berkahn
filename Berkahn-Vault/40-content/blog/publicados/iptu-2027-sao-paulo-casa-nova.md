@@ -1,14 +1,15 @@
 ---
+
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/custos
   - domain/sao-paulo
 ai_summary: "Artigo novo da pauta 93659929 (slot 15, 01/02/2027) sobre IPTU 2027 em SP: não há nova PGV em 2027 (vale a Lei 18.330/2025), alíquota residencial de 1%, trava de 10% que não protege a casa nova (art. 9º, §1º, Lei 15.889/2013) e terreno vazio sem trava. Tabela com estimativa por valor venal hipotético."
-status: draft
+status: published
 projeto: blog
 slug: iptu-2027-sao-paulo-casa-nova
 title: "IPTU 2027 em SP: a Planta Genérica de Valores e a casa nova"
@@ -29,6 +30,9 @@ answer_summary: "O IPTU 2027 de São Paulo não traz nova Planta Genérica de Va
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
+data_publicacao: 2026-12-14
+supabase_id: 27175fb2-bc15-4f60-a993-939e2f8ec5e4
+url_final: "https://www.berkahn.com.br/atualidades/iptu-2027-sao-paulo-casa-nova"
 ---
 
 O IPTU 2027 de São Paulo não traz uma nova Planta Genérica de Valores. A base de cálculo continua sendo a planta revista pela Lei 18.330/2025, que entrou em vigor em 1º de janeiro de 2026, com alíquota de partida de 1% sobre o valor venal residencial e trava de 10% de aumento por ano.

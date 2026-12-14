@@ -1,14 +1,15 @@
 ---
+
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/lsf
   - domain/steel-frame
 ai_summary: "Artigo novo (slot 18, 12/02/2027) sobre obra em época de chuva: normais do INMET para São Paulo mês a mês, por que a obra convencional para e por que a obra seca em LSF perde menos dias, sem claim de obra executada."
-status: draft
+status: published
 projeto: blog
 slug: obra-epoca-de-chuva-steel-frame
 title: "Obra em época de chuva: por que a obra seca perde menos dias"
@@ -30,6 +31,9 @@ contextos_aplicados:
   - copy-sem-travessao
   - steel-frame-domain
 material_visual_slug: cover.webp
+data_publicacao: 2026-12-14
+supabase_id: cc028143-1ca2-4354-a430-c953f883fc96
+url_final: "https://www.berkahn.com.br/atualidades/obra-epoca-de-chuva-steel-frame"
 ---
 
 Obra em época de chuva perde dias porque argamassa, concreto e reboco não podem ser lançados nem curar sob água. Em São Paulo, janeiro e fevereiro somam 549,8 mm de chuva na normal climatológica do INMET (1991 a 2020), um terço do total anual, e fevereiro tem em média 14 dias com chuva de 1 mm ou mais.
