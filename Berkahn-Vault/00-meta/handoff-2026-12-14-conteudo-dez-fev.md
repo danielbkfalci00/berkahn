@@ -15,7 +15,7 @@ projeto: blog
 
 > [!tip] Por onde começar
 > 1. Feito em 14/12: carrossel do cronograma (post 03, **21/12**) em `graficos/03-cronograma-obra-steel-frame.pdf`. Aprovado pelo Bruno em 14/12; ele agenda.
-> 2. Foto nova para o post 19 (revenda), que sai em **23/12**.
+> 2. Foto nova para o post 19 (revenda), que sai em **23/12**. O banco foi revisto em 14/12 e não tem casa pronta gerada que sirva. Prompt em `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`; o Bruno gera no Codex.
 > 3. Publicar os 4 artigos novos que faltam (07, 08, 17 e 22), depois da conferência ou decisão de cada um. O post 07 sai em 04/01.
 
 Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [[copy-sem-travessao]] · [[workflow-conteudo]] · [[quadro-conteudo]].
