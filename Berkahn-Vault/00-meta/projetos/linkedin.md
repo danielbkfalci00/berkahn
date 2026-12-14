@@ -1,7 +1,7 @@
 ---
 tipo: projeto
 criado: 2026-05-22
-atualizado: 2026-09-30
+atualizado: 2026-12-14
 tags:
   - project/linkedin
   - status/active
@@ -50,6 +50,10 @@ Contagem verificada em 2026-07-29 contra `main` — o `kpi_publicados: 1` anteri
 - [ ] **Engajamento não tracked**: sem captura de métricas (likes, comments, reach)
 
 ## Próximos 7 dias
+
+> [!info] Handoff de 14/12/2026
+> Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].
+> Tem precedência sobre os itens mais antigos abaixo.
 
 > [!info] Handoff de sessão em 27/10/2026
 > Contexto completo em [[handoff-2026-10-27-claude-code]]. Os três itens

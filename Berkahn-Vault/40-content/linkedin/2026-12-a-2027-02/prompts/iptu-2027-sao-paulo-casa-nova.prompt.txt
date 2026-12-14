@@ -1,0 +1,11 @@
+Documentary photograph of a real Light Steel Frame construction site on a large urban lot in a residential neighborhood of São Paulo, natural light, shot on a full-frame camera with a 35mm lens, slightly imperfect handheld framing, horizon not perfectly level. One single composition that works cropped to 1200x800 (landscape) and 1080x1350 (portrait): keep the main subject in the left or right third, never in the center, with breathing room above and below. The theme is a large new house of about 300 m² being completed on a city lot, between empty land and a finished home. Generate five completely different scenarios in one round:
+
+1. Early morning: the galvanized steel frame of a two-storey house on a wide lot, neighboring finished houses and trees blurred in the background, red soil and gravel in the foreground.
+2. Overcast afternoon: half of the facade closed with cement boards and grey weather membrane, the other half still open frame, a pile of board offcuts near the street wall.
+3. Midday: view from the sidewalk over a low unfinished boundary wall toward the steel structure, a closed construction gate, puddles on the ground.
+4. Late afternoon golden light: the nearly finished house volume with window openings still empty, scaffolding on one side, a parked wheelbarrow with mud.
+5. Just after the rain: close-up of the galvanized steel frame corner meeting the concrete slab, water drops, wet soil and a loosely tied tarp, the neighbor's finished roof visible out of focus.
+
+Style: real documentary photography, muted natural tones close to black, white and grey, no color grading, visible texture and grain. The theme must be readable at thumbnail size: galvanized steel framing of a large house under construction in the city.
+
+Exclusions: no text, no letters, no logos, no watermarks, no signage, no tax forms, no documents, no money, no calculator. No clipboard, no open blueprints on tables, no posed tools, no hard hat resting on the frame, no person in safety gear looking at the horizon, no staged props, no people posing for the camera. No masonry, no bricks, no concrete block walls on the house itself. No 3D render, no stock photo look, no perfectly swept site, no uniform studio lighting, no centered symmetrical framing.

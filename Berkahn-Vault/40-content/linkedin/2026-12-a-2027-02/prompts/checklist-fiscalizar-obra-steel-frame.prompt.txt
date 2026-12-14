@@ -1,0 +1,9 @@
+Generate five distinct documentary photographs, one per scenario, of a real Light Steel Frame construction site for a large two-storey high-end house (about 300 m2) in suburban Sao Paulo, Brazil, at the moment before the walls are closed: galvanized steel studs, bracing straps and screws still exposed, ready for inspection. Natural daylight, handheld camera feel, slightly crooked framing, imperfect real site: dust, mud, offcuts of galvanized profiles, screw boxes and board scraps lying out of place. Main subject placed in the left or right third of the frame, center kept quiet. Compose each image so it can be cropped to both 1200x800 (landscape) and 1080x1350 (portrait 4:5) without losing the subject. The open steel frame wall must be recognizable even at thumbnail size.
+
+Scenario 1: long open wall of galvanized studs with diagonal steel bracing straps crossing it, overcast morning.
+Scenario 2: close view of the wall base track anchored to the concrete slab, anchor bolts and a thin separating strip visible, low side light.
+Scenario 3: corner where white water-resistive membrane is half stapled over the outer face of the studs, the other half still open framing.
+Scenario 4: interior wall with plumbing pipes passing through grommeted holes in the studs, a pressure gauge connected to the pipe, no person.
+Scenario 5: wide exterior shot of the two-storey steel frame house with walls still open on one side, board stacks on pallets in mud in the foreground third.
+
+No text, no letters, no logos, no watermarks. Nothing staged: no clipboard, no checklist on paper, no open drawings on a table, no posed tools, no helmet resting on a profile, no person in PPE gazing at the horizon, no people posing. No stock render look, no perfect clean site, no uniform studio light. Color palette naturally neutral, leaning to grays, black and white tones, no saturated accent colors.
