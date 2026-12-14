@@ -1,17 +1,17 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-14
 tags:
   - project/blog
   - status/draft
   - domain/lsf
   - domain/mercado
-ai_summary: "Pauta b443ce0f (funde a retrospectiva 2026 com as tendências 2027 da pauta 97c76168). Lê 2026 pelo mercado e pela tecnologia, sem repetir os índices do post de 30/12: lançamentos de médio padrão caíram 36% de janeiro a novembro, a confiança da construção chegou ao menor nível desde 2020, a EC 141/2026 reduz a jornada para 42 h em dez/2026 e 40 h em dez/2027, a CBS substitui PIS/Cofins em 2027 e o BIM chega às obras federais de média relevância em 2028. Conclusão: em 2027 o gargalo é hora de canteiro, o que favorece sistemas industrializados como o Light Steel Frame. Substitui tendencias-construcao-modular-2025 (sugerir redirect)."
-status: draft
+ai_summary: "Pauta b443ce0f (funde a retrospectiva 2026 com as tendências 2027 da pauta 97c76168). Lê 2026 pelo mercado e pela tecnologia, sem repetir os índices do post de 30/12: lançamentos voltados à classe média caíram 36% de janeiro a novembro, a confiança da construção caiu 4,9 pontos em novembro, a EC 141/2026 reduz a jornada para 42 h em dez/2026 e 40 h em dez/2027, a CBS substitui PIS/Cofins em 2027 e o BIM chega às obras federais de média relevância em 2028. Conclusão: em 2027 o gargalo é hora de canteiro, o que favorece sistemas industrializados como o Light Steel Frame. Substitui tendencias-construcao-modular-2025 (sugerir redirect)."
+status: published
 projeto: blog
 slug: tendencias-construcao-2027
-data_publicacao: "2027-01-04"
+data_publicacao: 2026-12-14
 title: "Tendências da construção em 2027: o que 2026 deixou para quem vai construir"
 seo_title: "Tendências da Construção 2027: Menos Horas de Canteiro"
 description: "Lançamentos em queda, jornada de 42 horas, CBS no lugar do PIS/Cofins e BIM nas obras públicas. O que 2026 mudou e as tendências da construção para 2027."
@@ -25,8 +25,8 @@ palavras_chave:
 category: Mercado e Custos
 read_time: 7 min
 author: Equipe Berkahn
-answer_summary: "A principal tendência da construção em 2027 é a escassez de hora de canteiro. A Emenda Constitucional 141/2026 reduz a jornada máxima para 42 horas semanais a partir de 16/12/2026 e para 40 horas a partir de 16/12/2027, e o SindusCon-SP estima até 7% a mais no custo por unidade. Ao mesmo tempo, os lançamentos de médio padrão caíram 36% entre janeiro e novembro de 2026, a CBS substitui PIS e Cofins em 1º de janeiro de 2027 e o BIM passa a valer para obras federais de média relevância em 2028. Sistemas industrializados, que deslocam horas do canteiro para a fábrica, ganham espaço."
-supabase_id: ""
+answer_summary: "A principal tendência da construção em 2027 é a escassez de hora de canteiro. A Emenda Constitucional 141/2026 reduz a jornada máxima para 42 horas semanais a partir de 16/12/2026 e para 40 horas a partir de 16/12/2027, e o SindusCon-SP estima de 6% a 7% a mais no custo por unidade. Ao mesmo tempo, os lançamentos voltados à classe média caíram 36% entre janeiro e novembro de 2026, a CBS substitui PIS e Cofins em 1º de janeiro de 2027 e o BIM passa a valer para obras federais de média relevância em 2028. Sistemas industrializados, que deslocam horas do canteiro para a fábrica, ganham espaço."
+supabase_id: 11b5e85f-f31a-410f-a60b-d6ed6361552c
 url_final: "https://www.berkahn.com.br/atualidades/tendencias-construcao-2027"
 contextos_aplicados:
   - berkahn-brand
@@ -38,13 +38,13 @@ material_visual_slug: cover.webp
 
 A principal tendência da construção em 2027 é a falta de hora de canteiro. A jornada máxima cai para 42 horas semanais em dezembro de 2026 e para 40 horas em dezembro de 2027, enquanto as construtoras frearam lançamentos e o setor fechou vagas. Quem vai construir casa precisa de um método que dependa menos de horas no terreno.
 
-Em 2026, os lançamentos de médio padrão caíram 36% de janeiro a novembro e a confiança do setor chegou ao menor nível desde 2020. Para 2027 somam-se a CBS no lugar do PIS e da Cofins e o avanço do BIM nas obras públicas. Os índices de custo e juros ficaram no nosso texto sobre [começar a obra em 2027](/atualidades/construir-em-2027-vale-a-pena); aqui o foco é mercado e tecnologia.
+Em 2026, os lançamentos voltados à classe média caíram 36% de janeiro a novembro e a confiança do setor caiu 4,9 pontos em novembro, puxada pelas expectativas. Para 2027 somam-se a CBS no lugar do PIS e da Cofins e o avanço do BIM nas obras públicas. Os índices de custo e juros ficaram no nosso texto sobre [começar a obra em 2027](/atualidades/construir-em-2027-vale-a-pena); aqui o foco é mercado e tecnologia.
 
 ## O que 2026 mostrou ao mercado
 
 O ano terminou com as incorporadoras mais cautelosas. Segundo reportagem da Folha de S.Paulo de dezembro de 2026, os lançamentos voltados à classe média recuaram 36% entre janeiro e novembro, e o presidente do SindusCon-SP afirmou que haverá redução de lançamentos também em 2027.
 
-Segundo dados da FGV divulgados pela imprensa, a confiança da construção caiu 4,9 pontos em novembro e chegou a 84,9 pontos, puxada pelas expectativas para o ano seguinte, o menor nível desde junho de 2020. No emprego, o Caged de outubro mostrou a construção como o setor que mais fechou vagas no país.
+Segundo a FGV, o Índice de Confiança da Construção caiu 4,9 pontos em novembro, para 85,8 pontos. A queda veio sobretudo das expectativas, que recuaram 7,7 pontos, para 84,9, e o indicador de tendência dos negócios chegou ao menor nível desde junho de 2020. No emprego, o Caged de outubro mostrou a construção como o setor que mais fechou vagas no país.
 
 Esses dados não descrevem a casa de alto padrão encomendada por uma família, que segue outra lógica de decisão. Mas mostram o ambiente em que essa casa vai ser construída, com fornecedores mais seletivos e equipes mais disputadas.
 
@@ -52,7 +52,7 @@ Esses dados não descrevem a casa de alto padrão encomendada por uma família, 
 
 A Emenda Constitucional 141/2026, promulgada em 16 de outubro de 2026, acabou com a escala 6x1 e reduz a jornada sem corte de salário. O teto passa a 42 horas semanais em 16 de dezembro de 2026 e a 40 horas em 16 de dezembro de 2027.
 
-Para a obra tradicional, que é intensiva em mão de obra, isso significa menos horas por semana para a mesma equipe. O SindusCon-SP calculou impacto de até 7% no custo por unidade habitacional. A CBIC listou a nova jornada entre os fatores que tornam 2027 um ano desfavorável para o setor.
+Para a obra tradicional, que é intensiva em mão de obra, isso significa menos horas por semana para a mesma equipe. O SindusCon-SP calculou impacto de 6% a 7% no custo por unidade habitacional. A CBIC citou a redução da jornada entre os desafios do setor para 2027, porque ela exige contratar mais gente num mercado que já tem falta de mão de obra.
 
 Em uma casa de 300 m² com dezenas de etapas sequenciais, cada semana mais curta se acumula no cronograma. A resposta do mercado tende a ser tirar trabalho do canteiro e levar para um ambiente controlado.
 
@@ -72,9 +72,9 @@ A regra é para o setor público, mas ela puxa o mercado inteiro, porque forma p
 
 | Tendência | Fato verificado | Data | Efeito para quem vai construir |
 |---|---|---|---|
-| Jornada menor | EC 141/2026: 42 h e depois 40 h semanais | 16/12/2026 e 16/12/2027 | Menos horas de canteiro por semana; até 7% no custo por unidade (SindusCon-SP) |
-| Mercado mais cauteloso | Lançamentos de médio padrão: menos 36% | Jan a nov de 2026 | Fornecedores e equipes mais seletivos |
-| Confiança em baixa | Confiança da construção (FGV) em 84,9 pontos | Novembro de 2026 | Prazo e preço precisam estar travados no contrato |
+| Jornada menor | EC 141/2026: 42 h e depois 40 h semanais | 16/12/2026 e 16/12/2027 | Menos horas de canteiro por semana; de 6% a 7% no custo por unidade (SindusCon-SP) |
+| Mercado mais cauteloso | Lançamentos para a classe média: menos 36% | Jan a nov de 2026 | Fornecedores e equipes mais seletivos |
+| Confiança em baixa | Confiança da construção (FGV) em 85,8 pontos | Novembro de 2026 | Prazo e preço precisam estar travados no contrato |
 | Reforma tributária | CBS substitui PIS e Cofins (LC 214/2025) | 01/01/2027 | Conferir tributos e reajuste na proposta |
 | BIM nas obras públicas | Fase 3 do Decreto 10.306/2020 | 01/01/2028 | Projeto compatibilizado antes da obra vira padrão |
 
@@ -98,10 +98,10 @@ Na contratação, vale pedir cronograma por etapa, regra de reajuste explícita 
 As principais são a redução da jornada para 40 horas semanais até dezembro de 2027, a entrada em vigor da CBS em janeiro, a cautela das incorporadoras após a queda de lançamentos em 2026 e o avanço do BIM, que chega às obras federais de média relevância em 2028.
 
 **A redução da jornada encarece a obra?**
-Tende a encarecer obras intensivas em mão de obra. O SindusCon-SP estimou impacto de até 7% no custo por unidade habitacional. O efeito real depende da convenção coletiva e de quanto da obra é feito no canteiro.
+Tende a encarecer obras intensivas em mão de obra. O SindusCon-SP estimou impacto de 6% a 7% no custo por unidade habitacional. O efeito real depende da convenção coletiva e de quanto da obra é feito no canteiro.
 
 **O que muda com a CBS em 2027 para quem vai construir?**
-A CBS substitui PIS e Cofins a partir de 1º de janeiro de 2027. A alíquota de referência ainda dependia de definição oficial em dezembro de 2026, por isso o contrato deve dizer como os tributos entram no preço e no reajuste.
+A CBS substitui PIS e Cofins a partir de 1º de janeiro de 2027. Em 9 de dezembro de 2026, o Senado aprovou a alíquota de referência de 10,5% para 2027. Mesmo assim, o contrato deve dizer como os tributos entram no preço e no reajuste.
 
 **O BIM é obrigatório para casa particular?**
 Não. A obrigação do Decreto 10.306/2020 vale para obras do governo federal. Na casa particular, o uso de modelo compatibilizado é uma escolha que reduz retrabalho.
