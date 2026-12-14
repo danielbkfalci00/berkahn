@@ -9,9 +9,10 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 
-const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const fonte = readFileSync('node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2').toString('base64');
-const W = 1920, H = 1080, FPS_MP4 = 30, FPS_GIF = 25;
+export const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+export const fonte = readFileSync('node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2').toString('base64');
+export const W = 1920, H = 1080;
+const FPS_MP4 = 30, FPS_GIF = 25;
 const ABRE = 0.8, SAI = 0.5, TITULO = 0.5, FECHA = 4;
 
 const pagina = ({ titulo, subtitulo, corpo, css = '', fonteDados, fonteLonga = false, seek }) => `<!doctype html><meta charset="utf-8"><style>

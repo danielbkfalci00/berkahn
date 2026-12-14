@@ -14,8 +14,8 @@ projeto: blog
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
 
 > [!tip] Por onde começar
-> 1. Carrossel do cronograma (post 03): sai em **21/12** e só tem o roteiro.
-> 2. Foto nova para o post 19 (revenda), que sai em **23/12**.
+> 1. Feito em 14/12: carrossel do cronograma (post 03, **21/12**) em `graficos/03-cronograma-obra-steel-frame.pdf`. Aprovado pelo Bruno em 14/12; ele agenda.
+> 2. Foto nova para o post 19 (revenda), que sai em **23/12**. O banco foi revisto em 14/12 e não tem casa pronta gerada que sirva. Prompt em `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`; o Bruno gera no Codex.
 > 3. Publicar os 4 artigos novos que faltam (07, 08, 17 e 22), depois da conferência ou decisão de cada um. O post 07 sai em 04/01.
 
 Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [[copy-sem-travessao]] · [[workflow-conteudo]] · [[quadro-conteudo]].
@@ -106,7 +106,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
    - `node scripts/conteudo/pauta.mjs produzir <id> --arquivo=Berkahn-Vault/40-content/blog/drafts/<slug>.md --dados=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/dados/<slug>.json` (ele regrava o `cover.webp` local com a mesma foto recomprimida: desfazer com `git checkout` e ficar com o arquivo que já está em produção)
 4. `aprovar <id> --canais=blog --confirmar-aprovacao-humana` e `publicar <id>`. O Bruno já autorizou publicar o blog todo, mas o 17 (checklist) espera a resposta dele sobre o plano de inspeção, e o 07, o 08 e o 22 têm fonte a conferir na lista de revalidação. O 09, que o 17 cita, já está no ar.
 5. Conferir cada página com HTTP 200 e commitar os `.md` que o CLI move para `publicados/`.
-6. Fazer as artes dos carrosséis 03, 09 e 17, que hoje são só roteiro, na mesma linguagem visual dos gráficos (fundo #F4F2EC, Manrope, preto). **O 03 sai em 21/12.** Escolher tema para 15/02.
+6. Fazer as artes dos carrosséis 09 (11/01) e 17 (10/02), que hoje são só roteiro, com `graficos/fontes/carrossel.mjs` e o 03 (`fontes/03.mjs`) de modelo. Escolher tema para 15/02.
 7. Gravar texto, capa e data dos posts 03 a 23 nos cards.
 8. Entregar ao Bruno os posts 07 a 23 com as imagens.
 9. Pedir indexação no Search Console dos 4 atualizados e dos 10 novos.

@@ -1,0 +1,11 @@
+Documentary photograph of a finished, lived-in two-storey contemporary house of about 250 m² in a quiet residential neighborhood of São Paulo, natural light, shot on a full-frame camera with a 35mm lens, slightly imperfect handheld framing, horizon not perfectly level. One single composition that works cropped to 1200x800 (landscape) and 1080x1350 (portrait): keep the house in the left or right third, never in the center, with breathing room above and below. The theme is a well-kept house that holds its value: completed, occupied, good condition, nothing under construction. Generate five completely different scenarios in one round:
+
+1. Early morning: the street view of the finished house, smooth light-grey and white facade, large aluminium windows, low front garden, the neighbor's roof blurred in the background.
+2. Overcast afternoon: the side and rear of the house seen from the lawn, covered terrace, clean render, sliding glass doors half open, a few dry leaves on the grass.
+3. Late afternoon golden light: the entrance and garage viewed at an angle from the sidewalk, long soft shadows across the facade, mature tree on one side.
+4. Dusk: the house with warm light on in two rooms, deep blue sky, wet driveway after rain reflecting the windows.
+5. Interior: a wide living room with no people, large window to the garden, wooden floor with real wear, soft side light, ordinary furniture of a family that lives there.
+
+Style: real documentary photography, muted natural tones close to black, white and grey, no color grading, visible texture and grain, small signs of everyday use. The theme must be readable at thumbnail size: a finished, well-maintained house.
+
+Exclusions: no text, no letters, no logos, no watermarks, no signage, no for-sale sign, no keys, no money, no calculator, no documents. No construction site, no mud, no scaffolding, no exposed frame, no cracks, no stains, no repairs. No people with identifiable faces, no people posing. No mansion, no luxury resort look, no small or low-income house. No 3D render, no real estate brochure look, no oversaturated sky, no perfectly symmetrical framing.

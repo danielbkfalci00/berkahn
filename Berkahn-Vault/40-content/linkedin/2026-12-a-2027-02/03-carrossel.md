@@ -10,6 +10,9 @@ projeto: linkedin
 
 # Carrossel 03 (21/12/2026): cronograma de uma casa de 250 m² em Light Steel Frame
 
+> [!success] Arte pronta em 14/12/2026
+> `graficos/03-cronograma-obra-steel-frame.pdf`, 9 slides em 1920x1080, gerado por `graficos/fontes/03.mjs`. Os textos foram encurtados na arte; vale o PDF. O roteiro abaixo é o original.
+
 Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com.br" discretos no rodapé. Capa pode usar a foto documental já aprovada no card (capa_linkedin_url). Todos os prazos são estimativa sobre faixas publicadas, sem obra medida.
 
 1. Capa: "Casa de 250 m² em Light Steel Frame. Quantas semanas depois do alvará?" (sobre a foto do card)
