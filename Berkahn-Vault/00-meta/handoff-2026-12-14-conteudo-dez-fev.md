@@ -15,7 +15,7 @@ projeto: blog
 
 > [!tip] Por onde começar
 > 1. **23/12, post 19 (revenda):** falta a foto de casa pronta. O Bruno gera no Codex com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`. Quando sair, escolher a melhor, conferir o recorte 1080x1350 e entregar com o texto `19-2026-12-23.txt`. O banco foi revisto e não tem foto que sirva.
-> 2. **28/12 e 30/12, posts 05 e 06:** conferir os números antes (ver Revalidar).
+> 2. **28/12 e 30/12, posts 05 e 06:** em 14/12 o 05 passou para o CUB R1-A de novembro (R$ 3.270,32, cerca de R$ 981 mil para 300 m²) e o Focus do 06 seguia em 13%. Falta: R1-A no PDF oficial, patch do artigo 05 (`notas/05.md`), Focus de 21 e 28/12 e INCC-M de dezembro.
 > 3. **04/01 e 07/01, posts 07 e 08:** conferir as fontes e publicar os dois artigos antes da data de cada post. Faltam também os artigos 17 e 22.
 > 4. **11/01, post 09:** fazer a arte do carrossel.
 
@@ -28,7 +28,7 @@ projeto: blog
 | 04 telhado | 18/12 | **agendado pelo Bruno** |
 | 03 cronograma | 21/12 | carrossel aprovado e entregue, falta ele agendar |
 | 19 revenda | 23/12 | texto pronto, falta a foto |
-| 05 alto padrão | 28/12 | texto entregue, conferir o CUB antes |
+| 05 alto padrão | 28/12 | texto atualizado com o CUB de novembro em 14/12, **reenviar ao Bruno** |
 | 06 vale a pena em 2027 | 30/12 | texto e vídeo entregues, conferir Focus e INCC-M antes |
 
 Agendamento confirmado no chat, sem URL. Os cards só recebem data de publicação depois que o post sair.
