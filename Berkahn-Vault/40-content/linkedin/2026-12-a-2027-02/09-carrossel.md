@@ -1,3 +1,13 @@
+---
+tipo: documentacao
+criado: 2026-12-11
+atualizado: 2026-12-14
+tags: [project/linkedin, status/active]
+ai_summary: "Roteiro de slides do carrossel do post 09 do LinkedIn (dezembro/2026 a fevereiro/2027)."
+status: active
+projeto: linkedin
+---
+
 # Carrossel 09 (2027-01-11) contrato-obra-art-rrt-cronograma
 
 Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com.br" discretos no rodapé. Slide 1 usa a foto documental do prompt em prompts/contrato-obra-art-rrt-cronograma.prompt.txt.
@@ -11,3 +21,6 @@ Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com
 7. "Garantia pela solidez e segurança: 5 anos irredutíveis. Código Civil, art. 618"
 8. "No Light Steel Frame, projeto executivo fechado facilita marcos objetivos no cronograma"
 9. CTA: "Guia completo com a tabela das cláusulas em berkahn.com.br/atualidades"
+
+
+Handoff: [[handoff-2026-12-14-conteudo-dez-fev]]

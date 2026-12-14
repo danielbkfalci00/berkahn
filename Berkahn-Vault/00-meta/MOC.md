@@ -109,6 +109,7 @@ Query do acervo: [[artigos.base]] | [[calendario.base]] · Operação: [[quadro-
 
 ## 🔧 Workflow
 
+- **Handoff conteúdo dez a fev (2026-12-14)**: [[handoff-2026-12-14-conteudo-dez-fev]] (ler primeiro ao retomar Blog ou LinkedIn)
 - **Handoff admin/analytics/leads (2026-11-13)**: [[handoff-2026-11-13-admin-analytics]] — ler primeiro ao retomar o admin
 - **Sprint ativa**: [[sprint-ativa]]
 - **Standup** (`/standup`): auto via scheduled-task `berkahn-standup-semanal` (segunda 9h) → escreve em `00-meta/standup/YYYY-MM-DD.md`

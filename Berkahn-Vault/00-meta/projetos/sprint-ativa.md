@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-05-21
-atualizado: 2026-10-27
+atualizado: 2026-12-14
 tags:
   - project/site
   - project/blog
@@ -28,6 +28,10 @@ semana_fim: 2026-10-30
 > Esta nota é um painel curto. Fatos, KPIs e tarefas ficam uma única vez nos hubs
 > responsáveis; histórico vive em `00-meta/standup/`, `00-meta/wrap-up/` e
 > [[CHANGELOG]]. O agregador de tarefas é [[MOC#MOC_Pendencias]].
+
+> [!info] Troca de sessão em 14/12/2026
+> Conteúdo de dezembro a fevereiro: ler [[handoff-2026-12-14-conteudo-dez-fev]] primeiro.
+> O restante desta nota é de outubro.
 
 > [!info] Troca de sessão em 27/10/2026
 > Esta sessão de conteúdo foi encerrada porque a conta do Claude Code vai mudar.

@@ -1,0 +1,127 @@
+---
+tipo: meta
+criado: 2026-12-14
+atualizado: 2026-12-14
+tags:
+  - project/blog
+  - project/linkedin
+  - status/active
+ai_summary: "Handoff de 14/12/2026 do lote de conteúdo de dezembro a fevereiro: 23 posts de LinkedIn escritos, 4 artigos atualizados no ar, 10 artigos novos esperando as capas do Codex, 4 decisões do Bruno e um bloqueio de vínculo no card de steel frame contra alvenaria."
+status: active
+projeto: blog
+---
+
+# Handoff 2026-12-14: conteúdo de dezembro a fevereiro
+
+Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [[copy-sem-travessao]] · [[workflow-conteudo]] · [[quadro-conteudo]].
+
+## O que o Bruno pediu
+
+- Dois posts de LinkedIn por semana até 28/02/2027, com parte deles em gráfico e dado (pedido dos sócios). As demais capas seguem com foto de obra ou casa.
+- Blog pode ser publicado todo de uma vez. O LinkedIn é agendado por ele, à mão.
+- Imagens são geradas por ele no Codex. Em 14/12 ele disse que já estava rodando.
+
+## Onde está tudo
+
+- Worktree: `.worktrees/conteudo-dez`, branch `conteudo/dez-fev`. Tem `.env.local` e `node_modules` (junction para `.worktrees/feedback-triage/node_modules`; não apagar aquela worktree antes desta).
+- Pacote: `Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/`
+  - `NN-<data>.txt`: texto de cada post
+  - `NN-carrossel.md`: roteiro dos slides de 03, 09 e 17
+  - `graficos/`: PNG 1080x1350 de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/` (rodar a partir de `scripts/.cache/graficos/`)
+  - `dados/<slug>.json`: payload do `produzir`
+  - `notas/NN.md`: fontes e pendências de cada post
+  - `prompts/` e [[PROMPT-CODEX]]: capas dos 10 artigos novos
+  - [[pendencias-verificadores]] e [[dados-desempenho-dez-2026]]
+- Drafts: `Berkahn-Vault/40-content/blog/drafts/`.
+- O checkout principal está em `codex/admin-performance-mobile`, antigo e com mais de 260 arquivos não commitados. Não mergear essa branch nem limpar a pasta. `secrets/` (GA4 e GSC) só existe lá, então scripts de analytics rodam com cwd nele.
+
+## Feito
+
+- PR #164 mergeado em 14/12 por ordem do Bruno (`c080fd7`): capas de 6 artigos que davam 404. As 6 respondem 200 em produção.
+- Atualizados e no ar: `cronograma-obra-steel-frame`, `telhado-steel-frame-tipos-custo-m2`, `construir-em-2027-vale-a-pena`, `orcamento-obra-steel-frame`.
+- Os 23 posts passaram no `check-linkedin` e no `check-lote-linkedin`.
+- Entregues ao Bruno no chat: posts 01 a 06. **Faltam entregar 07 a 23.** Não há confirmação de que 01 (13/12) saiu no LinkedIn; o card segue `aprovado`, sem data de publicação.
+
+## Calendário
+
+| # | Data | Artigo | Pauta | Peça | Estado do blog |
+|---|---|---|---|---|---|
+| 01 | 13/12 | construtora-steel-frame-sao-paulo | fc9db61b-9f82-4ad9-aee8-ec0978966a0b | foto | no ar |
+| 02 | 17/12 | steel-frame-litoral-maresia | 5753baf4-8617-4f25-827f-5bf85743a773 | foto | no ar |
+| 03 | 21/12 | cronograma-obra-steel-frame | d13686e3-413a-479e-a2f4-104f1acbcf4c | carrossel | atualizado |
+| 04 | 23/12 | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
+| 05 | 28/12 | casa-alto-padrao-steel-frame | 543ac6b4-c2fe-48ea-8c98-0c92ed233153 | foto | no ar, patch de números pendente |
+| 06 | 30/12 | construir-em-2027-vale-a-pena | e5126d1a-5caf-46aa-9dc9-9cd5d7bb27a0 | gráfico | atualizado |
+| 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, sem capa |
+| 08 | 07/01 | preco-steel-frame-cub-incc-2023-2026 | 5965ee71-4cf0-4eac-95da-6aec8450a3c3 | gráfico | novo, sem capa |
+| 09 | 11/01 | contrato-obra-art-rrt-cronograma | 0c6e6dc4-6339-4891-b328-317f2e0c58d2 | carrossel | novo, sem capa |
+| 10 | 14/01 | laje-seca-steel-frame | 51d15b78-68f3-4d80-b587-5dbad8a6c68e | foto | novo, sem capa |
+| 11 | 18/01 | steel-frame-vantagens-desvantagens | 09e83ca8-d1a5-4bfc-92fa-982d92633588 | foto | no ar, revisão em espera |
+| 12 | 21/01 | steel-frame-vs-alvenaria | **sem card, ver bloqueio** | gráfico | no ar, revisão em espera |
+| 13 | 25/01 | orcamento-obra-steel-frame | 69c22026-aa4d-4ef0-a75f-2d17319c09a0 | foto | atualizado |
+| 14 | 28/01 | steel-frame-esquenta-conforto-termico | 7994d19a-9891-4598-8547-88e385a11c48 | gráfico | no ar, zona climática a conferir |
+| 15 | 01/02 | iptu-2027-sao-paulo-casa-nova | 93659929-799d-46f8-95b3-d923e922b360 | foto | novo, sem capa |
+| 16 | 04/02 | selic-2027-financiamento-construcao | 5db52d60-dc13-43ad-afc1-546afea238c4 | gráfico | novo, sem capa |
+| 17 | 10/02 | checklist-fiscalizar-obra-steel-frame | 3228a4d7-484b-47c4-a330-7a22c238f78c | carrossel | novo, sem capa |
+| 18 | 12/02 | obra-epoca-de-chuva-steel-frame | a24b9612-3bbd-409e-b7f1-1afcc6ed1ce4 | gráfico | novo, sem capa |
+| 19 | 15/02 | casa-steel-frame-valoriza-revenda | b2536b68-2de8-4228-930f-f698d814e973 | foto | no ar |
+| 20 | 18/02 | acustica-entrepiso-steel-frame | 10139838-a908-48ed-b321-985d9914c18d | gráfico | no ar |
+| 21 | 22/02 | ampliacao-vertical-steel-frame-sobre-laje | 1ad3bcc0-7faf-4af8-8d2b-4b6062a09fde | foto | novo, sem capa |
+| 22 | 25/02 | ence-obrigatoria-etiqueta-eficiencia-casa | 181cfeae-17c8-4a35-9b55-1109f60a5279 | gráfico | novo, sem capa |
+| 23 | 28/02 | vida-util-casa-steel-frame | 239dc13e-9d89-41fb-a908-23683a9e0f96 | foto | no ar |
+
+> [!warning] O quadro não reflete este calendário
+> Conferido em 14/12: só os cards 01 e 02 têm o mesmo texto destes arquivos. De 03 a 23 o texto do LinkedIn no card é o antigo ou está vazio, e várias datas alvo estão velhas. Até sincronizar, **valem os arquivos `.txt` e esta tabela**.
+
+> [!danger] Bloqueio: não publicar o 12 pela pauta 0197a729
+> A pauta `0197a729-6339-40f8-a80d-106ab287c08b` está vinculada ao artigo `custo-steel-frame-m2-2026`, não a `steel-frame-vs-alvenaria`. O dry-run passa, mas o `produzir` guardaria a revisão de alvenaria no post errado e o `publicar` trocaria conteúdo e slug do artigo de custo. O post `steel-frame-vs-alvenaria` (`b0cd3293-e8f6-403a-86af-756044a0a2b5`) não tem card. Criar um card próprio, vincular com `--usar-existente` e conferir o `post_id` antes de produzir. O draft se chama `steel-frame-vs-alvenaria-revisao-10-anos.md` para não duplicar o nome do publicado; o slug certo está no JSON.
+
+## Decisões que só o Bruno toma
+
+- [ ] @bruno Post 12 (21/01): topa publicar conta em que o Light Steel Frame sai mais caro que a alvenaria em 10 anos (diferença cai de R$ 75 mil para R$ 55 mil)? As premissas R$ 5.000/m², LSF 6% acima e 30% menos climatização são nossas #pendencia
+- [ ] @bruno Post 11 (18/01): confirmar os 7 itens do que a Berkahn não resolve, que são política comercial #pendencia
+- [ ] @bruno Post 17 (10/02): o plano de inspeção da obra é serviço prestado de verdade? #pendencia
+- [ ] @bruno Post 14 (28/01): pedir a um técnico a zona bioclimática de São Paulo. O artigo no ar diz que passou da 3 para a 2 e isso não foi confirmado. O gráfico cita "zona de SP, fachada escura", então depende da mesma resposta #pendencia
+
+## Próximos passos, em ordem
+
+1. Mergear o PR desta branch, depois do ok do Bruno.
+2. Quando o Codex terminar, conferir `Docs/banco-imagens/capas-blog/2026-12-codex/` (no checkout principal): 150 arquivos e `INDEX.md`. Olhar a variação marcada com `*` de cada artigo antes de usar.
+3. Para cada artigo novo, copiar as imagens para dentro da worktree (o CLI só aceita arquivo do repositório) e rodar:
+   - `node scripts/conteudo/pauta.mjs capa <id> --canal=blog --arquivo=<blog.jpg>` e o mesmo com `--canal=linkedin`
+   - `node scripts/conteudo/pauta.mjs produzir <id> --arquivo=Berkahn-Vault/40-content/blog/drafts/<slug>.md --dados=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/dados/<slug>.json`
+4. Commitar `public/images/img_blog/<slug>/cover.webp`, abrir PR e esperar o deploy **antes** do `publicar`. A capa é servida pelo repositório; publicar antes foi o que causou os 404 do PR #164.
+5. `aprovar <id> --canais=blog --confirmar-aprovacao-humana` e `publicar <id>`. Publicar o 09 antes do 17, que linka para ele. Conferir página e capa com HTTP 200.
+6. Fazer as artes dos carrosséis 03, 09 e 17, que hoje são só roteiro. **O 03 sai em 21/12.**
+7. Gravar texto, capa e data dos posts 03 a 23 nos cards.
+8. Entregar ao Bruno os posts 07 a 23 com as imagens.
+9. Pedir indexação no Search Console dos 4 atualizados e dos 10 novos.
+
+## Revalidar antes de cada data
+
+- 28/12 e 25/01: CUB R1-A de novembro na tabela oficial do SindusCon-SP. O valor de outubro veio do Portal Dori. O patch do artigo de alto padrão está em `notas/05.md`.
+- 30/12: Focus de 21 e 28/12 e INCC-M de dezembro.
+- 04/01: lançamentos (36%), custo de até 7% e FGV vieram de reportagem secundária. Definição da CBS esperada do Senado até 15/12. Decidir o 301 de `tendencias-construcao-modular-2025` e a pauta `97c76168`.
+- 07/01: série do CUB veio de agregador; conferir no SindusCon-SP.
+- 04/02: Selic, Focus e SGS 20774 depois do Copom de 27/01. Refazer o gráfico 16, que vai até 11/12.
+- 25/02: título da pauta 22 no quadro diz 2028, e a escala da etiqueta precisa da INI-R vigente.
+- 28/02: o artigo de vida útil ainda cita 4 e 8 anos sem confirmação na NBR 15575. O post já saiu sem esses números.
+
+## SEO, para depois
+
+- Desempenho de 10/11 a 07/12: 1.162 cliques (+43%), 69,7 mil impressões (+68%), CTR 1,67%, posição 5,5; WhatsApp 22 (eram 14) e formulários 7 (eram 4).
+- Títulos com CTR fraco ainda sem revisão: `quanto-custa-projeto-casa`, `entrada-financiamento-construcao`, `steel-frame-vs-alvenaria`.
+- Uma URL com UTM foi indexada. Em 14/12 o canonical dessa página já apontava para a URL limpa, então basta acompanhar no GSC.
+- Pôr em `steel-frame-laje-de-concreto` um link para `laje-seca-steel-frame` quando esse for publicado.
+
+## Fora deste lote
+
+- Segurança: `app/admin/documentacoes/[slug]/raw/route.ts` serve HTML sem CSP `sandbox`. Não corrigido.
+- As capas do Codex de novembro (83 MB) só existem no checkout principal, sem versionamento: `Docs/banco-imagens/capas-blog/2026-11-codex/`.
+
+## Regras que não mudam
+
+- Berkahn nunca executou obra: só linguagem de oferta. Não citar Residencial Bandeira nem Vila Juquehy.
+- Público de 200 m² ou mais, ticket de R$ 500 mil a 2 milhões.
+- Sem travessão em copy. `30-prompts/` é travado.
+- O CLI exige UUID completo, e `read_time` no JSON tem de ser número.

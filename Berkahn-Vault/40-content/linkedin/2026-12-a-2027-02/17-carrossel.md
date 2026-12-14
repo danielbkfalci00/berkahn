@@ -1,3 +1,13 @@
+---
+tipo: documentacao
+criado: 2026-12-11
+atualizado: 2026-12-14
+tags: [project/linkedin, status/active]
+ai_summary: "Roteiro de slides do carrossel do post 17 do LinkedIn (dezembro/2026 a fevereiro/2027)."
+status: active
+projeto: linkedin
+---
+
 # Carrossel 17 (10/02/2027): checklist de 20 pontos para fiscalizar obra em Light Steel Frame
 
 Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com.br" discretos no rodapé. Capa com a foto documental (prompt em prompts/checklist-fiscalizar-obra-steel-frame.prompt.txt).
@@ -11,3 +21,6 @@ Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com
 7. Instalações (17 a 19): teste hidráulico com a parede aberta, furos só onde o projeto permite, isolamento sem vazios.
 8. Acabamento (20): impermeabilização testada com lâmina de água antes do piso.
 9. Fechamento: "Nenhuma etapa fecha sem foto e aceite do responsável técnico. Checklist completo no blog." Fontes: Lei 6.496/1977, ABNT NBR 16970 (2022), NBR 15253, DATecs SINAT.
+
+
+Handoff: [[handoff-2026-12-14-conteudo-dez-fev]]
