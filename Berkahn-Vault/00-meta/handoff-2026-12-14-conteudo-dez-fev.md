@@ -47,9 +47,9 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 | # | Data | Artigo | Pauta | Peça | Estado do blog |
 |---|---|---|---|---|---|
 | 01 | 13/12 | construtora-steel-frame-sao-paulo | fc9db61b-9f82-4ad9-aee8-ec0978966a0b | foto | no ar |
-| 02 | 17/12 | steel-frame-litoral-maresia | 5753baf4-8617-4f25-827f-5bf85743a773 | foto | no ar |
+| 02 | 16/12, agendado pelo Bruno | steel-frame-litoral-maresia | 5753baf4-8617-4f25-827f-5bf85743a773 | foto | no ar |
 | 03 | 21/12 | cronograma-obra-steel-frame | d13686e3-413a-479e-a2f4-104f1acbcf4c | carrossel | atualizado |
-| 04 | 23/12 | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
+| 04 | **18/12** | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
 | 05 | 28/12 | casa-alto-padrao-steel-frame | 543ac6b4-c2fe-48ea-8c98-0c92ed233153 | foto | no ar, patch de números pendente |
 | 06 | 30/12 | construir-em-2027-vale-a-pena | e5126d1a-5caf-46aa-9dc9-9cd5d7bb27a0 | gráfico | atualizado |
 | 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, sem capa |
@@ -64,11 +64,15 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 | 16 | 04/02 | selic-2027-financiamento-construcao | 5db52d60-dc13-43ad-afc1-546afea238c4 | gráfico | novo, sem capa |
 | 17 | 10/02 | checklist-fiscalizar-obra-steel-frame | 3228a4d7-484b-47c4-a330-7a22c238f78c | carrossel | novo, sem capa |
 | 18 | 12/02 | obra-epoca-de-chuva-steel-frame | a24b9612-3bbd-409e-b7f1-1afcc6ed1ce4 | gráfico | novo, sem capa |
-| 19 | 15/02 | casa-steel-frame-valoriza-revenda | b2536b68-2de8-4228-930f-f698d814e973 | foto | no ar |
+| 19 | **23/12** | casa-steel-frame-valoriza-revenda | b2536b68-2de8-4228-930f-f698d814e973 | foto | no ar |
 | 20 | 18/02 | acustica-entrepiso-steel-frame | 10139838-a908-48ed-b321-985d9914c18d | gráfico | no ar |
 | 21 | 22/02 | ampliacao-vertical-steel-frame-sobre-laje | 1ad3bcc0-7faf-4af8-8d2b-4b6062a09fde | foto | novo, sem capa |
 | 22 | 25/02 | ence-obrigatoria-etiqueta-eficiencia-casa | 181cfeae-17c8-4a35-9b55-1109f60a5279 | gráfico | novo, sem capa |
 | 23 | 28/02 | vida-util-casa-steel-frame | 239dc13e-9d89-41fb-a908-23683a9e0f96 | foto | no ar |
+
+> [!info] Remanejo de 14/12/2026
+> O Bruno agendou o 02 para 16/12 e pediu mais um post em 18/12. O 04 (telhado) saiu de 23/12 para 18/12 e o 19 (revenda) saiu de 15/02 para 23/12. **15/02 ficou vago** e precisa de um tema novo.
+> A foto do 19 mostra obra parada com lama, ruim para falar de revenda: trocar por casa pronta antes de 23/12.
 
 > [!warning] O quadro não reflete este calendário
 > Conferido em 14/12: só os cards 01 e 02 têm o mesmo texto destes arquivos. De 03 a 23 o texto do LinkedIn no card é o antigo ou está vazio, e várias datas alvo estão velhas. Até sincronizar, **valem os arquivos `.txt` e esta tabela**.
@@ -85,7 +89,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Próximos passos, em ordem
 
-1. Mergear o PR desta branch, depois do ok do Bruno.
+1. Feito: PR #165 mergeado em 14/12. Trabalhar em branch nova a partir de `origin/main`.
 2. Quando o Codex terminar, conferir `Docs/banco-imagens/capas-blog/2026-12-codex/` (no checkout principal): 150 arquivos e `INDEX.md`. Olhar a variação marcada com `*` de cada artigo antes de usar.
 3. Para cada artigo novo, copiar as imagens para dentro da worktree (o CLI só aceita arquivo do repositório) e rodar:
    - `node scripts/conteudo/pauta.mjs capa <id> --canal=blog --arquivo=<blog.jpg>` e o mesmo com `--canal=linkedin`

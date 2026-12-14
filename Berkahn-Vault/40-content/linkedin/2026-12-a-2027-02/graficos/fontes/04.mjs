@@ -4,10 +4,10 @@ const W=1080,H=1350,F="Manrope, 'Segoe UI', Arial, sans-serif";
 const x0=70,x1=1010,vmax=300,X=v=>x0+(x1-x0)*v/vmax;
 const fmt=v=>'R$ '+v.toFixed(2).replace('.',',');
 let g='';
-for(let v=0;v<=300;v+=50){g+=`<line x1="${X(v)}" x2="${X(v)}" y1="330" y2="960" stroke="#E5E5E5" stroke-width="2"/><text x="${X(v)}" y="1000" font-size="28" fill="#666" text-anchor="middle">${v}</text>`;}
+for(let v=0;v<=300;v+=50){g+=`<line x1="${X(v)}" x2="${X(v)}" y1="330" y2="960" stroke="#EDEDED" stroke-width="2"/><text x="${X(v)}" y="1000" font-size="28" fill="#666" text-anchor="middle">${v}</text>`;}
 let b='';
 d.forEach(([n,v],i)=>{const y=350+i*200;const c=i==2?'#999':'#1A1A1A';
-b+=`<text x="${x0}" y="${y+34}" font-size="32" font-weight="700" fill="#000">${n}</text>
+b+=`<text x="${x0+14}" y="${y+34}" font-size="32" font-weight="700" fill="#000">${n}</text>
 <rect x="${x0}" y="${y+56}" width="${X(v)-x0}" height="84" fill="${c}"/>
 <text x="${X(v)-20}" y="${y+110}" font-size="34" font-weight="800" fill="#FFF" text-anchor="end">${fmt(v)}</text>`;});
 const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" font-family="${F}">
