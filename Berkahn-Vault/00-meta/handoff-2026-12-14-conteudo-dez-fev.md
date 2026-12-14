@@ -27,7 +27,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 - Pacote: `Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/`
   - `NN-<data>.txt`: texto de cada post
   - `NN-carrossel.md`: roteiro dos slides de 03, 09 e 17
-  - `graficos/`: PNG 1080x1350 de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/`, rodar da raiz da worktree
+  - `graficos/`: MP4, GIF e PNG horizontais (1920x1080) de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/`, rodar da raiz da worktree
   - `dados/<slug>.json`: payload do `produzir`
   - `notas/NN.md`: fontes e pendências de cada post
   - `prompts/` e [[PROMPT-CODEX]]: capas dos 10 artigos novos
@@ -72,7 +72,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 > [!info] Remanejo de 14/12/2026
 > O Bruno agendou o 02 para 16/12 e pediu mais um post em 18/12. O 04 (telhado) saiu de 23/12 para 18/12 e o 19 (revenda) saiu de 15/02 para 23/12. **15/02 ficou vago** e precisa de um tema novo.
-> Em 14/12 o Bruno pediu o gráfico 04 animado: usar o `.gif` (ou `.mp4`) de `graficos/`, gerado por `graficos/fontes/04.mjs`. O layout novo (limpo, letra grande, horizontal em 1920x1080 a pedido dele, primeiro quadro completo para servir de capa, nada importante abaixo de y=880, onde ficam os controles do player) está em `graficos/fontes/base.mjs`. Depois do ok dele, levar aos gráficos 06, 08, 12, 14, 16, 18, 20 e 22, que ele já pediu animados.
+> Em 14/12 o Bruno pediu o gráfico 04 animado: usar o `.gif` (ou `.mp4`) de `graficos/`, gerado por `graficos/fontes/04.mjs`. O layout novo (limpo, letra grande, horizontal em 1920x1080 a pedido dele, primeiro quadro completo para servir de capa, nada importante abaixo de y=880, onde ficam os controles do player) está em `graficos/fontes/base.mjs`. Aprovado por ele e aplicado aos 9 gráficos em 14/12. Para atualizar um número, editar `fontes/NN.mjs` e rodar `node` nele da raiz da worktree: saem PNG, MP4 e GIF. Subir o MP4 no LinkedIn.
 > A foto do 19 mostra obra parada com lama, ruim para falar de revenda: trocar por casa pronta antes de 23/12.
 
 > [!warning] O quadro não reflete este calendário
@@ -86,7 +86,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 - [ ] @bruno Post 12 (21/01): topa publicar conta em que o Light Steel Frame sai mais caro que a alvenaria em 10 anos (diferença cai de R$ 75 mil para R$ 55 mil)? As premissas R$ 5.000/m², LSF 6% acima e 30% menos climatização são nossas #pendencia
 - [ ] @bruno Post 11 (18/01): confirmar os 7 itens do que a Berkahn não resolve, que são política comercial #pendencia
 - [ ] @bruno Post 17 (10/02): o plano de inspeção da obra é serviço prestado de verdade? #pendencia
-- [ ] @bruno Post 14 (28/01): pedir a um técnico a zona bioclimática de São Paulo. O artigo no ar diz que passou da 3 para a 2 e isso não foi confirmado. O gráfico cita "zona de SP, fachada escura", então depende da mesma resposta #pendencia
+- [ ] @bruno Post 14 (28/01): pedir a um técnico a zona bioclimática de São Paulo. O artigo no ar diz que passou da 3 para a 2 e isso não foi confirmado. O gráfico agora cita só "zonas 3 a 8 com fachada escura" e não depende dessa resposta; o artigo depende #pendencia
 
 ## Próximos passos, em ordem
 

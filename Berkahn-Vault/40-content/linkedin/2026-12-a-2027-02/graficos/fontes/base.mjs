@@ -14,7 +14,7 @@ const fonte = readFileSync('node_modules/@fontsource-variable/manrope/files/manr
 const W = 1920, H = 1080, FPS_MP4 = 30, FPS_GIF = 25;
 const ABRE = 0.8, SAI = 0.5, TITULO = 0.5, FECHA = 4;
 
-const pagina = ({ titulo, subtitulo, corpo, css = '', fonteDados, seek }) => `<!doctype html><meta charset="utf-8"><style>
+const pagina = ({ titulo, subtitulo, corpo, css = '', fonteDados, fonteLonga = false, seek }) => `<!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:Manrope;src:url(data:font/woff2;base64,${fonte});font-weight:200 800}
 *{margin:0;box-sizing:border-box}
 body{width:${W}px;height:${H}px;background:#F4F2EC;color:#000;font-family:Manrope;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
@@ -22,10 +22,10 @@ body{width:${W}px;height:${H}px;background:#F4F2EC;color:#000;font-family:Manrop
 h1{top:118px;font-size:112px;line-height:1.06;font-weight:600;letter-spacing:-.05em}
 h1 span{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}h1 i{display:block;font-style:normal;white-space:nowrap}
 .sub{top:510px;font-size:40px;line-height:1.35;font-weight:500;color:#4D4D4D;letter-spacing:-.02em}
-.fonte{top:826px;font-size:27px;font-weight:500;color:#666;letter-spacing:-.01em;white-space:nowrap}
+.fonte{bottom:217px;font-size:27px;font-weight:500;color:#666;letter-spacing:-.01em}.fonte.longa{font-size:23px;line-height:1.4}
 .marca{top:938px;font-size:34px;font-weight:700;letter-spacing:-.02em}
 ${css}</style><h1 class="esq">${titulo.map(l => `<span><i>${l}</i></span>`).join('')}</h1>
-<p class="esq sub">${subtitulo}</p>${corpo}<p class="dir fonte">${fonteDados}</p><p class="esq marca">berkahn.com.br</p>
+<p class="esq sub">${subtitulo}</p>${corpo}<p class="dir fonte${fonteLonga ? ' longa' : ''}">${fonteDados}</p><p class="esq marca">berkahn.com.br</p>
 <script>
 const clamp=t=>Math.min(1,Math.max(0,t)), sai=t=>1-(1-clamp(t))**5, todos=s=>[...document.querySelectorAll(s)];
 const num=(v,c=2)=>v.toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});
