@@ -8,10 +8,10 @@ tags:
   - domain/lsf
   - domain/mercado
 ai_summary: "Pauta b443ce0f (funde a retrospectiva 2026 com as tendências 2027 da pauta 97c76168). Lê 2026 pelo mercado e pela tecnologia, sem repetir os índices do post de 30/12: lançamentos voltados à classe média caíram 36% de janeiro a novembro, a confiança da construção caiu 4,9 pontos em novembro, a EC 141/2026 reduz a jornada para 42 h em dez/2026 e 40 h em dez/2027, a CBS substitui PIS/Cofins em 2027 e o BIM chega às obras federais de média relevância em 2028. Conclusão: em 2027 o gargalo é hora de canteiro, o que favorece sistemas industrializados como o Light Steel Frame. Substitui tendencias-construcao-modular-2025 (sugerir redirect)."
-status: draft
+status: published
 projeto: blog
 slug: tendencias-construcao-2027
-data_publicacao: "2027-01-04"
+data_publicacao: 2026-12-14
 title: "Tendências da construção em 2027: o que 2026 deixou para quem vai construir"
 seo_title: "Tendências da Construção 2027: Menos Horas de Canteiro"
 description: "Lançamentos em queda, jornada de 42 horas, CBS no lugar do PIS/Cofins e BIM nas obras públicas. O que 2026 mudou e as tendências da construção para 2027."
@@ -26,7 +26,7 @@ category: Mercado e Custos
 read_time: 7 min
 author: Equipe Berkahn
 answer_summary: "A principal tendência da construção em 2027 é a escassez de hora de canteiro. A Emenda Constitucional 141/2026 reduz a jornada máxima para 42 horas semanais a partir de 16/12/2026 e para 40 horas a partir de 16/12/2027, e o SindusCon-SP estima de 6% a 7% a mais no custo por unidade. Ao mesmo tempo, os lançamentos voltados à classe média caíram 36% entre janeiro e novembro de 2026, a CBS substitui PIS e Cofins em 1º de janeiro de 2027 e o BIM passa a valer para obras federais de média relevância em 2028. Sistemas industrializados, que deslocam horas do canteiro para a fábrica, ganham espaço."
-supabase_id: ""
+supabase_id: 11b5e85f-f31a-410f-a60b-d6ed6361552c
 url_final: "https://www.berkahn.com.br/atualidades/tendencias-construcao-2027"
 contextos_aplicados:
   - berkahn-brand
