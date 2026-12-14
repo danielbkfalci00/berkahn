@@ -6,12 +6,17 @@ tags:
   - project/blog
   - project/linkedin
   - status/active
-ai_summary: "Handoff de 14/12/2026 do lote de conteúdo de dezembro a fevereiro: 23 posts de LinkedIn escritos, 4 artigos atualizados no ar, 10 artigos novos esperando as capas do Codex, 4 decisões do Bruno e um bloqueio de vínculo no card de steel frame contra alvenaria."
+ai_summary: "Handoff de 14/12/2026 do lote de conteúdo de dezembro a fevereiro: 23 posts de LinkedIn escritos, 4 artigos atualizados no ar, 9 gráficos horizontais animados, 10 artigos novos com capa escolhida e prontos para publicar depois do merge, 4 decisões do Bruno e um bloqueio de vínculo no card de steel frame contra alvenaria."
 status: active
 projeto: blog
 ---
 
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
+
+> [!tip] Por onde começar
+> 1. Carrossel do cronograma (post 03): sai em **21/12** e só tem o roteiro.
+> 2. Foto nova para o post 19 (revenda), que sai em **23/12**.
+> 3. Publicar os 10 artigos novos, passo a passo abaixo. O primeiro post deles é em 04/01.
 
 Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [[copy-sem-travessao]] · [[workflow-conteudo]] · [[quadro-conteudo]].
 
@@ -19,15 +24,17 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 - Dois posts de LinkedIn por semana até 28/02/2027, com parte deles em gráfico e dado (pedido dos sócios). As demais capas seguem com foto de obra ou casa.
 - Blog pode ser publicado todo de uma vez. O LinkedIn é agendado por ele, à mão.
-- Imagens são geradas por ele no Codex. Em 14/12 ele disse que já estava rodando.
+- Fotos são geradas por ele no Codex. As 50 das capas novas ficaram prontas em 14/12.
+- Gráficos do LinkedIn: horizontais, limpos, minimalistas e com movimento. Ele reprovou o formato vertical com letra pequena e a capa em branco.
 
 ## Onde está tudo
 
-- Worktree: `.worktrees/conteudo-dez`, branch `conteudo/dez-fev`. Tem `.env.local` e `node_modules` (junction para `.worktrees/feedback-triage/node_modules`; não apagar aquela worktree antes desta).
+- Worktree: `.worktrees/conteudo-dez`, já mergeada até o PR #165; o restante saiu da branch `conteudo/calendario-18-dez`. Para seguir, criar branch nova a partir de `origin/main` depois do merge dela. Tem `.env.local` e `node_modules` (junction para `.worktrees/feedback-triage/node_modules`; não apagar aquela worktree antes desta).
 - Pacote: `Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/`
   - `NN-<data>.txt`: texto de cada post
   - `NN-carrossel.md`: roteiro dos slides de 03, 09 e 17
-  - `graficos/`: MP4, GIF e PNG horizontais (1920x1080) de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/`, rodar da raiz da worktree
+  - `graficos/`: MP4, GIF e PNG horizontais (1920x1080) de 04, 06, 08, 12, 14, 16, 18, 20 e 22; geradores em `graficos/fontes/`, rodar da raiz da worktree. Motor em `base.mjs`, peças (barras, linhas, colunas) em `pecas.mjs`
+  - `capas/`: foto escolhida de cada artigo novo, `<slug>-blog.jpg` e `<slug>-linkedin.jpg`. As outras 4 variações de cada um estão só no checkout principal, em `Docs/banco-imagens/capas-blog/2026-12-codex/`, com `INDEX.md`
   - `dados/<slug>.json`: payload do `produzir`
   - `notas/NN.md`: fontes e pendências de cada post
   - `prompts/` e [[PROMPT-CODEX]]: capas dos 10 artigos novos
@@ -40,7 +47,9 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 - PR #164 mergeado em 14/12 por ordem do Bruno (`c080fd7`): capas de 6 artigos que davam 404. As 6 respondem 200 em produção.
 - Atualizados e no ar: `cronograma-obra-steel-frame`, `telhado-steel-frame-tipos-custo-m2`, `construir-em-2027-vale-a-pena`, `orcamento-obra-steel-frame`.
 - Os 23 posts passaram no `check-linkedin` e no `check-lote-linkedin`.
-- Entregues ao Bruno no chat: posts 01 a 06. **Faltam entregar 07 a 23.** Não há confirmação de que 01 (13/12) saiu no LinkedIn; o card segue `aprovado`, sem data de publicação.
+- Entregues ao Bruno no chat: textos 01 a 06 e os 9 vídeos de gráfico. **Faltam entregar os textos 07 a 23 e as fotos.** O texto do 19 vai antes, por causa de 23/12.
+- O 02 foi agendado por ele para 16/12. Do 04 (18/12) ele recebeu o vídeo horizontal e o texto, sem confirmar o agendamento. Do 01 (13/12) não há confirmação; o card segue `aprovado`, sem data de publicação.
+- Nenhum vídeo foi testado no LinkedIn por nós. Subir o MP4: o GIF horizontal deixa um rastro leve.
 
 ## Calendário
 
@@ -52,27 +61,27 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 | 04 | **18/12** | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
 | 05 | 28/12 | casa-alto-padrao-steel-frame | 543ac6b4-c2fe-48ea-8c98-0c92ed233153 | foto | no ar, patch de números pendente |
 | 06 | 30/12 | construir-em-2027-vale-a-pena | e5126d1a-5caf-46aa-9dc9-9cd5d7bb27a0 | gráfico | atualizado |
-| 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, sem capa |
-| 08 | 07/01 | preco-steel-frame-cub-incc-2023-2026 | 5965ee71-4cf0-4eac-95da-6aec8450a3c3 | gráfico | novo, sem capa |
-| 09 | 11/01 | contrato-obra-art-rrt-cronograma | 0c6e6dc4-6339-4891-b328-317f2e0c58d2 | carrossel | novo, sem capa |
-| 10 | 14/01 | laje-seca-steel-frame | 51d15b78-68f3-4d80-b587-5dbad8a6c68e | foto | novo, sem capa |
+| 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, capa pronta |
+| 08 | 07/01 | preco-steel-frame-cub-incc-2023-2026 | 5965ee71-4cf0-4eac-95da-6aec8450a3c3 | gráfico | novo, capa pronta |
+| 09 | 11/01 | contrato-obra-art-rrt-cronograma | 0c6e6dc4-6339-4891-b328-317f2e0c58d2 | carrossel | novo, capa pronta |
+| 10 | 14/01 | laje-seca-steel-frame | 51d15b78-68f3-4d80-b587-5dbad8a6c68e | foto | novo, capa pronta |
 | 11 | 18/01 | steel-frame-vantagens-desvantagens | 09e83ca8-d1a5-4bfc-92fa-982d92633588 | foto | no ar, revisão em espera |
 | 12 | 21/01 | steel-frame-vs-alvenaria | **sem card, ver bloqueio** | gráfico | no ar, revisão em espera |
 | 13 | 25/01 | orcamento-obra-steel-frame | 69c22026-aa4d-4ef0-a75f-2d17319c09a0 | foto | atualizado |
 | 14 | 28/01 | steel-frame-esquenta-conforto-termico | 7994d19a-9891-4598-8547-88e385a11c48 | gráfico | no ar, zona climática a conferir |
-| 15 | 01/02 | iptu-2027-sao-paulo-casa-nova | 93659929-799d-46f8-95b3-d923e922b360 | foto | novo, sem capa |
-| 16 | 04/02 | selic-2027-financiamento-construcao | 5db52d60-dc13-43ad-afc1-546afea238c4 | gráfico | novo, sem capa |
-| 17 | 10/02 | checklist-fiscalizar-obra-steel-frame | 3228a4d7-484b-47c4-a330-7a22c238f78c | carrossel | novo, sem capa |
-| 18 | 12/02 | obra-epoca-de-chuva-steel-frame | a24b9612-3bbd-409e-b7f1-1afcc6ed1ce4 | gráfico | novo, sem capa |
+| 15 | 01/02 | iptu-2027-sao-paulo-casa-nova | 93659929-799d-46f8-95b3-d923e922b360 | foto | novo, capa pronta |
+| 16 | 04/02 | selic-2027-financiamento-construcao | 5db52d60-dc13-43ad-afc1-546afea238c4 | gráfico | novo, capa pronta |
+| 17 | 10/02 | checklist-fiscalizar-obra-steel-frame | 3228a4d7-484b-47c4-a330-7a22c238f78c | carrossel | novo, capa pronta |
+| 18 | 12/02 | obra-epoca-de-chuva-steel-frame | a24b9612-3bbd-409e-b7f1-1afcc6ed1ce4 | gráfico | novo, capa pronta |
 | 19 | **23/12** | casa-steel-frame-valoriza-revenda | b2536b68-2de8-4228-930f-f698d814e973 | foto | no ar |
 | 20 | 18/02 | acustica-entrepiso-steel-frame | 10139838-a908-48ed-b321-985d9914c18d | gráfico | no ar |
-| 21 | 22/02 | ampliacao-vertical-steel-frame-sobre-laje | 1ad3bcc0-7faf-4af8-8d2b-4b6062a09fde | foto | novo, sem capa |
-| 22 | 25/02 | ence-obrigatoria-etiqueta-eficiencia-casa | 181cfeae-17c8-4a35-9b55-1109f60a5279 | gráfico | novo, sem capa |
+| 21 | 22/02 | ampliacao-vertical-steel-frame-sobre-laje | 1ad3bcc0-7faf-4af8-8d2b-4b6062a09fde | foto | novo, capa pronta |
+| 22 | 25/02 | ence-obrigatoria-etiqueta-eficiencia-casa | 181cfeae-17c8-4a35-9b55-1109f60a5279 | gráfico | novo, capa pronta |
 | 23 | 28/02 | vida-util-casa-steel-frame | 239dc13e-9d89-41fb-a908-23683a9e0f96 | foto | no ar |
 
 > [!info] Remanejo de 14/12/2026
 > O Bruno agendou o 02 para 16/12 e pediu mais um post em 18/12. O 04 (telhado) saiu de 23/12 para 18/12 e o 19 (revenda) saiu de 15/02 para 23/12. **15/02 ficou vago** e precisa de um tema novo.
-> Em 14/12 o Bruno pediu o gráfico 04 animado: usar o `.gif` (ou `.mp4`) de `graficos/`, gerado por `graficos/fontes/04.mjs`. O layout novo (limpo, letra grande, horizontal em 1920x1080 a pedido dele, primeiro quadro completo para servir de capa, nada importante abaixo de y=880, onde ficam os controles do player) está em `graficos/fontes/base.mjs`. Aprovado por ele e aplicado aos 9 gráficos em 14/12. Para atualizar um número, editar `fontes/NN.mjs` e rodar `node` nele da raiz da worktree: saem PNG, MP4 e GIF. Subir o MP4 no LinkedIn.
+> Os 9 gráficos foram refeitos em 1920x1080, com o visual aprovado por ele. O primeiro quadro é o gráfico completo, porque o LinkedIn o usa de capa, e nada importante passa de y=880, onde ficam os controles do player. Para trocar um número, editar `graficos/fontes/NN.mjs` e rodar `node` nele: saem PNG, MP4 e GIF.
 > A foto do 19 mostra obra parada com lama, ruim para falar de revenda: trocar por casa pronta antes de 23/12.
 
 > [!warning] O quadro não reflete este calendário
@@ -90,14 +99,14 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Próximos passos, em ordem
 
-1. Feito: PR #165 mergeado em 14/12. Trabalhar em branch nova a partir de `origin/main`.
-2. Quando o Codex terminar, conferir `Docs/banco-imagens/capas-blog/2026-12-codex/` (no checkout principal): 150 arquivos e `INDEX.md`. Olhar a variação marcada com `*` de cada artigo antes de usar.
-3. Para cada artigo novo, copiar as imagens para dentro da worktree (o CLI só aceita arquivo do repositório) e rodar:
-   - `node scripts/conteudo/pauta.mjs capa <id> --canal=blog --arquivo=<blog.jpg>` e o mesmo com `--canal=linkedin`
-   - `node scripts/conteudo/pauta.mjs produzir <id> --arquivo=Berkahn-Vault/40-content/blog/drafts/<slug>.md --dados=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/dados/<slug>.json`
-4. Commitar `public/images/img_blog/<slug>/cover.webp`, abrir PR e esperar o deploy **antes** do `publicar`. A capa é servida pelo repositório; publicar antes foi o que causou os 404 do PR #164.
-5. `aprovar <id> --canais=blog --confirmar-aprovacao-humana` e `publicar <id>`. Publicar o 09 antes do 17, que linka para ele. Conferir página e capa com HTTP 200.
-6. Fazer as artes dos carrosséis 03, 09 e 17, que hoje são só roteiro. **O 03 sai em 21/12.**
+1. Mergear o PR da branch `conteudo/calendario-18-dez`, com o ok do Bruno, e esperar o deploy. Ele leva as 10 capas `public/images/img_blog/<slug>/cover.webp`. **Não publicar antes disso**: publicar sem a capa no ar foi o que causou os 404 do PR #164.
+2. Conferir HTTP 200 nas 10 capas em `https://www.berkahn.com.br/images/img_blog/<slug>/cover.webp`.
+3. Em cada artigo novo, com a pauta da tabela:
+   - `node scripts/conteudo/pauta.mjs capa <id> --canal=blog --arquivo=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/capas/<slug>-blog.jpg` e o mesmo com `--canal=linkedin` e `<slug>-linkedin.jpg`
+   - `node scripts/conteudo/pauta.mjs produzir <id> --arquivo=Berkahn-Vault/40-content/blog/drafts/<slug>.md --dados=Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/dados/<slug>.json` (ele regrava o `cover.webp` local com a mesma imagem)
+4. `aprovar <id> --canais=blog --confirmar-aprovacao-humana` e `publicar <id>`. O Bruno já autorizou publicar o blog todo, mas o 17 (checklist) espera a resposta dele sobre o plano de inspeção, e o 07, o 08 e o 22 têm fonte a conferir na lista de revalidação. Publicar o 09 antes do 17, que linka para ele.
+5. Conferir cada página com HTTP 200 e commitar os `.md` que o CLI move para `publicados/`.
+6. Fazer as artes dos carrosséis 03, 09 e 17, que hoje são só roteiro, na mesma linguagem visual dos gráficos (fundo #F4F2EC, Manrope, preto). **O 03 sai em 21/12.** Escolher tema para 15/02.
 7. Gravar texto, capa e data dos posts 03 a 23 nos cards.
 8. Entregar ao Bruno os posts 07 a 23 com as imagens.
 9. Pedir indexação no Search Console dos 4 atualizados e dos 10 novos.
@@ -105,7 +114,8 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 ## Revalidar antes de cada data
 
 - 28/12 e 25/01: CUB R1-A de novembro na tabela oficial do SindusCon-SP. O valor de outubro veio do Portal Dori. O patch do artigo de alto padrão está em `notas/05.md`.
-- 30/12: Focus de 21 e 28/12 e INCC-M de dezembro.
+- 30/12: Focus de 21 e 28/12 e INCC-M de dezembro. Atualizar texto, artigo e gráfico 06 juntos.
+- 28/01: conferir no texto final da NBR 15575-4 o limite de 2,50 usado no gráfico 14, lido na minuta de 2021.
 - 04/01: lançamentos (36%), custo de até 7% e FGV vieram de reportagem secundária. Definição da CBS esperada do Senado até 15/12. Decidir o 301 de `tendencias-construcao-modular-2025` e a pauta `97c76168`.
 - 07/01: série do CUB veio de agregador; conferir no SindusCon-SP.
 - 04/02: Selic, Focus e SGS 20774 depois do Copom de 27/01. Refazer o gráfico 16, que vai até 11/12.
@@ -122,7 +132,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 ## Fora deste lote
 
 - Segurança: `app/admin/documentacoes/[slug]/raw/route.ts` serve HTML sem CSP `sandbox`. Não corrigido.
-- As capas do Codex de novembro (83 MB) só existem no checkout principal, sem versionamento: `Docs/banco-imagens/capas-blog/2026-11-codex/`.
+- As capas do Codex de novembro (83 MB) só existem no checkout principal, sem versionamento: `Docs/banco-imagens/capas-blog/2026-11-codex/`. As originais de dezembro estão na mesma situação.
 
 ## Regras que não mudam
 
