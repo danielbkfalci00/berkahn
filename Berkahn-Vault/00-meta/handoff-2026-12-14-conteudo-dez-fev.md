@@ -14,7 +14,7 @@ projeto: blog
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
 
 > [!tip] Por onde começar
-> 1. Feito em 14/12: carrossel do cronograma (post 03, **21/12**) em `graficos/03-cronograma-obra-steel-frame.pdf`. Falta o Bruno aprovar e agendar.
+> 1. Feito em 14/12: carrossel do cronograma (post 03, **21/12**) em `graficos/03-cronograma-obra-steel-frame.pdf`. Aprovado pelo Bruno em 14/12; ele agenda.
 > 2. Foto nova para o post 19 (revenda), que sai em **23/12**.
 > 3. Publicar os 4 artigos novos que faltam (07, 08, 17 e 22), depois da conferência ou decisão de cada um. O post 07 sai em 04/01.
 
