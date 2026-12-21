@@ -1,7 +1,7 @@
 ---
 tipo: context
 criado: 2026-04-13
-atualizado: 2026-05-21
+atualizado: 2026-12-21
 tags:
   - ai/context
   - project/site
@@ -39,6 +39,22 @@ A Berkahn existe para trazer três coisas para a construção civil:
 1. **Leveza** — estruturas mais leves, processos mais ágeis
 2. **Previsibilidade** — cronograma e orçamento cumpridos
 3. **Limpeza** — obra seca, sem desperdício
+
+### Quem a gente quer ser (proposta de 21/12/2026, falta o Bruno aprovar)
+
+**Em uma frase, para uso interno:** a construtora que entrega casas e obras de médio e grande porte em Light Steel Frame com qualidade, com escopo e preço claros antes da obra, e que quer levar esse jeito de construir a cada vez mais gente. Cada parte responde a um dado do /admin de 21/12/2026: preço é a primeira dúvida de quem pesquisa, perdemos leads para a alvenaria quando a comparação não fica clara e obra pequena não fecha.
+
+| | |
+|---|---|
+| Para quem | Quem vai construir casa de 200 m² ou mais, de R$ 500 mil a 2 milhões, e quem administra imóvel comercial |
+| Problema | Medo de estourar orçamento e prazo, sem conseguir conferir o que a construtora promete |
+| O que oferecemos | Projeto e obra em Light Steel Frame, com escopo e preço definidos antes do canteiro |
+| Por que acreditar | Número com fonte, foto da nossa obra, e a gente diz quando o sistema não serve |
+| O que não somos | A mais barata, kit de casa, casa compacta, promessa de casa pronta em poucas semanas |
+
+**Três linhas do LinkedIn:** marca (quem somos, no que acreditamos, pessoas e parceiros), sistema (as dúvidas sobre Light Steel Frame) e conta (custo, prazo, contrato e a comparação com alvenaria). O alcance depende mais de comentário e compartilhamento dos sócios do que do assunto. Regra em [[2026-12-regra-de-conteudo]]. Distribuição em `40-content/linkedin/2026-12-a-2027-02/calendario.md`.
+
+**Limite de prova:** há uma obra em andamento com fotos desde 12/2026. Isso permite dizer "nesta obra". Não permite falar em dezenas de obras nem em histórico de entregas.
 
 ### Segmentos
 - **Residencial alto padrão** — ticket médio R$ 500k-2M

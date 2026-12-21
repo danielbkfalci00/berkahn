@@ -1,0 +1,9 @@
+A NBR 14432, norma brasileira de resistência ao fogo, pede 30 minutos para a estrutura de uma casa de até dois pavimentos. É o tempo que a estrutura precisa ficar de pé para as pessoas saírem e o fogo ser combatido.
+
+Numa casa em Light Steel Frame, esse tempo depende da parede montada. O aço mantém toda a resistência até cerca de 400 °C, segundo o Eurocode 3, e perde capacidade acima disso. Por isso o perfil fica protegido por placas de gesso e lã mineral, e o projeto define quantas placas cada parede leva, com placa resistente ao fogo onde a exigência é maior.
+
+A conta segue a mesma norma que vale para a alvenaria e é feita no projeto, parede por parede, e o artigo explica cada camada.
+
+https://www.berkahn.com.br/atualidades/steel-frame-fogo-incendio?utm_source=linkedin&utm_medium=social&utm_campaign=post-organico
+
+#LightSteelFrame #SegurancaContraIncendio #ConstrucaoCivil

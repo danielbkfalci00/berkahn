@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-14
-atualizado: 2026-12-14
+atualizado: 2026-12-21
 tags:
   - project/blog
   - project/linkedin
@@ -13,8 +13,11 @@ projeto: blog
 
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
 
+> [!warning] Datas substituídas em 21/12/2026
+> O calendário que vale é `40-content/linkedin/2026-12-a-2027-02/calendario.md`: 3 posts por semana, com institucionais. A tabela, o "Por onde começar" e as datas abaixo ficam como histórico. Pautas, bloqueios e revalidações continuam valendo.
+
 > [!tip] Por onde começar
-> 1. **23/12, post 19 (revenda):** falta a foto de casa pronta. O Bruno gera no Codex com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`. Quando sair, escolher a melhor, conferir o recorte 1080x1350 e entregar com o texto `19-2026-12-23.txt`. O banco foi revisto e não tem foto que sirva.
+> 1. **23/12, post 19 (revenda):** falta a foto de casa pronta. O Bruno gera no Codex com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`. Quando sair, escolher a melhor, conferir o recorte 1080x1350 e entregar com o texto `19-2027-03-08.txt`. O banco foi revisto e não tem foto que sirva.
 > 2. **28/12 e 30/12, posts 05 e 06:** em 14/12 o 05 passou para o CUB R1-A de novembro (R$ 3.270,32, cerca de R$ 981 mil para 300 m²) e o Focus do 06 seguia em 13%. Falta: R1-A no PDF oficial, patch do artigo 05 (`notas/05.md`), Focus de 21 e 28/12 e INCC-M de dezembro.
 > 3. **Feito em 14/12:** artigos 07 e 08 conferidos e publicados (ver Feito). Faltam os artigos 17 e 22, e o vídeo do gráfico 08 refeito precisa ser reenviado ao Bruno.
 > 4. **11/01, post 09:** fazer a arte do carrossel.
@@ -160,7 +163,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Regras que não mudam
 
-- Berkahn nunca executou obra: só linguagem de oferta. Não citar Residencial Bandeira nem Vila Juquehy.
+- Desde 21/12/2026 há uma obra em andamento com fotos: pode dizer "nesta obra", nunca volume nem histórico de entregas. Não citar Residencial Bandeira nem Vila Juquehy.
 - Público de 200 m² ou mais, ticket de R$ 500 mil a 2 milhões.
 - Sem travessão em copy. `30-prompts/` é travado.
 - O CLI exige UUID completo, e `read_time` no JSON tem de ser número.

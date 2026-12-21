@@ -1,15 +1,15 @@
 ---
 tipo: projeto
 criado: 2026-05-22
-atualizado: 2026-12-14
+atualizado: 2026-12-21
 tags:
   - project/linkedin
   - status/active
-ai_summary: Hub do LinkedIn. Calendário de 23 posts até 28/02/2027 em andamento (ver handoff de 14/12/2026), com 16 e 18/12 agendados. Histórico: a pauta de projeto integrado foi reconciliada como publicada em 30/09/2026; a próxima peça na ordem do quadro é instalações internacionais para casas de alto padrão.
+ai_summary: Hub do LinkedIn. Calendário de 44 posts, 3 por semana, de 21/12/2026 a 31/03/2027 em calendario.md do pacote. Histórico: a pauta de projeto integrado foi reconciliada como publicada em 30/09/2026; a próxima peça na ordem do quadro é instalações internacionais para casas de alto padrão.
 status: active
 projeto: linkedin
 kpi_publicados: 9
-kpi_meta_publicados_semanal: 1
+kpi_meta_publicados_semanal: 3
 kpi_engajamento_medio: 0
 kpi_artigos_linkados: 0
 kpi_atualizado_em: 2026-12-14
@@ -47,9 +47,15 @@ Em 14/12/2026 o quadro tem 9 posts com data de publicação registrada. Contagem
 
 - [ ] **Cadência abaixo da meta**: 3 posts arquivados vs 38 artigos do blog — só ~8% dos artigos viraram post
 - [x] ~~**Rastreamento bidirecional inexiste**~~ — resolvido em 2026-08-06 pelo quadro de conteúdo. Não era caso de backfill de frontmatter: a pauta tem `post_id` como FK de verdade, então o vínculo post ↔ artigo é uma constraint, não uma convenção que alguém precisa lembrar de preencher. Os 22 cards de LinkedIn do acervo já nascem vinculados. Ver [[quadro-conteudo]]
-- [ ] **Engajamento não tracked**: sem captura de métricas (likes, comments, reach)
+- [ ] **Engajamento sem captura automática**: 12 meses lidos à mão no painel em 21/12/2026, em [[dados-desempenho-dez-2026]]
 
 ## Próximos 7 dias
+
+> [!info] Calendário de 21/12/2026
+> 3 posts por semana até 31/03/2027, um de marca, um de sistema e um de conta. Regra em [[2026-12-regra-de-conteudo]]. Datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`, que substitui as do handoff.
+> Esta semana: 21/12 cronograma, 22/12 post de marca, 23/12 vídeo da laje seca.
+> Em 21/12 a regra foi refeita com os dados do /admin (busca, leitura, 76 leads) e dos 47 posts do LinkedIn, em [[dados-desempenho-dez-2026]]. O alcance depende de comentário e compartilhamento dos sócios na primeira hora. 38 dos 44 textos estão prontos e verificados; faltam o 32 e cinco de marca que dependem de fato real.
+> O painel do LinkedIn mostra 01, 02 e 04 publicados em 14, 16 e 18/12, os três que o handoff de 14/12 registra como agendados.
 
 > [!info] Handoff de 14/12/2026
 > Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].

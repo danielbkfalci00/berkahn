@@ -1,0 +1,11 @@
+No verão, a desconfiança com parede leve volta a toda conversa de projeto, e a norma permite responder com número.
+
+Uma parede de Light Steel Frame com lã de vidro tem transmitância de 0,70 W/m²K, segundo estudo publicado nos anais do ENCAC. Um tijolo cerâmico de 14 cm com emboço fica em 2,48, pela NBR 15220-3. Quanto menor o número, menos calor atravessa a parede.
+
+O ponto fraco do sistema está em outro lugar, porque a parede guarda pouca massa térmica. Isso leva o projeto à simulação anual, e nela quem decide a temperatura da sala é o sombreamento das janelas e a cobertura.
+
+Numa casa grande, vale gastar mais tempo de projeto no telhado e nas aberturas do que na parede. O artigo traz os limites da norma em São Paulo e as cinco decisões de projeto que mais pesam no calor da casa.
+
+https://www.berkahn.com.br/atualidades/steel-frame-esquenta-conforto-termico?utm_source=linkedin&utm_medium=social&utm_campaign=post-organico
+
+#LightSteelFrame #SteelFrame #ConfortoTermico #NBR15575

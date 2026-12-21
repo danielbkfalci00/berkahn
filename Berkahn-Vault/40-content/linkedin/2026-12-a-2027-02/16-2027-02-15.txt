@@ -1,0 +1,9 @@
+Quem financia R$ 1 milhão para construir uma casa não paga a Selic. A taxa do contrato depende da linha de crédito em que o financiamento se enquadra.
+
+Segundo o Banco Central, o crédito imobiliário para pessoa física ficou entre 10% e 11,6% ao ano nos últimos meses, enquanto as linhas com taxa de mercado chegaram a 14,05% em outubro. Num financiamento longo, essa diferença muda bastante a primeira parcela.
+
+Por isso, num projeto em Light Steel Frame, a gente olha primeiro para o que o cliente controla: a entrada, o valor financiado e os meses de obra pagando juros sobre as parcelas já liberadas. A simulação completa está no artigo, para definir quanto financiar antes de pedir a proposta ao banco.
+
+https://www.berkahn.com.br/atualidades/selic-2027-financiamento-construcao?utm_source=linkedin&utm_medium=social&utm_campaign=post-organico
+
+#LightSteelFrame #Financiamento #ConstrucaoCivil #AltoPadrao

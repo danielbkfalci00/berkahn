@@ -1,0 +1,9 @@
+A NBR 15575-3 mede o barulho de passo entre andares, e quanto menor o número, mais silencioso o piso. Num ensaio de campo publicado em 2014 na revista Acústica e Vibrações, a mesma laje com o mesmo contrapiso deu 60 dB com laminado sobre manta resiliente e 78 dB com porcelanato, e só o acabamento levou o piso da faixa intermediária para a mínima.
+
+Esse critério da norma vale entre unidades autônomas. Num sobrado, a suíte e a sala fazem parte da mesma unidade, então nenhuma faixa é obrigatória ali, e a meta precisa vir do contrato.
+
+Em Light Steel Frame, tratamos a faixa desejada como meta de projeto, com manta e espessura escritas no executivo, para que o silêncio dependa da especificação e não do piso escolhido no fim da obra. O artigo mostra como transformar a meta em cláusula com ensaio de verificação.
+
+https://www.berkahn.com.br/atualidades/acustica-entrepiso-steel-frame?utm_source=linkedin&utm_medium=social&utm_campaign=post-organico
+
+#LightSteelFrame #SteelFrame #AcusticaNaConstrucao #NBR15575
