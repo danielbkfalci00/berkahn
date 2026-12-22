@@ -1,7 +1,7 @@
 ---
 tipo: context
 criado: 2026-04-13
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 tags:
   - ai/context
   - project/site
@@ -52,7 +52,7 @@ A Berkahn existe para trazer três coisas para a construção civil:
 | Por que acreditar | Número com fonte, foto da nossa obra, e a gente diz quando o sistema não serve |
 | O que não somos | A mais barata, kit de casa, casa compacta, promessa de casa pronta em poucas semanas |
 
-**Três linhas do LinkedIn:** marca (quem somos, no que acreditamos, pessoas e parceiros), sistema (as dúvidas sobre Light Steel Frame) e conta (custo, prazo, contrato e a comparação com alvenaria). O alcance depende mais de comentário e compartilhamento dos sócios do que do assunto. Regra em [[2026-12-regra-de-conteudo]]. Distribuição em `40-content/linkedin/2026-12-a-2027-02/calendario.md`.
+**Três linhas do LinkedIn:** marca (quem somos, no que acreditamos, pessoas e parceiros, em foto real ou vídeo institucional gravado), sistema (as dúvidas sobre Light Steel Frame) e conta (custo, prazo, contrato e a comparação com alvenaria). O alcance depende mais de comentário e compartilhamento dos sócios do que do assunto. Regra em [[2026-12-regra-de-conteudo]]. Distribuição em `40-content/linkedin/2026-12-a-2027-02/calendario.md`.
 
 **Limite de prova:** há uma obra em andamento com fotos desde 12/2026. Isso permite dizer "nesta obra". Não permite falar em dezenas de obras nem em histórico de entregas.
 

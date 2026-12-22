@@ -1,17 +1,17 @@
 ---
 tipo: documentacao
 criado: 2026-12-21
-atualizado: 2026-12-21
-tags: [project/linkedin, project/blog, status/review, domain/brand]
-ai_summary: "Regra de conteúdo para dez/2026 a mar/2027, tirada do /admin (busca, leitura, leads), do GA4/GSC e dos 47 posts do LinkedIn. Três posts por semana: marca, sistema e conta. O alcance depende de conversa e compartilhamento; o assunto pesa pouco. Institucional fala da empresa, nunca narra serviço de obra."
-status: review
+atualizado: 2026-12-22
+tags: [project/linkedin, project/blog, status/active, domain/brand]
+ai_summary: "Regra de conteúdo para dez/2026 a mar/2027, tirada do /admin (busca, leitura, leads), do GA4/GSC e dos 47 posts do LinkedIn. Três posts por semana: marca, sistema e conta. O alcance depende de conversa e compartilhamento; o assunto pesa pouco. Institucional fala da empresa, nunca narra serviço de obra. Aprovada em 22/12, com vídeos institucionais gravados na linha de marca."
+status: active
 projeto: linkedin
 projetos_relacionados: [linkedin, blog]
 ---
 
 # Regra de conteúdo, dezembro de 2026 a março de 2027
 
-Números em [[dados-desempenho-dez-2026]], com a tabela de posts em `40-content/linkedin/2026-12-a-2027-02/dados/linkedin-posts-2026.csv`. Datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`. Ritmo confirmado pelo Bruno em 21/12: três posts por semana.
+Números em [[dados-desempenho-dez-2026]], com a tabela de posts em `40-content/linkedin/2026-12-a-2027-02/dados/linkedin-posts-2026.csv`. Datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`. Ritmo confirmado pelo Bruno em 21/12: três posts por semana. Regra aprovada pelo Bruno em 22/12 (“pode seguir com tudo”), com o acréscimo de vídeos institucionais.
 
 ## O que os dados dizem
 
@@ -44,7 +44,7 @@ Público: quem vai construir 200 m² ou mais, com investimento de R$ 500 mil a R
 
 | Linha | Pergunta que responde | Forma | Link | O que se mede |
 |---|---|---|---|---|
-| **Marca** | Quem é a Berkahn e para onde vai? | Foto real de pessoas, obra ou encontro | sem link | comentários e compartilhamentos |
+| **Marca** | Quem é a Berkahn e para onde vai? | Foto real ou vídeo institucional gravado, com pessoas, obra ou encontro | sem link | comentários e compartilhamentos |
 | **Sistema** | Dá para confiar em Light Steel Frame? Fogo, vento, umidade, som, calor, parede, laje | Gráfico simples, vídeo curto ou foto real | artigo, no primeiro comentário | comentários |
 | **Conta** | Quanto custa, quanto demora, o que assinar, por que não alvenaria? | Carrossel PDF quando houver tabela, foto ou gráfico | artigo no texto, com UTM | cliques |
 
@@ -58,6 +58,15 @@ Uma de cada por semana. Marca fica no meio da semana.
 
 **Todas.** Uma ideia por post, de 100 a 150 palavras.
 
+## Vídeos institucionais
+
+Entram na linha de marca, gravados de verdade, com gente da Berkahn ou com a obra. Roteiros, formato de gravação e textos em [[roteiros-videos-institucionais]].
+
+- Seis vagas: I3 (06/01), I6 (27/01), I9 (17/02), I13 (17/03), I14 (24/03) e I15 (31/03). Se o vídeo não for gravado a tempo, o post sai com foto e o mesmo texto ajustado.
+- De 30 a 60 segundos, com legenda na tela, porque o feed toca sem som. 61% de quem chega ao site está no celular, então a entrega é em 4:5 (1080x1350).
+- A pessoa fala com as próprias palavras, a partir de tópicos. Nada de texto decorado, trilha de banco de música ou vinheta de logo na abertura.
+- O vídeo mostra e o texto do post fala da empresa, como na foto. Valem o mesmo limite de prova e o `--institucional` do verificador.
+
 ## Distribuição
 
 O dado 1 mostra que esta parte pesa mais que o texto.
@@ -69,7 +78,7 @@ O dado 1 mostra que esta parte pesa mais que o texto.
 
 ## Teste de forma em janeiro
 
-Até 29/01 saem carrossel PDF (03 e 09), foto real (institucionais), vídeo (10, 06 e 14) e foto com texto curto (05, 07, 11). Em 29/01 comparar impressões, comentários e compartilhamentos por forma. A forma que ganhar ocupa mais espaço em fevereiro e março. O mesmo vale para o teste de link no texto contra link no primeiro comentário.
+Até 29/01 saem carrossel PDF (03 e 09), foto real (institucionais), vídeo institucional (I3, se gravado, e I6), vídeo de gráfico (10, 06 e 14) e foto com texto curto (05, 07, 11). Em 29/01 comparar impressões, comentários e compartilhamentos por forma. A forma que ganhar ocupa mais espaço em fevereiro e março. O mesmo vale para o teste de link no texto contra link no primeiro comentário.
 
 ## Limite de prova
 

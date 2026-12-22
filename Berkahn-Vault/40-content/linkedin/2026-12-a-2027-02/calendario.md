@@ -1,9 +1,9 @@
 ---
 tipo: documentacao
 criado: 2026-12-21
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 tags: [project/linkedin, status/active]
-ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta), 38 com texto pronto e verificado em 21/12; faltam o 32 e cinco de marca que dependem de fato real. Um movimento de blog por semana."
+ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta). Regra aprovada em 22/12; seis posts de marca viram vídeo institucional gravado. Faltam texto o 32 (custo 2027) e o I12. Um movimento de blog por semana."
 status: active
 projeto: linkedin
 ---
@@ -13,7 +13,7 @@ projeto: linkedin
 > [!info] Fonte única de datas
 > Três posts por semana, um de cada linha: marca, sistema e conta. A regra está em [[2026-12-regra-de-conteudo]]. O Bruno agenda à mão. O texto é o `NN-<data>.txt` desta pasta; os de marca começam com `I`. Refeito em 21/12/2026 depois da leitura dos números do ano.
 
-São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 e 04 deste lote já publicados em 14, 16 e 18/12 pelo perfil de Bruno Falci, por isso não entram de novo. "Pauta" quer dizer tema e formato definidos, sem texto. Em 21/12 todos os textos foram cortados para uma ideia, de 100 a 150 palavras e até três números, e passaram no `check-linkedin` e no `check-lote-linkedin`. Faltam texto o 32, que depende da edição 2027 do artigo de custo, e cinco posts de marca que dependem de fato real (I9, I12 a I15).
+São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 e 04 deste lote já publicados em 14, 16 e 18/12 pelo perfil de Bruno Falci, por isso não entram de novo. "Pauta" quer dizer tema e formato definidos, sem texto. Em 21/12 todos os textos foram cortados para uma ideia, de 100 a 150 palavras e até três números, e passaram no `check-linkedin` e no `check-lote-linkedin`. Em 22/12 o Bruno aprovou a regra e confirmou vídeos institucionais. Seis posts de marca viraram vídeo gravado, com roteiro em [[roteiros-videos-institucionais]], e ganharam texto. Faltam o 32, que depende da edição 2027 do artigo de custo, e o I12, que só sai com uma profissional real.
 
 > [!note] Cards do admin, 21/12
 > Os cards de 07, 08, 09, 10, 15, 16, 17, 18, 21 e 22 receberam o texto e a data deste calendário. Os de 03, 05, 06, 11, 12, 13, 14, 19, 20 e 23 guardam o texto antigo da mesma pauta, em boa parte já publicado entre setembro e novembro, e não foram alterados. Para esses, o texto deste lote está só no arquivo `.txt`. Os posts 24 a 31 e os de marca não têm card.
@@ -39,14 +39,14 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 04/01 seg | 07 | Conta | O que muda na construção em 2027 | foto | pronto |
-| 06/01 qua | I3 | Marca | Que empresa a gente quer ser | foto dos sócios ou da obra | texto pronto, aprovar posicionamento |
+| 06/01 qua | I3 | Marca | Que empresa a gente quer ser | vídeo de um sócio, 45 s (V1); plano B foto | texto pronto, posicionamento aprovado em 22/12 |
 | 08/01 sex | 14 | Sistema | Calor e parede leve | gráfico em vídeo | pronto, conferir zona climática no artigo |
 
 ## Semana 4, 11/01 a 15/01
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 11/01 seg | 09 | Conta | Contrato, ART e cláusulas | carrossel PDF | texto pronto, falta a arte |
+| 11/01 seg | 09 | Conta | Contrato, ART e cláusulas | carrossel PDF, 10 slides | pronto, `graficos/09-contrato-obra-art-rrt-cronograma.pdf` |
 | 13/01 qua | I4 | Marca | A equipe e o ambiente de obra | foto da equipe | texto pronto, falta autorização de imagem |
 | 15/01 sex | 18 | Sistema | Chuva e calendário de obra | gráfico em vídeo | pronto |
 
@@ -62,9 +62,9 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 26/01 ter | 24 | Sistema | Fogo: quanto tempo a parede segura | gráfico da parede | pronto, retoma o post com mais comentários do ano antes da revisão de 29/01 |
-| 27/01 qua | I6 | Marca | Mostrar o sistema a quem nunca viu | vídeo da obra, 40 s | texto pronto, falta gravar |
-| 29/01 sex | 32 | Conta | Custo por m² em 2027 | carrossel PDF | pauta, escrever com os números da edição 2027 do artigo (11/01) |
+| 26/01 ter | 24 | Sistema | Fogo: quanto tempo a parede segura | gráfico da parede em vídeo | pronto, `graficos/24-steel-frame-fogo-incendio.mp4`; texto corrigido em 22/12 (dispensa até 750 m²) |
+| 27/01 qua | I6 | Marca | Mostrar o sistema a quem nunca viu | vídeo da obra, 40 s (V2) | texto pronto, falta gravar |
+| 29/01 sex | 32 | Conta | Custo por m² em 2027 | carrossel PDF, 7 slides | pronto, `graficos/32-custo-steel-frame-m2-2027.pdf`; só publicar depois da edição 2027 do artigo no ar |
 
 ## Semana 7, 01/02 a 05/02
 
@@ -78,7 +78,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 10/02 qua | 17 | Conta | 20 pontos para fiscalizar a obra | carrossel PDF | texto pronto, falta arte e publicar o artigo |
+| 10/02 qua | 17 | Conta | 20 pontos para fiscalizar a obra | carrossel PDF, 10 slides | pronto, `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf`; depende de publicar o artigo em 25/01 |
 | 11/02 qui | I8 | Marca | O que é entregar com qualidade | fotos do avanço da obra | texto pronto, faltam fotos |
 | 12/02 sex | 20 | Sistema | Ruído de passo como meta de contrato | gráfico em vídeo | pronto |
 
@@ -87,7 +87,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 15/02 seg | 16 | Conta | Selic e taxa do financiamento | gráfico em vídeo | texto cortado, atualizar números depois do Copom de 27/01 |
-| 17/02 qua | I9 | Marca | Quem faz a Berkahn | retratos reais | pauta, faltam as respostas da lista abaixo |
+| 17/02 qua | I9 | Marca | Quem faz a Berkahn | vídeo dos três sócios, 60 s (V3) | texto pronto, falta gravar |
 | 19/02 sex | 21 | Sistema | Subir um andar sobre a laje | foto | pronto |
 
 ## Semana 10, 22/02 a 26/02
@@ -95,8 +95,8 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 22/02 seg | 13 | Conta | Comparar propostas pelo escopo | foto | pronto, trocar pelo CUB mais recente |
-| 24/02 qua | I10 | Marca | Preço em três etapas antes da obra | carrossel PDF | texto pronto, usa as etapas do site |
-| 26/02 sex | 25 | Sistema | O prédio de 10 andares no teste de terremoto | gráfico em vídeo | pronto |
+| 24/02 qua | I10 | Marca | Preço em três etapas antes da obra | carrossel PDF, 6 slides | pronto, `graficos/I10-preco-em-tres-etapas.pdf` |
+| 26/02 sex | 25 | Sistema | O prédio de 10 andares no teste de terremoto | gráfico em vídeo | pronto, `graficos/25-steel-frame-terremoto-teste-cfs10.mp4` |
 
 ## Semana 11, 01/03 a 05/03
 
@@ -104,7 +104,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 |---|---|---|---|---|---|
 | 01/03 seg | 22 | Conta | Etiqueta de eficiência energética | gráfico em vídeo | texto pronto, falta publicar o artigo |
 | 03/03 qua | I11 | Marca | Por que publicamos preço | foto da equipe | texto pronto, depende da edição 2027 do artigo; se houver encontro com parceiro, troca |
-| 05/03 sex | 26 | Sistema | O que tem dentro da parede e qual a espessura | gráfico em corte | pronto |
+| 05/03 sex | 26 | Sistema | O que tem dentro da parede e qual a espessura | gráfico em corte, em vídeo | pronto, `graficos/26-anatomia-parede-steel-frame.mp4` |
 
 ## Semana 12, 08/03 a 12/03
 
@@ -112,38 +112,38 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 |---|---|---|---|---|---|
 | 08/03 seg | 19 | Conta | Revenda e avaliação do banco | foto | texto pronto, falta foto de casa pronta |
 | 10/03 qua | I12 | Marca | Mulheres na construção | foto real | pauta, só com uma profissional real contando a própria história |
-| 12/03 sex | 27 | Sistema | NBR 16970, a norma do Light Steel Frame | gráfico ou foto | pronto |
+| 12/03 sex | 27 | Sistema | NBR 16970, a norma do Light Steel Frame | gráfico em vídeo | pronto, `graficos/27-normas-light-steel-frame-brasil.mp4` |
 
 ## Semana 13, 15/03 a 19/03
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 15/03 seg | 28 | Conta | Reforma tributária: empreitada ou casa pronta | carrossel PDF | texto pronto, conferir com o artigo atualizado em 15/03 e com contador |
-| 17/03 qua | I13 | Marca | Mais gente conhecendo o sistema por dentro | vídeo na obra | pauta, depende de visita real |
-| 19/03 sex | 29 | Sistema | Vento forte e a casa amarrada ao chão | gráfico | pronto |
+| 17/03 qua | I13 | Marca | Mais gente conhecendo o sistema por dentro | vídeo de visita, 40 s (V4) | texto pronto, só sai se a visita acontecer |
+| 19/03 sex | 29 | Sistema | Vento forte e a casa amarrada ao chão | gráfico em vídeo | pronto, `graficos/29-steel-frame-aguenta-vento-forte.mp4` |
 
 ## Semana 14, 22/03 a 25/03 (Páscoa)
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 22/03 seg | 30 | Conta | Terreno quitado como entrada do financiamento | gráfico | pronto, conferir o teto do SFH na véspera |
-| 24/03 qua | I14 | Marca | O que aprendemos nesta obra | fotos da obra | pauta, com quem coordena a obra |
-| 25/03 qui | 31 | Sistema | Terreno, sondagem e fundação | foto | pronto |
+| 22/03 seg | 30 | Conta | Terreno quitado como entrada do financiamento | gráfico em vídeo | pronto, `graficos/30-terreno-como-entrada-financiamento.mp4`; conferir o teto do SFH na véspera |
+| 24/03 qua | I14 | Marca | O que aprendemos nesta obra | vídeo de quem coordena a obra, 60 s (V5) | texto pronto, falta gravar |
+| 25/03 qui | 31 | Sistema | Terreno, sondagem e fundação | foto | texto pronto, falta foto: `prompts/terreno-em-declive-quanto-encarece.prompt.txt` |
 
 ## Semana 15, 29/03 a 02/04
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 29/03 seg | 08 | Conta | Orçamento antigo corrigido pelo CUB | gráfico em vídeo | pronto, atualizar com o CUB de fevereiro |
-| 31/03 qua | I15 | Marca | O primeiro trimestre da Berkahn | foto da equipe | pauta, com os números do trimestre |
+| 31/03 qua | I15 | Marca | O primeiro trimestre da Berkahn | vídeo de um sócio, 45 s (V6) | texto pronto, ajustar ao que for dito |
 
 ## Blog, um movimento por semana
 
 | Semana | Página | O que fazer | Motivo |
 |---|---|---|---|
-| 21/12 | laje-seca-steel-frame, iptu-2027-sao-paulo-casa-nova e contrato-obra-art-rrt-cronograma | pedir indexação no Search Console | fora do índice e com post neste calendário (10, 15 e 09) |
+| 21/12 | laje-seca-steel-frame, iptu-2027-sao-paulo-casa-nova e contrato-obra-art-rrt-cronograma | pedir indexação no Search Console; em 22/12 o Chrome desta máquina abriu o Search Console sem nenhuma propriedade, então o pedido fica com quem tem acesso a sc-domain:berkahn.com.br | fora do índice e com post neste calendário (10, 15 e 09) |
 | 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição | 9 mil impressões, CTR de 0,3% e 0,2% |
-| 11/01 | custo-steel-frame-m2-2026 | edição 2027, mesma URL | 42% dos cliques do site, e a busca vai trocar de ano |
+| 11/01 | custo-steel-frame-m2-2026 | edição 2027, mesma URL; draft pronto em `blog/drafts/custo-steel-frame-m2-2026-edicao-2027.md`, aguarda Aprovo | 42% dos cliques do site, e a busca vai trocar de ano. A versão no ar tem o popular de abril que a fonte refez em 01/12 e percentuais de projeto e gerenciamento que a fonte não publica mais |
 | 18/01 | telhado e steel-frame-vs-alvenaria | título e descrição | 8,6 mil impressões, CTR abaixo de 1% |
 | 25/01 | checklist-fiscalizar-obra | publicar o rascunho | serve ao post 17 |
 | 01/02 | anatomia-parede-steel-frame | responder à busca "parede steel frame" | cerca de 360 impressões nas três buscas de parede, sem clique |
@@ -163,8 +163,8 @@ A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m
 - [x] Fotos da obra liberadas pelo Bruno em 21/12 para o I1 (22/12)
 - [ ] @bruno Confirmar se a liberação vale para os próximos posts da obra (I3, I4 e os de março) e se dá para citar cliente, local e sistema #pendencia
 - [ ] @bruno Autorização de imagem de quem aparece de rosto nas fotos 02 a 08 da obra; I4 depende disso #pendencia
-- [ ] @bruno Aprovar o posicionamento em [[berkahn-brand]] antes do I3 #pendencia
-- [ ] @bruno Gravar os vídeos da lista abaixo até 22/01 #pendencia
+- [x] Posicionamento e regra aprovados pelo Bruno em 22/12
+- [ ] @bruno Gravar a obra (lista abaixo) até 22/01 e os vídeos V1 a V6 de [[roteiros-videos-institucionais]]: V1 até 02/01, V3 até 10/02, V4 a V6 até a semana anterior a cada post #pendencia
 - [ ] @bruno Foto de casa pronta para o 19, com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`, até 22/02 #pendencia
 - [ ] @bruno Decisões do handoff sobre os posts 11, 12 e 17 #pendencia
 
@@ -172,6 +172,9 @@ A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m
 - [ ] @bruno Confirmar se os posts 01, 02 e 04 que aparecem no painel em 14, 16 e 18/12 foram publicados por você #pendencia
 - [ ] @bruno Pedir indexação das três páginas da tabela de blog de 21/12 no Search Console #pendencia
 - [ ] @bruno Combinar com os sócios o compartilhamento na primeira hora, regra em [[2026-12-regra-de-conteudo]] #pendencia
+
+- [ ] @bruno Gerar no Codex a foto do 31 com `prompts/terreno-em-declive-quanto-encarece.prompt.txt` até 18/03 #pendencia
+- [ ] @bruno Aprovar a correção do artigo `steel-frame-fogo-incendio`: diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfis grossos (Eurocode 3, tabela 3.1), não para os perfis finos de Light Steel Frame (classe 4, anexo E). A seo_description também tem travessão e "3x acima da exigência" sem a ressalva de dispensa até 750 m². Publicar a correção pede "Aprovo" #pendencia
 
 ## O que gravar na obra
 
@@ -186,13 +189,8 @@ Celular deitado e em pé, 10 segundos por cena, câmera parada, sem falar por ci
 
 ## Posts de marca que dependem de fato real
 
-Sem esses fatos, o texto seria inventado. Cada um sai quando a resposta chegar.
-
-- **I9, 17/02, Quem faz a Berkahn:** o que cada sócio faz na empresa, por que escolheu trabalhar com construção industrializada, uma foto de cada um com autorização.
-- **I12, 10/03, Mulheres na construção:** nome de uma profissional da equipe ou de parceiro que aceite contar a própria história. Sem isso, o slot recebe uma segunda foto da obra com o texto do I8 adaptado.
-- **I13, 17/03, Gente conhecendo o sistema:** data de uma visita real à obra (cliente, arquiteto, corretor), com autorização de quem aparece.
-- **I14, 24/03, O que aprendemos nesta obra:** três coisas que quem coordena a obra faria igual e uma que faria diferente.
-- **I15, 31/03, Primeiro trimestre:** números do trimestre que a empresa aceite publicar e o que vem no segundo.
+- **I12, 10/03, Mulheres na construção:** nome de uma profissional da equipe ou de parceiro que aceite contar a própria história, de preferência em vídeo. Sem isso, o slot recebe o I8 com fotos novas da obra.
+- **I13, I14 e I15** têm texto, mas o texto acompanha o vídeo. Se a visita não acontecer ou a fala trouxer outra coisa, o texto muda antes de publicar.
 
 ## Regras dos posts de marca
 

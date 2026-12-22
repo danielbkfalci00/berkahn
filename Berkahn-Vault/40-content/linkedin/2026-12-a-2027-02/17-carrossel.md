@@ -1,7 +1,7 @@
 ---
 tipo: documentacao
 criado: 2026-12-11
-atualizado: 2026-12-14
+atualizado: 2026-12-22
 tags: [project/linkedin, status/active]
 ai_summary: "Roteiro de slides do carrossel do post 17 do LinkedIn (dezembro/2026 a fevereiro/2027)."
 status: active
@@ -22,5 +22,8 @@ Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com
 8. Acabamento (20): impermeabilização testada com lâmina de água antes do piso.
 9. Fechamento: "Nenhuma etapa fecha sem foto e aceite do responsável técnico. Checklist completo no blog." Fontes: Lei 6.496/1977, ABNT NBR 16970 (2022), NBR 15253, DATecs SINAT.
 
+
+> [!note] Montado em 22/12/2026
+> Saiu em 1920x1080, o mesmo formato horizontal aprovado no carrossel 03, com 10 slides: `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf` para subir no LinkedIn e um PNG por slide em `graficos/17-checklist-fiscalizar-obra-steel-frame/`. Fonte em `graficos/fontes/17.mjs`, rodar da raiz do repositório.
 
 Handoff: [[handoff-2026-12-14-conteudo-dez-fev]]
