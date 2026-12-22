@@ -61,14 +61,14 @@ export async function foto(arquivo, { corte, w, h, brilho = 1, satur = 0.9, cont
   return { src: `data:image/jpeg;base64,${jpeg.toString('base64')}`, w, h, em: (sx, sy) => [Math.round((sx - x) * e - ox), Math.round((sy - y) * e - oy)] };
 }
 
-const documento = (w, h, paginas, css, script) => `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>
+const documento = (w, h, paginas, css) => `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>
 @font-face{font-family:Manrope;src:url(data:font/woff2;base64,${fonte});font-weight:200 800}
-@page{size:${w}px ${h}px;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+@page{margin:0}*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Manrope;-webkit-print-color-adjust:exact;-webkit-font-smoothing:antialiased}
 .pg{position:relative;width:${w}px;height:${h}px;overflow:hidden;break-after:page}.pg:last-child{break-after:auto}
 .preto{background:#000;color:#fff}.branco{background:#fff;color:#000}.claro{background:#F4F2EC;color:#000}
 .ft,.veu,.tit,.txt,.lt,.haste,.pg>.mq,.abs{position:absolute}.ft{display:block;object-fit:cover}
-.veu{left:0;right:0}
+.veu{left:-2px;right:-2px}
 .tit{left:${MARGEM}px;font-weight:300;letter-spacing:-.052em;line-height:1.03;white-space:nowrap}
 .txt{left:${MARGEM}px;font-size:38px;font-weight:500;letter-spacing:-.022em;line-height:1.36}
 .mq{display:grid;place-items:center;background:#fff;color:#000;font-weight:700;letter-spacing:-.04em;line-height:1}
@@ -79,7 +79,7 @@ body{font-family:Manrope;-webkit-print-color-adjust:exact;-webkit-font-smoothing
 .lt .mq{width:54px;height:54px;font-size:34px;align-self:start}
 footer{position:absolute;left:${MARGEM}px;right:${MARGEM}px;bottom:58px;height:44px;display:flex;justify-content:space-between;align-items:flex-end}
 .wm{height:29px;width:${(29 * WORDMARK.w / WORDMARK.h).toFixed(1)}px;display:block}.painel{display:block}
-${css}</style>${paginas.map((p, i) => `<section class="pg ${p.fundo ?? 'preto'} ${p.classe ?? ''}">${p.html}${assinatura(i, paginas.length)}</section>`).join('')}${script ? `<script>${script}</script>` : ''}</html>`;
+${css}</style>${paginas.map((p, i) => `<section class="pg ${p.fundo ?? 'preto'} ${p.classe ?? ''}">${p.html}${assinatura(i, paginas.length)}</section>`).join('')}</html>`;
 
 /** Roda na página: texto que sai do quadro, encosta na assinatura ou fica pequeno demais para o celular. */
 const conferir = (w, minimo) => [...document.querySelectorAll('.pg')].flatMap((s, i) => {
@@ -95,22 +95,46 @@ const conferir = (w, minimo) => [...document.querySelectorAll('.pg')].flatMap((s
 });
 
 /**
- * paginas: [{ html, fundo: 'preto' | 'branco' | 'claro', classe? }]. Gera <nome>.pdf e um PNG por página em <nome>/.
- * script: roda na página depois das fontes, se definir window.pronto(), para desenhar o que depende da posição do texto.
+ * Junta foto e degradê numa imagem só, nas páginas que têm degradê. No PDF o degradê vira máscara de transparência,
+ * e alguns leitores deixam um fio claro na borda direita. Texto e traços seguem vetoriais, por cima.
  */
-export async function exportarPaginas(nome, { w = 1080, h = 1350, paginas, css = '', script = '' }) {
+async function achatarFundo(p, w, h) {
+  await p.setViewport({ width: w, height: h, deviceScaleFactor: 1.5 });
+  await p.addStyleTag({ content: '.so-fundo * { visibility: hidden } .pg.so-fundo > .ft, .pg.so-fundo > .veu { visibility: visible }' });
+  for (const s of await p.$$('.pg')) {
+    if (!await s.evaluate(e => Boolean(e.querySelector('.veu')))) continue;
+    await s.evaluate(e => e.classList.add('so-fundo'));
+    const jpeg = Buffer.from(await s.screenshot({ type: 'jpeg', quality: 91 })).toString('base64');
+    await s.evaluate(async (e, dados) => {
+      const junto = new Image();
+      junto.className = 'ft';
+      junto.src = `data:image/jpeg;base64,${dados}`;
+      junto.style.cssText = 'left:0;top:0;width:100%;height:100%';
+      await junto.decode();
+      e.classList.remove('so-fundo');
+      for (const x of e.querySelectorAll(':scope > .ft, :scope > .veu')) x.style.display = 'none';
+      e.prepend(junto);
+    }, jpeg);
+  }
+  await p.setViewport({ width: w, height: h });
+}
+
+/** paginas: [{ html, fundo: 'preto' | 'branco' | 'claro', classe? }]. Gera <nome>.pdf e um PNG por página em <nome>/. */
+export async function exportarPaginas(nome, { w = 1080, h = 1350, paginas, css = '' }) {
   const base = resolve(SAIDA, nome);
   mkdirSync(base, { recursive: true });
   const nav = await puppeteer.launch({ executablePath: CHROME, headless: true, protocolTimeout: 300000 });
   try {
     const p = await nav.newPage();
     await p.setViewport({ width: w, height: h });
-    await p.setContent(documento(w, h, paginas, css, script), { waitUntil: 'load', timeout: 120000 });
+    await p.setContent(documento(w, h, paginas, css), { waitUntil: 'load', timeout: 120000 });
     await p.evaluate(() => Promise.all(['300 100px Manrope', '500 40px Manrope', '700 40px Manrope'].map(f => document.fonts.load(f))).then(() => document.fonts.ready));
-    await p.evaluate(() => window.pronto?.());
+    await achatarFundo(p, w, h);
     const falhas = await p.evaluate(conferir, w, MINIMO);
     if (falhas.length) console.warn(`${nome}: conferir\n  ${falhas.join('\n  ')}`);
-    await p.pdf({ path: `${base}.pdf`, width: `${w}px`, height: `${h}px`, printBackground: true, preferCSSPageSize: true, timeout: 180000 });
+    // 1 px vira 1 ponto. Em 1:1 com o CSS, 1350 px dão 1012,5 pontos, o Chrome arredonda e sobra um fio branco embaixo.
+    const ponto = 4 / 3;
+    await p.pdf({ path: `${base}.pdf`, width: `${w * ponto}px`, height: `${h * ponto}px`, scale: ponto, printBackground: true, preferCSSPageSize: false, margin: { top: 0, right: 0, bottom: 0, left: 0 }, timeout: 180000 });
     for (const [i, s] of (await p.$$('.pg')).entries()) await sharp(await s.screenshot()).png({ palette: true, quality: 95, effort: 5 }).toFile(`${base}/${String(i + 1).padStart(2, '0')}.png`); // só para consulta, o que sobe é o PDF
     console.log(nome, paginas.length, 'slides', `${w}x${h}`);
   } finally {
