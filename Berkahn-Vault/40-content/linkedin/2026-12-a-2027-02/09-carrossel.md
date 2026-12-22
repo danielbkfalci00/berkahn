@@ -23,7 +23,11 @@ Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com
 9. CTA: "Guia completo com a tabela das cláusulas em berkahn.com.br/atualidades"
 
 
-> [!note] Montado em 22/12/2026
-> Saiu em 1920x1080, o mesmo formato horizontal aprovado no carrossel 03, com 10 slides: `graficos/09-contrato-obra-art-rrt-cronograma.pdf` para subir no LinkedIn e um PNG por slide em `graficos/09-contrato-obra-art-rrt-cronograma/`. Fonte em `graficos/fontes/09.mjs`, rodar da raiz do repositório.
+> [!note] Refeito em 22/12/2026
+> A primeira montagem saiu no molde horizontal do 03 e foi reprovada pelo Bruno por ser igual às outras. O roteiro acima vale como conteúdo, não como desenho.
+>
+> Agora são 10 slides em 1080x1350. O carrossel é o contrato fotografado de perto, com a lacuna que precisa estar preenchida circulada a caneta azul: capa, seis cláusulas, o caso do Light Steel Frame, lista para levar na reunião e assinatura. A composição alterna entre papel em cima e mesa preta em cima.
+>
+> Subir no LinkedIn: `graficos/09-contrato-obra-art-rrt-cronograma.pdf`. Os PNGs da pasta de mesmo nome são só para consulta. Fontes: `graficos/fontes/09.mjs` e `09-cena.mjs`. Regra em [[2026-12-regra-de-conteudo]].
 
 Handoff: [[handoff-2026-12-14-conteudo-dez-fev]]

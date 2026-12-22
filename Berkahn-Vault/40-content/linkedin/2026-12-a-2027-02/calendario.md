@@ -46,7 +46,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 11/01 seg | 09 | Conta | Contrato, ART e cláusulas | carrossel PDF, 10 slides | pronto, `graficos/09-contrato-obra-art-rrt-cronograma.pdf` |
+| 11/01 seg | 09 | Conta | Contrato, ART e cláusulas | carrossel PDF, 10 slides, o contrato fotografado | refeito em 22/12, `graficos/09-contrato-obra-art-rrt-cronograma.pdf` |
 | 13/01 qua | I4 | Marca | A equipe e o ambiente de obra | foto da equipe | texto pronto, falta autorização de imagem |
 | 15/01 sex | 18 | Sistema | Chuva e calendário de obra | gráfico em vídeo | pronto |
 
@@ -64,7 +64,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 |---|---|---|---|---|---|
 | 26/01 ter | 24 | Sistema | Fogo: quanto tempo a parede segura | gráfico da parede em vídeo | pronto, `graficos/24-steel-frame-fogo-incendio.mp4`; texto corrigido em 22/12 (dispensa até 750 m²) |
 | 27/01 qua | I6 | Marca | Mostrar o sistema a quem nunca viu | vídeo da obra, 40 s (V2) | texto pronto, falta gravar |
-| 29/01 sex | 32 | Conta | Custo por m² em 2027 | carrossel PDF, 7 slides | pronto, `graficos/32-custo-steel-frame-m2-2027.pdf`; só publicar depois da edição 2027 do artigo no ar |
+| 29/01 sex | 32 | Conta | Custo por m² em 2027 | carrossel PDF, 7 slides, maquete de 1 m² | refeito em 22/12, `graficos/32-custo-steel-frame-m2-2027.pdf`; só publicar depois da edição 2027 do artigo no ar |
 
 ## Semana 7, 01/02 a 05/02
 
@@ -78,7 +78,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 10/02 qua | 17 | Conta | 20 pontos para fiscalizar a obra | carrossel PDF, 10 slides | pronto, `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf`; depende de publicar o artigo em 25/01 |
+| 10/02 qua | 17 | Conta | 20 pontos para fiscalizar a obra | carrossel PDF, 9 slides, foto com o ponto marcado | refeito em 22/12, `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf`; depende de publicar o artigo em 25/01, já guardado como rascunho no admin |
 | 11/02 qui | I8 | Marca | O que é entregar com qualidade | fotos do avanço da obra | texto pronto, faltam fotos |
 | 12/02 sex | 20 | Sistema | Ruído de passo como meta de contrato | gráfico em vídeo | pronto |
 
@@ -95,7 +95,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 22/02 seg | 13 | Conta | Comparar propostas pelo escopo | foto | pronto, trocar pelo CUB mais recente |
-| 24/02 qua | I10 | Marca | Preço em três etapas antes da obra | carrossel PDF, 6 slides | pronto, `graficos/I10-preco-em-tres-etapas.pdf` |
+| 24/02 qua | I10 | Marca | Preço em três etapas antes da obra | carrossel PDF quadrado, 6 slides, maquete que ganha detalhe | refeito em 22/12, `graficos/I10-preco-em-tres-etapas.pdf` |
 | 26/02 sex | 25 | Sistema | O prédio de 10 andares no teste de terremoto | gráfico em vídeo | pronto, `graficos/25-steel-frame-terremoto-teste-cfs10.mp4` |
 
 ## Semana 11, 01/03 a 05/03
@@ -145,11 +145,11 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição | 9 mil impressões, CTR de 0,3% e 0,2% |
 | 11/01 | custo-steel-frame-m2-2026 | edição 2027, mesma URL. Aprovada pelo Bruno em 22/12 e guardada como revisão na pauta 0197a729 (draft em `blog/drafts/custo-steel-frame-m2-2026.md`, dados em `dados/custo-steel-frame-m2-2026.json`). Em 11/01, conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 42% dos cliques do site, e a busca vai trocar de ano. A versão no ar tem o popular de abril que a fonte refez em 01/12 e percentuais de projeto e gerenciamento que a fonte não publica mais |
 | 18/01 | telhado e steel-frame-vs-alvenaria | título e descrição | 8,6 mil impressões, CTR abaixo de 1% |
-| 25/01 | checklist-fiscalizar-obra | publicar o rascunho | serve ao post 17 |
+| 25/01 | checklist-fiscalizar-obra-steel-frame | publicar o rascunho; guardado no admin em 22/12 pela pauta 3228a4d7, aguarda Aprovo | serve ao post 17 |
 | 01/02 | anatomia-parede-steel-frame | responder à busca "parede steel frame" | cerca de 360 impressões nas três buscas de parede, sem clique |
 | 08/02 | laje-seca e laje-de-concreto | separar as buscas e ligar as páginas | "laje steel frame" tem 164 impressões e nenhum clique |
 | 15/02 | steel-frame-vantagens-desvantagens | reescrever a abertura | posição 17, e 30 em "desvantagens" |
-| 22/02 | ence-obrigatoria-etiqueta-eficiencia-casa | publicar o rascunho | serve ao post 22 |
+| 22/02 | ence-obrigatoria-etiqueta-eficiencia-casa | publicar o rascunho; guardado no admin em 22/12 pela pauta 181cfeae, aguarda Aprovo | serve ao post 22 |
 | 01/03 | radier para Light Steel Frame | artigo novo | pauta de prioridade 5, serve ao post 31 |
 | 08/03 | loja e escritório | publicar o rascunho | público comercial |
 | 15/03 | reforma-tributaria-empreitada-incorporacao | atualizar | serve ao post 28 |

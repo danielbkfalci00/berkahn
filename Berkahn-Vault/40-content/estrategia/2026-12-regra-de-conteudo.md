@@ -67,6 +67,30 @@ Entram na linha de marca, gravados de verdade, com gente da Berkahn ou com a obr
 - A pessoa fala com as próprias palavras, a partir de tópicos. Nada de texto decorado, trilha de banco de música ou vinheta de logo na abertura.
 - O vídeo mostra e o texto do post fala da empresa, como na foto. Valem o mesmo limite de prova e o `--institucional` do verificador.
 
+## Carrosséis e gráficos
+
+Cada peça nasce de uma ideia visual tirada do assunto. O Bruno reprovou em 22/12 os quatro carrosséis que saíam do mesmo molde: "precisam variar formatado, imagens, design, mas ter uma identidade visual única".
+
+**O que é fixo,** para a pessoa reconhecer a Berkahn antes de ler o nome:
+
+- Manrope, com título grande em peso 300. É a mesma voz do vídeo da laje seca, que foi aprovado.
+- Preto, branco e off-white. Cor só da fotografia ou do material: madeira, lã, caneta azul, conduíte amarelo.
+- Assinatura embaixo à esquerda e, à direita, o painel de parede que ganha um montante a cada slide e fecha no último.
+- Marcador quadrado para número, canto vivo e traço grosso. Nada de fio fino, etiqueta em maiúsculas ou cartão com sombra.
+
+**O que muda** de um para outro: o formato da página, o tipo de imagem, a composição e o fundo.
+
+| Carrossel | Ideia | Imagem | Página |
+|---|---|---|---|
+| 09, contrato | o carrossel é o contrato, com a lacuna circulada a caneta | papel fotografado de perto, luz de persiana, mesa preta | 4:5 |
+| 32, custo por m² | um canto de casa com 1 m² de piso: a estrutura não muda, o acabamento veste a peça e o preço sobe | maquete em corte, fundo preto | 4:5 |
+| 17, checklist | o número fica em cima do lugar exato que o dono precisa olhar | fotografia de obra | 4:5 |
+| I10, três orçamentos | a mesma casa ganha detalhe a cada etapa e a faixa de preço encurta | maquete clara, sempre da mesma câmera | quadrado |
+
+**Antes de chamar de pronto:** ver a tira inteira com cada slide em 390 px de largura, que é o tamanho no celular, e ao lado das outras peças do mês. Texto nunca abaixo de 34 px em página de 1080. Se dois carrosséis puderem trocar de conteúdo sem ninguém notar, um deles está errado.
+
+As fontes ficam em `linkedin/2026-12-a-2027-02/graficos/fontes/`: `paginas.mjs` tem a parte fixa, `cena3d.mjs` renderiza as maquetes na placa de vídeo e os arquivos `-cena.mjs` guardam cada maquete. `carrossel.mjs` é o molde antigo, só do 03.
+
 ## Distribuição
 
 O dado 1 mostra que esta parte pesa mais que o texto.

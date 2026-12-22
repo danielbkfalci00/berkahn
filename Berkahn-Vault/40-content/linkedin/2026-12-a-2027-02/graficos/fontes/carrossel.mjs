@@ -1,3 +1,4 @@
+// Molde antigo, usado só pelo carrossel 03 (21/12/2026). O Bruno reprovou o molde repetido em 22/12: peça nova usa paginas.mjs.
 // Carrossel do LinkedIn em PDF, na mesma linguagem dos gráficos (1920x1080). Rodar da raiz do repositório.
 // slides: [{ titulo: [linhas], sub, direita: html, fonte?, classe? }]. classe vai na <section>, para ajuste de um slide só. Saída: <nome>.pdf e um PNG por slide em <nome>/.
 import puppeteer from 'puppeteer-core';

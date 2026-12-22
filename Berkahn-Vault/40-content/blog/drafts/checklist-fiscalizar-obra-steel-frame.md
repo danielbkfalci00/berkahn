@@ -1,7 +1,7 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-22
 tags:
   - project/blog
   - status/draft
@@ -35,13 +35,13 @@ material_visual_slug: cover.webp
 
 Para fiscalizar uma obra em Light Steel Frame sem ser engenheiro, o dono precisa conferir 20 pontos distribuídos em cinco etapas, da documentação ao acabamento. Nenhum deles exige cálculo. Todos dependem de comparar o que está no canteiro com o que está no projeto, na ART e nas normas da ABNT antes que a etapa seguinte esconda o erro.
 
-Esta lista parte de uma premissa simples: num sistema industrializado, boa parte do risco está na execução, e não no material. Light Steel Frame é o sistema construtivo de perfis de aço galvanizado formados a frio, fechados com placas, e a sua série de normas brasileira, a ABNT NBR 16970, foi publicada em 2022. Numa casa de 250 m² ou mais, cada etapa fechada sem conferência vira retrabalho caro.
+Num sistema industrializado, boa parte do risco fica na execução, porque o material já chega pronto de fábrica. Light Steel Frame é o sistema construtivo de perfis de aço galvanizado formados a frio, fechados com placas, e a norma brasileira do sistema, a ABNT NBR 16970, foi publicada em 2022. Numa casa de 250 m² ou mais, cada etapa fechada sem conferência vira retrabalho caro.
 
 ## Por que a fiscalização em LSF é diferente
 
 Na alvenaria, boa parte dos defeitos aparece como trinca e pode ser corrigida depois. No LSF, a estrutura, os contraventamentos, as barreiras de água e as instalações ficam dentro da parede. Depois que a placa fecha, a conferência só volta a ser possível com demolição.
 
-Por isso o método é por janela de inspeção. Cada etapa tem um momento em que tudo está visível, e é nesse momento que o dono, ou um profissional contratado por ele, precisa olhar. A regra prática é simples de lembrar e exige disciplina para cumprir, porque nenhuma etapa deve ser fechada sem registro fotográfico e sem o aceite do responsável técnico.
+Por isso o método é por janela de inspeção. Cada etapa tem um momento em que tudo está visível, e é nesse momento que o dono, ou um profissional contratado por ele, precisa olhar. A regra é não fechar nenhuma etapa sem registro fotográfico e sem o aceite do responsável técnico.
 
 ## O checklist de 20 pontos, etapa por etapa
 
@@ -62,12 +62,12 @@ A tabela reúne os pontos na ordem em que aparecem no canteiro. A coluna da dire
 | Estrutura | 11 | Contraventamentos e fitas instalados e tensionados | Projeto estrutural |
 | Estrutura | 12 | Parafusos no tipo e na quantidade das ligações do projeto | Detalhes de ligação |
 | Estrutura | 13 | Separação entre o aço e o concreto ou outros metais onde o projeto pedir | Projeto estrutural |
-| Fechamento | 14 | Membrana hidrófuga contínua, com transpasse e sem rasgos | Especificação do fabricante |
-| Fechamento | 15 | Placas externas com juntas tratadas e fixação no padrão do fabricante | Ficha técnica |
-| Fechamento | 16 | Peitoris, rufos e vergas com caimento para fora | Projeto executivo |
-| Instalações | 17 | Teste de estanqueidade da hidráulica antes de fechar a parede | Projeto hidráulico |
-| Instalações | 18 | Passagem de tubos e cabos por furos com proteção, sem corte de perfil fora do previsto | Projeto estrutural |
-| Instalações | 19 | Isolamento térmico e acústico preenchendo a cavidade sem vazios | Projeto de desempenho |
+| Fechamento e instalações | 14 | Membrana hidrófuga contínua, com transpasse e sem rasgos | Especificação do fabricante |
+| Fechamento e instalações | 15 | Placas externas com juntas tratadas e fixação no padrão do fabricante | Ficha técnica |
+| Fechamento e instalações | 16 | Peitoris, rufos e vergas com caimento para fora | Projeto executivo |
+| Fechamento e instalações | 17 | Teste de estanqueidade da hidráulica antes de fechar a parede | Projeto hidráulico |
+| Fechamento e instalações | 18 | Passagem de tubos e cabos por furos com proteção, sem corte de perfil fora do previsto | Projeto estrutural |
+| Fechamento e instalações | 19 | Isolamento térmico e acústico preenchendo a cavidade sem vazios | Projeto de desempenho |
 | Acabamento | 20 | Impermeabilização de áreas molhadas testada com lâmina de água antes do revestimento | Projeto de impermeabilização |
 
 ## Documentação, os quatro pontos antes do primeiro perfil

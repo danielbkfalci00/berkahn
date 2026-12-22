@@ -23,7 +23,11 @@ Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com
 9. Fechamento: "Nenhuma etapa fecha sem foto e aceite do responsável técnico. Checklist completo no blog." Fontes: Lei 6.496/1977, ABNT NBR 16970 (2022), NBR 15253, DATecs SINAT.
 
 
-> [!note] Montado em 22/12/2026
-> Saiu em 1920x1080, o mesmo formato horizontal aprovado no carrossel 03, com 10 slides: `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf` para subir no LinkedIn e um PNG por slide em `graficos/17-checklist-fiscalizar-obra-steel-frame/`. Fonte em `graficos/fontes/17.mjs`, rodar da raiz do repositório.
+> [!note] Refeito em 22/12/2026
+> A primeira montagem saiu no molde horizontal do 03 e foi reprovada pelo Bruno por ser igual às outras. O roteiro acima vale como conteúdo, não como desenho.
+>
+> Agora são 9 slides em 1080x1350, todos com fotografia de obra. O número do ponto fica em cima do lugar exato da foto, com haste. A gravação do perfil (espessura de 0,95 mm) vem ampliada de uma foto real do acervo, com o nome do fornecedor cortado.
+>
+> Subir no LinkedIn: `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf`. Os PNGs da pasta de mesmo nome são só para consulta. Fonte: `graficos/fontes/17.mjs`. Regra em [[2026-12-regra-de-conteudo]].
 
 Handoff: [[handoff-2026-12-14-conteudo-dez-fev]]

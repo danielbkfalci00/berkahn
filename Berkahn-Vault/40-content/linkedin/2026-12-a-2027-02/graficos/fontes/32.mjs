@@ -1,51 +1,57 @@
-import { exportarCarrossel } from './carrossel.mjs';
+// Custo por m² em 2027. Números do rascunho custo-steel-frame-m2-2026 (edição 2027): Índice Arquitecasa Steel Frame,
+// Sudeste, novembro de 2026, publicado em 14/12/2026. Conferir a edição de dezembro na véspera.
+// Ideia: um canto de casa com exatamente 1 m² de piso. A estrutura não muda, o acabamento veste a peça e o preço sobe.
+// As maquetes saem de 32-cena.mjs e ficam em maquetes/.
+import sharp from 'sharp';
+import { projetar } from './cena3d.mjs';
+import { camera, cameraPilhas } from './32-cena.mjs';
+import { exportarPaginas, foto, img, titulo, veu } from './paginas.mjs';
 
-// Números do draft custo-steel-frame-m2-2026-edicao-2027: Índice Arquitecasa Steel Frame e de alvenaria,
-// Sudeste, novembro de 2026 (publicados em 14/12/2026). Conferir a edição de dezembro na véspera.
-const padroes = [
-  { nome: 'Popular', valor: 3240.73 },
-  { nome: 'Médio', valor: 4587.70 },
-  { nome: 'Alto', valor: 6290.00 },
+const W = 1080, H = 1350, MAQ = 'Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/graficos/fontes/maquetes/';
+const PRECO = { popular: 3240.73, medio: 4587.70, alto: 6290.00 }, AREA = 300, PLACA = 100000;
+const real = (v, c = 2) => v.toLocaleString('pt-BR', { minimumFractionDigits: c, maximumFractionDigits: c });
+const cheia = async nome => img(await foto(`${MAQ}32-${nome}.jpg`, { w: W, h: H, satur: 1, contraste: 1 }), 'left:0;top:0');
+
+/** Cota de 1 m nas duas bordas do piso, acompanhando a perspectiva da maquete. */
+const cota = (() => {
+  const p = q => projetar(camera, q, W, H), linha = (a, b, afasta) => {
+    const [ax, ay] = p(a), [bx, by] = p(b), L = Math.hypot(bx - ax, by - ay), ux = (bx - ax) / L, uy = (by - ay) / L, [ox, oy] = [-uy * afasta, ux * afasta];
+    const P = (t, k = 1) => `${(ax + ux * L * t + ox * k).toFixed(1)} ${(ay + uy * L * t + oy * k).toFixed(1)}`, meio = [ax + ux * L / 2 + ox * 1, ay + uy * L / 2 + oy * 1], vao = 58 / L;
+    return `<path d="M${P(0, 0.55)}L${P(0, 1.4)}M${P(1, 0.55)}L${P(1, 1.4)}M${P(0)}L${P(0.5 - vao)}M${P(0.5 + vao)}L${P(1)}"/><text x="${meio[0]}" y="${meio[1] + 13}">1 m</text>`;
+  };
+  return `<svg class="abs cota" width="${W}" height="${H}">${linha([0, 0, -0.2], [1, 0, -0.2], 32)}${linha([1, 0, -0.2], [1, 1, -0.2], 32)}</svg>`;
+})();
+const preco = (v, nome) => `<p class="abs preco" data-t><small>R$</small>${real(v)}</p><p class="txt" style="top:1182px">por m² no Sudeste, acabamento ${nome}</p>`;
+
+// capa: a mesma maquete em três acabamentos, cortada em faixas
+const faixas = [[0, 0.392, 'alto'], [0.392, 0.62, 'medio'], [0.62, 1, 'popular']];
+const base = await sharp(`${MAQ}32-alto.jpg`).metadata();
+const composta = await sharp({ create: { width: base.width, height: base.height, channels: 3, background: '#000' } }).composite(await Promise.all(faixas.map(async ([a, b, n]) => {
+  const x = Math.round(base.width * a), w = Math.round(base.width * b) - x;
+  return { input: await sharp(`${MAQ}32-${n}.jpg`).extract({ left: x, top: 0, width: w, height: base.height }).toBuffer(), left: x, top: 0 };
+}))).jpeg({ quality: 94 }).toBuffer();
+const divisas = faixas.slice(1).map(([a]) => `<i class="abs" style="left:${W * a - 3}px;top:0;width:6px;height:${H * 0.655}px;background:linear-gradient(180deg,transparent,#fff 9%,#fff 88%,transparent)"></i>`).join('');
+
+const total = p => PRECO[p] * AREA, [pe1, pe2] = [[0.28, 0.0], [1.07, 0.52]].map(([x, y]) => projetar(cameraPilhas, [x, y, -0.2], W, H));
+const rotulo = ([x, y], nome, v) => `<p class="abs pilha" data-t style="left:${x - 170}px;top:${y + 30}px"><b>${nome}</b>R$ ${real(v / 1e6)} mi</p>`;
+
+const paginas = [
+  `<img class="ft" src="data:image/jpeg;base64,${composta.toString('base64')}" style="left:0;top:0;width:${W}px;height:${H}px">${divisas}${cota}${titulo(['Quanto custa 1 m²', 'de casa em 2027'], 1000, 110)}`,
+  `${await cheia('estrutura')}${cota}${titulo(['A estrutura é a mesma'], 1008, 92)}<p class="txt" style="top:1122px;right:72px">Perfil de aço, lã mineral e placa não mudam de um padrão para outro. O preço muda no acabamento.</p>`,
+  `${await cheia('popular')}${cota}${preco(PRECO.popular, 'popular')}`,
+  `${await cheia('medio')}${cota}${preco(PRECO.medio, 'médio')}`,
+  `${await cheia('alto')}${cota}${preco(PRECO.alto, 'alto')}`,
+  `${await cheia('pilhas')}${rotulo(pe1, 'Médio', total('medio'))}${rotulo(pe2, 'Alto', total('alto'))}${titulo(['Numa casa de 300 m²'], 1006, 92)}
+<p class="txt" style="top:1120px;right:72px">Cada placa vale R$ 100 mil. Trocar o médio pelo alto soma R$ ${real(total('alto') - total('medio'), 0)} à conta.</p>`,
+  `${await cheia('corte')}${veu(300, 1050, 'transparent', 'rgba(0,0,0,.97) 38%')}${titulo(['Fora desse preço'], 640, 104)}
+<ul class="abs fora">${['Projeto', 'Gerenciamento da obra', 'Terreno, taxas e ligações', 'Muro, piscina e paisagismo'].map(t => `<li data-t>${t}</li>`).join('')}</ul>
+<p class="txt" style="top:1066px;right:72px;font-size:36px">A conta completa está no blog, pelo link do post. Maquetes ilustrativas. Fonte: Índice Arquitecasa Steel Frame, Sudeste, novembro de 2026.</p>`,
 ];
-const real = v => 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const barras = (itens, foco = null) => `<ol class="dir barras">${itens.map((p, i) => `<li class="${foco === null || foco.includes(i) ? 'agora' : 'depois'}">
-<span>${p.nome}</span><i style="width:${(p.valor / 6290) * 100}%"></i><b>${real(p.valor)}<small>/m²</small></b></li>`).join('')}</ol>`;
 
-const entra = ['Kit de Steel Frame', 'Frete até a região', 'Montagem', 'Parte feita como na alvenaria'];
-const fora = ['Projeto', 'Gerenciamento de obra', 'Terreno, taxas e ligações', 'Muro, piscina e paisagismo'];
-const escopo = `<div class="dir escopo"><h3>Entra no índice</h3><ul>${entra.map(x => `<li>${x}</li>`).join('')}</ul>
-<h3 class="fora">Fica fora</h3><ul class="fora">${fora.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
-
-const conta = (area, padrao, m2, total, nota) => `<div class="dir conta"><p class="calc">${area} m² × ${real(m2)}</p>
-<p class="total">${total}</p><p class="nota">${nota}</p></div>`;
-
-const slides = [
-  { titulo: ['Custo por m²', 'em 2027'], sub: 'Light Steel Frame<br>no Sudeste, Índice<br>Arquitecasa de<br>novembro de 2026', direita: barras(padroes) },
-  { titulo: ['Mesma', 'estrutura'], sub: 'De um padrão para<br>outro muda o acabamento:<br>revestimentos, esquadrias,<br>louças e metais', direita: barras(padroes, [1, 2]) },
-  { titulo: ['O que', 'o valor cobre'], sub: 'O índice não publica<br>percentual para o que<br>fica fora. Cada parcela<br>pede orçamento próprio', direita: escopo },
-  { titulo: ['Casa de', '150 m²'], sub: 'Padrão médio,<br>só a produção', direita: conta(150, 'médio', 4587.70, 'R$ 688.155', 'sem projeto, gerenciamento e terreno') },
-  { titulo: ['Casa de', '300 m²'], sub: 'Padrão alto,<br>só a produção', direita: conta(300, 'alto', 6290, 'R$ 1.887.000', 'no padrão médio seriam R$ 510.690 a menos') },
-  { titulo: ['E a', 'alvenaria'], sub: 'Mesma fonte, casas de<br>referência diferentes:<br>177 m² no Steel Frame,<br>térrea de 100 m²<br>na alvenaria',
-    direita: barras([{ nome: 'Light Steel Frame, médio', valor: 4587.70 }, { nome: 'Alvenaria, médio', valor: 3740.74 }]) + '<p class="dir dif">22,6% acima, dentro dos 18,1% a 49,5%<br>dos três estudos brasileiros</p>' },
-  { titulo: ['Conta', 'completa', 'no blog'], sub: 'O link está no texto do post', direita: barras(padroes),
-    fonte: 'Índice Arquitecasa Steel Frame e de alvenaria, Sudeste, novembro de 2026,<br>publicados em 14/12/2026. Estimativa de mercado, não orçamento.' },
-];
-
-const css = `
-.barras{top:150px;list-style:none;padding:0}
-.barras li{padding:26px 0 30px;border-bottom:2px solid #D9D6CC}
-.barras span{display:block;font-size:34px;font-weight:600;letter-spacing:-.03em;margin-bottom:16px}
-.barras i{display:block;height:44px;background:#000}
-.barras b{display:block;font-size:58px;font-weight:600;letter-spacing:-.045em;margin-top:14px;line-height:1}
-.barras small{font-size:30px;font-weight:500;color:#666;margin-left:6px}
-.barras .depois{color:#A8A59C}.barras .depois i{background:#D9D6CC}.barras .depois small{color:#B8B5AC}
-.escopo{top:130px}.escopo h3{font-size:30px;font-weight:600;color:#666;letter-spacing:-.01em;margin-bottom:10px}
-.escopo ul{list-style:none;padding:0;margin-bottom:46px}
-.escopo li{font-size:44px;font-weight:600;letter-spacing:-.035em;padding:12px 0;border-bottom:2px solid #D9D6CC}
-.escopo .fora li{color:#A8A59C}
-.conta{top:250px}.calc{font-size:40px;font-weight:500;color:#4D4D4D;letter-spacing:-.02em}
-.total{font-size:150px;font-weight:600;letter-spacing:-.06em;line-height:1.1;margin:18px 0 24px}
-.nota{font-size:34px;font-weight:500;color:#666;letter-spacing:-.02em}
-.dif{top:640px;font-size:34px;line-height:1.35;font-weight:500;color:#4D4D4D;letter-spacing:-.02em}`;
-
-await exportarCarrossel('32-custo-steel-frame-m2-2027', slides, css);
+await exportarPaginas('32-custo-steel-frame-m2-2027', {
+  w: W, h: H, paginas: paginas.map(html => ({ html })),
+  css: `.cota path{stroke:#fff;stroke-width:5;fill:none}.cota text{fill:#fff;font:600 36px Manrope;letter-spacing:-.03em;text-anchor:middle}
+.preco{left:66px;top:996px;font-size:184px;font-weight:300;letter-spacing:-.065em;line-height:1;white-space:nowrap}.preco small{font-size:70px;letter-spacing:-.04em;margin-right:20px}
+.pilha{width:340px;text-align:center;font-size:44px;font-weight:500;letter-spacing:-.03em;line-height:1.24}.pilha b{display:block;font-size:38px;font-weight:500;color:#b9b9b9}
+.fora{left:72px;right:72px;top:778px;list-style:none}.fora li{font-size:52px;font-weight:300;letter-spacing:-.04em;line-height:1.3}`,
+});
