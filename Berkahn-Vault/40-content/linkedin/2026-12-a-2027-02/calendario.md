@@ -143,7 +143,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 |---|---|---|---|
 | 21/12 | laje-seca-steel-frame, iptu-2027-sao-paulo-casa-nova e contrato-obra-art-rrt-cronograma | pedir indexação no Search Console; em 22/12 o Chrome desta máquina abriu o Search Console sem nenhuma propriedade, então o pedido fica com quem tem acesso a sc-domain:berkahn.com.br | fora do índice e com post neste calendário (10, 15 e 09) |
 | 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição | 9 mil impressões, CTR de 0,3% e 0,2% |
-| 11/01 | custo-steel-frame-m2-2026 | edição 2027, mesma URL; draft pronto em `blog/drafts/custo-steel-frame-m2-2026-edicao-2027.md`, aguarda Aprovo | 42% dos cliques do site, e a busca vai trocar de ano. A versão no ar tem o popular de abril que a fonte refez em 01/12 e percentuais de projeto e gerenciamento que a fonte não publica mais |
+| 11/01 | custo-steel-frame-m2-2026 | edição 2027, mesma URL. Aprovada pelo Bruno em 22/12 e guardada como revisão na pauta 0197a729 (draft em `blog/drafts/custo-steel-frame-m2-2026.md`, dados em `dados/custo-steel-frame-m2-2026.json`). Em 11/01, conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 42% dos cliques do site, e a busca vai trocar de ano. A versão no ar tem o popular de abril que a fonte refez em 01/12 e percentuais de projeto e gerenciamento que a fonte não publica mais |
 | 18/01 | telhado e steel-frame-vs-alvenaria | título e descrição | 8,6 mil impressões, CTR abaixo de 1% |
 | 25/01 | checklist-fiscalizar-obra | publicar o rascunho | serve ao post 17 |
 | 01/02 | anatomia-parede-steel-frame | responder à busca "parede steel frame" | cerca de 360 impressões nas três buscas de parede, sem clique |
@@ -173,6 +173,7 @@ A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m
 - [ ] @bruno Pedir indexação das três páginas da tabela de blog de 21/12 no Search Console #pendencia
 - [ ] @bruno Combinar com os sócios o compartilhamento na primeira hora, regra em [[2026-12-regra-de-conteudo]] #pendencia
 
+- [ ] @bruno Em 11/01, publicar a edição 2027 de custo-steel-frame-m2-2026 pela pauta 0197a729, depois de conferir o índice e o CUB de dezembro #pendencia
 - [ ] @bruno Gerar no Codex a foto do 31 com `prompts/terreno-em-declive-quanto-encarece.prompt.txt` até 18/03 #pendencia
 - [ ] @bruno Aprovar a correção do artigo `steel-frame-fogo-incendio`: diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfis grossos (Eurocode 3, tabela 3.1), não para os perfis finos de Light Steel Frame (classe 4, anexo E). A seo_description também tem travessão e "3x acima da exigência" sem a ressalva de dispensa até 750 m². Publicar a correção pede "Aprovo" #pendencia
 

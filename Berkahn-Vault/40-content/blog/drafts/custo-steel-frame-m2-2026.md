@@ -7,7 +7,7 @@ tags:
   - status/draft
   - domain/steel-frame
   - domain/lsf
-ai_summary: "Edição 2027 de custo-steel-frame-m2-2026 (mesma URL), pronta para aprovação. Troca o Arquitecasa de abril pelo de novembro de 2026 e o CUB de agosto pelo de novembro, corrige o que a fonte deixou de sustentar (popular de abril refeito em 01/12, percentuais de projeto e gerenciamento, sobrado) e simula 150 e 300 m². Publicar só com Aprovo."
+ai_summary: "Edição 2027 de custo-steel-frame-m2-2026 (mesma URL), pronta para aprovação. Troca o Arquitecasa de abril pelo de novembro de 2026 e o CUB de agosto pelo de novembro, corrige o que a fonte deixou de sustentar (popular de abril refeito em 01/12, percentuais de projeto e gerenciamento, sobrado) e simula 150 e 300 m². Aprovado em 22/12 para publicar em 11/01."
 status: draft
 projeto: blog
 slug: custo-steel-frame-m2-2026
@@ -40,7 +40,7 @@ Existe, em compensação, uma explicação técnica para a bagunça. Na referên
 
 [STATS:custo-sf-2026]
 
-## Quanto custa o Steel Frame por m² em 2026?
+## Quanto custa o Steel Frame por m² em 2027?
 
 A referência de mercado mais usada no Brasil é o Índice Arquitecasa Steel Frame. Na [edição de novembro de 2026](https://arquitecasa.com.br/blog/mercado/indice-arquitecasa-steel-frame-novembro-de-2026), publicada em 14 de dezembro e a mais recente na virada do ano, ele traz para o Sudeste R$ 3.240,73 por m² no padrão popular, R$ 4.587,70 no médio e R$ 6.290,00 no alto. Antes de usar esses valores vale registrar o que eles são, porque isso muda a leitura: índice proprietário de uma empresa, não índice setorial como o CUB ou o SINAPI, e a própria página avisa que o valor é estimativa de referência e não substitui projeto nem orçamento.
 
@@ -114,9 +114,11 @@ Quem sai desta página com um número redondo na cabeça vai ser desmentido pelo
 
 [CTA:cta-custo-sf-orcamento]
 
+---
+
 ## ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO:
 
-**Natureza desta entrega:** edição 2027 do slug publicado `custo-steel-frame-m2-2026`, mesma URL, mesma capa e mesma byline. O calendário marca 11/01/2027 porque a busca troca de ano e esta página concentra a maior parte dos cliques do blog. Publicar só depois de "Aprovo" do Bruno para este artigo. Esta revisão não passa pela pauta 0197a729.
+**Natureza desta entrega:** edição 2027 do slug publicado `custo-steel-frame-m2-2026`, mesma URL, mesma capa e mesma byline. O calendário marca 11/01/2027 porque a busca troca de ano e esta página concentra a maior parte dos cliques do blog. Aprovado pelo Bruno em 22/12/2026 para publicar em 11/01/2027, depois de conferir se já saíram a edição de dezembro do índice e o CUB de dezembro. A revisão passa pela pauta 0197a729, a vinculada a este post desde a revisão de setembro. O bloqueio do handoff de 14/12 vale para publicar steel-frame-vs-alvenaria por essa pauta, não para esta página.
 
 **O que mudou em relação à versão no ar, e por quê:**
 
@@ -332,7 +334,31 @@ Quem sai desta página com um número redondo na cabeça vai ser desmentido pelo
 - Edição de abril de 2026, com a nota de revisão de 01/12/2026: https://arquitecasa.com.br/construir/indice-arquitecasa-steel-frame-abril-de-2026/
 - SindusCon-SP, CUB de novembro de 2026: https://sindusconsp.com.br/cub-da-construcao-paulista-sobe-008-em-novembro/
 
-**Depois de publicar:** substituir `publicados/custo-steel-frame-m2-2026.md` por este arquivo (status published, data de atualização) e apagar este draft. A tabela "Trabalho pendente em páginas publicadas" do arquivo publicado atual deve ser preservada.
+**Como publicar em 11/01:** dados do post em `40-content/linkedin/2026-12-a-2027-02/dados/custo-steel-frame-m2-2026.json`. Se os números mudarem, editar este draft e o JSON, rodar de novo `produzir` e `aprovar`. Depois, `node scripts/conteudo/pauta.mjs publicar 0197a729-6339-40f8-a80d-106ab287c08b --expected-updated-at=<atualizado_em> --dry-run` e, sem `--dry-run`, a publicação. O comando troca o arquivo de `publicados/` por este e mantém o `published_at` original. A tabela abaixo veio do arquivo publicado e continua valendo.
+
+## TRABALHO PENDENTE EM PÁGINAS PUBLICADAS
+
+Esta pauta é reposicionamento, então o entregável não termina neste arquivo. As tarefas abaixo são sobre conteúdo já no ar e cada uma é uma edição de página publicada.
+
+**1. `steel-frame-vs-alvenaria`, corte cirúrgico.** Remover a tabela "Custo por m² atualizado (2025)", nas linhas 68 a 70 da nota do vault (popular R$ 2.900 a 3.100 contra R$ 2.000 a 2.500, médio R$ 4.300 a 4.600 contra R$ 2.500 a 3.500, alto R$ 5.700 a 6.100 contra R$ 3.500 a 4.500) e a linha "Custo inicial (médio padrão)" da tabela-resumo, na linha 301. Substituir por uma frase que mande o leitor para `/atualidades/custo-steel-frame-m2-2026`. Motivo objetivo: essa página publica alvenaria de padrão médio a R$ 2.500 a 3.500 por m² enquanto a página de custo publica o mesmo item a R$ 4.400, o que dá de 26% a 76% de diferença no mesmo número dentro do mesmo domínio. Lá fica só desempenho.
+
+**2. Reconciliação das faixas, entregável obrigatório e maior do que três páginas.** O domínio publica hoje onze afirmações sobre a mesma pergunta, e alinhar as três páginas citadas pelo árbitro resolve menos de um terço. O alvo único de alinhamento passa a ser a formulação desta revisão: intervalo de 18,1% a 49,5% sobre a base alvenaria, sempre com o escopo colado ao número.
+
+| Slug | O que está no ar | Correção |
+|---|---|---|
+| `custo-steel-frame-m2-2026` | answer_summary com "15% a 30% maior", contradizendo a tabela da própria página | resolvido nesta revisão |
+| `steel-frame-vs-alvenaria` | tabela de custo por m² com terceira faixa incompatível | item 1 acima |
+| `steel-frame-vantagens-desvantagens` | 41% atribuído a "CONFEA/CREA-PR", valor R$ 236.689 e casa de 69,88 m² em Guarapuava | atribuir a CONTECC/Confea, autoria de Frare, Ribinski, Freitas e Dala Costa, corrigir para R$ 236.713,36, remover os 69,88 m², que são de Araucária, e dizer que o segundo estudo difere por escopo e não por tamanho |
+| `fundacao-steel-frame-vs-alvenaria` | "cerca de 30% mais caro, ainda que com prazo 17% menor" | remover o prazo, que a trava de fonte reprovou, e declarar que os 30% são sobre a base LSF, equivalentes a 49,5% sobre a base alvenaria |
+| `custos-ocultos-construcao-2026` | "entre 5% a menos e 10% a mais", e decomposição do CUB de junho de 2026 | alinhar a faixa e atualizar o CUB para agosto de 2026 |
+| `5-vantagens-decisivas-light-steel-frame` | LSF R$ 2.000 a 3.500 contra alvenaria R$ 1.800 a 2.000, de janeiro de 2025, e ciclo de vida "15% a 30% menores" | atualizar preços e remover a faixa sem fonte |
+| `eficiencia-energetica-reforma-tributaria` | "15% a 30% mais caro por metro quadrado" | trocar pelo intervalo com escopo |
+| `guia-definitivo-steel-frame-brasil` | "15% a 30% superior", com alvenaria a CUB de R$ 1.600 a 2.500 por m² | trocar pelo intervalo com escopo e atualizar o CUB |
+| `financiar-construcao-light-steel-frame` | 17%, via Arquitecasa de dezembro de 2025 | atualizar para a edição de abril de 2026 |
+| `construir-ou-comprar-pronto-numeros-grande-sp` | "custo direto por m² do LSF cerca de 17% superior" | declarar escopo e base |
+| `quanto-custa-construir-steel-frame-precos-m2-2026` | faixa de preço a conferir contra a edição de abril de 2026 | atualizar vintage |
+
+**3. Inconsistência de dado no vault, fora do escopo de SERP.** A nota `Berkahn-Vault/40-content/blog/publicados/orcamento-steel-frame.md` está com `status: published` e `url_final` para `/atualidades/orcamento-steel-frame`, mas a URL responde 404, o slug não está entre os 43 publicados e não aparece no GA4 nem no GSC. É rascunho interno marcado como publicado, e o `vault-validate.mjs` deveria pegar isso. Também é a melhor matéria-prima existente para a reconciliação do item 2, porque já compila oito estudos e já explica a incomparabilidade entre CUB e Arquitecasa, com a ressalva de que os números dela são de 2025.
 
 ---
 
