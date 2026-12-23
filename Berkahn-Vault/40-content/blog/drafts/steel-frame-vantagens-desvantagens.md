@@ -1,127 +1,118 @@
 ---
 tipo: draft-content
 criado: 2026-09-06
-atualizado: 2026-12-11
+atualizado: 2026-12-23
 tags:
   - project/blog
   - status/draft
   - domain/steel-frame
   - domain/normas
-ai_summary: "Pauta n.10 do lote 10, reposicionamento da URL publicada steel-frame-vantagens-desvantagens, que está em Crawled - currently not indexed desde 13/04/2026. A página deixa de ser listicle equilibrado e vira triagem em três camadas: o que já não se sustenta, o que é verdade e cobra preço, e o que as reclamações públicas mostram, que é falha de contrato e não do aço. O achado exclusivo é a ausência de programa setorial do PBQP-H para o perfil de steel frame, contra 89% de conformidade medida na chapa de gesso. Fecha com a lista literal do que a Berkahn não resolve."
+ai_summary: "Revisão de 23/12/2026 da URL publicada, pauta 09e83ca8. A abertura passa a responder à busca \"steel frame vantagens e desvantagens\" (posição 17) com as três desvantagens e as quatro vantagens, em tabela com número e fonte. Entram os cenários de quando não escolher, sai o começo sobre o PBQP-H e o texto cai de 1.900 para cerca de 1.100 palavras."
 status: draft
 projeto: blog
 slug: steel-frame-vantagens-desvantagens
-data_publicacao: ""
-title: "Desvantagens reais do steel frame e quando não escolher o sistema"
-seo_title: "Desvantagens do steel frame: 3 reais e quando não usar"
-description: "As desvantagens do steel frame separadas em três camadas, com norma, artigo de lei e o que nas reclamações públicas é falha de contrato e não do sistema."
-seo_description: "Custo inicial, projeto fechado e mão de obra escassa são as 3 desvantagens reais do steel frame. Veja quando não escolher o sistema e o que exigir em contrato."
+title: "Vantagens e desvantagens do steel frame, com números"
+seo_title: "Steel frame: vantagens e desvantagens com números"
+description: "As três desvantagens que pesam no steel frame, as vantagens que compensam e os casos em que vale escolher outro sistema, com fonte em cada número."
+seo_description: "Custo de obra maior, projeto fechado e pouca equipe treinada são as 3 desvantagens do steel frame. Veja as vantagens, os números e quando não escolher."
 palavras_chave:
-  - desvantagens do steel frame
   - steel frame vantagens e desvantagens
+  - desvantagens do steel frame
+  - vantagens do steel frame
   - steel frame prós e contras
-  - problemas do steel frame
-  - vale a pena construir em steel frame
-  - contrato de obra steel frame
+  - steel frame vale a pena
 category: Guias e Tutoriais
-read_time: 8 min
+read_time: 7 min
 author: Equipe Berkahn
-answer_summary: "As desvantagens reais do steel frame não são sobre o aço. Corrosão, fogo e o limite de cinco pavimentos já foram respondidos por norma, e o número de cinco andares não tem fonte normativa, porque a ABNT NBR 16970 de 2022 enquadra diretamente edificações de até dois pavimentos. Resistem três limitações verdadeiras, que são custo inicial maior por metro quadrado, projeto executivo fechado antes da obra e escassez de mão de obra treinada. As reclamações públicas descrevem atraso, erro de projeto e assistência ausente, todas falhas de contrato. O artigo 618 do Código Civil fixa cinco anos de responsabilidade pela solidez, com cento e oitenta dias para agir."
-supabase_id: ""
+answer_summary: "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de bloco cerâmico. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria."
+supabase_id: 3f194dc1-4247-4a24-9f6f-0ad16ba6cdad
 url_final: "https://www.berkahn.com.br/atualidades/steel-frame-vantagens-desvantagens"
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
   - steel-frame-domain
   - article-pipeline
+  - copy-sem-travessao
 material_visual_slug: cover.webp
 ---
 
-Vinte e um programas setoriais medem e publicam a conformidade de produtos da construção civil no Brasil, do cimento à tinta. A chapa de gesso que fecha a parede de uma casa em Light Steel Frame está entre eles, com 89% de conformidade na consulta de dezembro de 2026. O perfil de aço que sustenta essa mesma casa não está em nenhum.
+As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. Em troca, o sistema entrega prazo menor, obra a seco, estrutura mais leve e parede que deixa passar menos calor.
 
-Isso não é um argumento contra o sistema, e sim o retrato do problema de quem procura por desvantagem e encontra sete listas equilibradas, repetindo os mesmos clichês sem citar uma única norma. Light Steel Frame é o sistema construtivo que usa perfis leves de aço galvanizado formados a frio como estrutura, com fechamento em placas. Quem chega até a palavra desvantagem já leu sobre velocidade de obra e desperdício, e agora quer saber se desiste. O que falta é a triagem, em três camadas, e uma resposta direta sobre quando o sistema não é a escolha certa. O que já não se sustenta, o que é verdade e cobra um preço, o que aparece nas reclamações públicas sem ter nada a ver com aço e, por fim, os cenários em que vale escolher outro sistema.
+O Light Steel Frame é o sistema construtivo de perfis leves de aço galvanizado, montados a seco e fechados com placas e isolamento. Ele serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria.
 
-[STATS:conformidade-perfil-2026]
+[TABLE:balanco-steel-frame]
 
-## O que já não se sustenta
+## As desvantagens que pesam na decisão
 
-Esta primeira camada é curta de propósito, porque essas objeções já foram respondidas com norma e ensaio em [mitos e verdades do steel frame](/atualidades/mitos-verdades-steel-frame). Aqui elas entram com o veredito e o destino, para ninguém gastar tempo com assunto encerrado.
+### A obra custa mais para levantar
 
-Vale um reparo em um número específico, porque ele circula na primeira página inteira da busca e apareceu também na versão anterior deste artigo. A afirmação de que o steel frame não passa de cinco pavimentos não tem fonte normativa. A ABNT NBR 16970, de 2022, enquadra diretamente edificações residenciais e não residenciais de até dois pavimentos, e acima disso o dimensionamento segue a NBR 14762 com a NBR 8800. Um teto de cinco andares não está escrito em norma nenhuma, e o [enquadramento normativo completo do sistema](/atualidades/normas-light-steel-frame-brasil) mostra por quê.
+Os três estudos brasileiros que orçaram os dois sistemas no mesmo projeto encontraram o steel frame de 18% a 49% mais caro que a alvenaria. A distância muda conforme o que entrou em cada orçamento, porque comparar só a parede dá um número e comparar a obra quase inteira dá outro. Os preços por padrão de acabamento estão em [custo do steel frame por m²](/atualidades/custo-steel-frame-m2-2026).
 
-[TABLE:triagem-objecoes]
+### O projeto fecha antes da obra
 
-## O que é verdade e cobra um preço
+Os perfis são cortados conforme o desenho antes de chegar ao terreno. Mudar uma parede de lugar depois disso significa refazer peça, com aditivo de prazo e de preço. Montar peça a peça no canteiro devolve parte da flexibilidade e consome parte da velocidade, como mostra a comparação entre [painelizado e stick](/atualidades/sistema-painelizado-vs-stick-steel-frame).
 
-Três limitações resistem à checagem, e nenhuma delas fala do aço.
+### Falta equipe treinada
 
-A primeira é o custo inicial. O steel frame sai mais caro por metro quadrado na largada em praticamente todo orçamento comparado sobre o mesmo projeto, e a diferença varia bastante conforme o escopo que cada orçamento inclui. Quem compara só estrutura e vedação chega a um número, quem compara a obra inteira com acabamento chega a outro bem diferente. As faixas por padrão de acabamento estão em [quanto custa construir em steel frame](/atualidades/quanto-custa-construir-steel-frame-precos-m2-2026) e não cabe repetir aqui.
+A montagem depende de gente que conhece o sistema, e essa equipe ainda é escassa no Brasil. Quem contrata precisa conferir a experiência dos montadores com o mesmo cuidado que dedica ao material.
 
-A segunda é o projeto fechado antes da obra. Industrializar significa cortar cada perfil conforme o desenho antes de a primeira peça chegar ao terreno, e isso tem uma consequência prática que raramente é dita com todas as letras. Quem gosta de decidir no canteiro, mudar a posição de uma parede depois de ver o espaço pronto e resolver o banheiro na hora vai sofrer com o sistema. Existe uma saída parcial, que é escolher a montagem em stick no lugar da painelização e aceitar trocar parte da velocidade por flexibilidade. A diferença entre [os dois métodos de montagem](/atualidades/sistema-painelizado-vs-stick-steel-frame) é o que define quanto dessa flexibilidade sobra.
+O material também pede atenção. Os 21 programas setoriais do [PBQP-H](https://pbqp-h.cidades.gov.br/sistemas/simac/programas-setoriais-da-qualidade-psq/), que medem a conformidade de produtos da construção, não cobrem o perfil de aço do sistema. O caminho é pedir o certificado do fabricante conforme a NBR 15253 antes da compra.
 
-A terceira é a mão de obra, e essa é a mais séria porque não tem solução de mercado à vista. A montagem correta depende de equipe treinada no sistema, e equipe treinada segue sendo o insumo mais escasso da cadeia. Quem contrata precisa olhar para a equipe com o mesmo rigor com que olha para o material, porque é ali que boa parte do risco mora.
+## As vantagens que compensam
 
-Durabilidade, rotina de manutenção, revenda e barulho de passos no entrepiso aparecem na mesma lista com frequência. Cada um tem peso próprio e resposta própria, e resumir qualquer um deles em uma linha aqui seria repetir exatamente o defeito que esta página está corrigindo.
+### Prazo
 
-## O que as reclamações públicas mostram de verdade
+Num estudo de Guarapuava (PR) que orçou o mesmo projeto nos dois sistemas, a obra em steel frame levou 58 dias, contra 96 da alvenaria. A diferença vem de montar em paralelo o que a alvenaria faz em sequência, sem esperar cura entre as etapas. Para quem paga aluguel durante a obra, cada mês a menos entra na conta.
 
-Quando o leitor cansa das listas e vai procurar relato de quem construiu, ele chega aos agregadores de reclamação. Os títulos que aparecem na busca são autodescritivos e apontam sempre para o mesmo lugar. Obra parada por erro de projeto. Atraso na entrega. Problema estrutural aparecendo depois do recebimento. Assistência técnica que não responde.
+### Conforto térmico
 
-Um aviso de método, porque ele muda o peso do que vem a seguir. Nenhuma dessas reclamações foi aberta para esta análise, já que o agregador bloqueia leitura automatizada. Portanto não há aqui estatística, contagem, percentual nem nome de empresa. O que dá para observar é a taxonomia, ou seja, o tipo de problema que aparece no título. E a taxonomia diz uma coisa só. Nenhuma dessas categorias descreve falha do aço galvanizado. Todas descrevem contrato, projeto ou execução.
+Uma parede externa de steel frame com lã tem transmitância de 0,70 W/m²K, contra 2,48 da parede de bloco cerâmico de 14 cm. Isso dá cerca de 72% menos calor atravessando cada metro quadrado.
 
-Essa é a virada que nenhuma página de primeira posição faz. Para cada uma dessas categorias existe um instrumento escrito que o comprador quase nunca usa, e que vale mesmo quando ninguém o escreveu no contrato.
+O limite é a inércia. A parede leve guarda pouco calor, então a temperatura da casa passa a depender mais da cobertura, da ventilação e da sombra. A conta completa está em [steel frame esquenta?](/atualidades/steel-frame-esquenta-conforto-termico).
 
-[TABLE:instrumentos-contrato]
+### Obra a seco e estrutura leve
 
-Três linhas dessa tabela merecem ser desdobradas, porque são as que mais custam caro quando o comprador não conhece.
-
-O artigo 618 do Código Civil, a Lei 10.406 de 2002, dá cinco anos irredutíveis de responsabilidade do empreiteiro pela solidez e segurança do trabalho, tanto em razão dos materiais quanto do solo. Essa garantia não depende de estar escrita em contrato e não pode ser reduzida por ele. O parágrafo único do mesmo artigo carrega a armadilha, porque o dono da obra decai do direito se não propuser a ação nos cento e oitenta dias seguintes ao aparecimento do vício. Cinco anos de cobertura com cento e oitenta dias de reação é uma combinação que quase ninguém conhece antes de precisar dela.
-
-O Código de Defesa do Consumidor, a Lei 8.078 de 1990, corre em paralelo e com prazo bem mais curto. O artigo 26, inciso II, dá noventa dias para reclamar de vício aparente em serviço durável, contados da entrega efetiva ou do término da execução. O detalhe que salva está no parágrafo 2º, inciso I, do mesmo artigo. A reclamação comprovadamente formulada perante o fornecedor obsta a decadência até a resposta negativa, que precisa ser transmitida de forma inequívoca. Reclamar por escrito e guardar o protocolo é o que separa quem resolve de quem vira reclamação pública. E quando o defeito é oculto, como uma infiltração que aparece meses depois, o parágrafo 3º manda contar o prazo a partir do momento em que o defeito fica evidenciado. O que fazer com a patologia depois que ela se manifesta é assunto de [patologias em steel frame](/atualidades/patologias-steel-frame).
-
-A ABNT NBR 17170, publicada em dezembro de 2022, fecha o argumento pelo lado de quem constrói. Ela trata justamente das garantias que a legislação não detalha e diz, na seção 7, que em edificação por encomenda de um proprietário convém que o construtor apresente as condições e prazos de garantia no próprio documento que formaliza a prestação do serviço. Na entrega, o construtor deve entregar o documento com itens abrangidos, condições de abrangência, condições que acarretam perda da garantia e data de início. A seção 6.4 lista onze situações capazes de derrubar a garantia, e várias delas dependem de o construtor ter entregado manual e termo antes. Quem não entrega esses documentos está criando as condições para que a própria garantia seja discutida depois.
-
-Falta a peça de produto, que é a mesma da abertura. Os Programas Setoriais da Qualidade do PBQP-H medem e publicam conformidade de material de construção, com indicador médio de 85,65% na consulta de dezembro de 2026. O perfil estrutural do steel frame não é medido por nenhum dos vinte e um programas listados, e a placa cimentícia também não. Isso não condena o sistema, mas transfere a responsabilidade inteira para a especificação e para quem compra o perfil. Sem índice público, o único filtro que sobra é o certificado do fabricante contra a NBR 15253 e a disposição de exigir esse certificado na hora da compra. A lista completa dos programas ativos está publicada no [portal do PBQP-H](https://pbqp-h.cidades.gov.br/sistemas/simac/programas-setoriais-da-qualidade-psq/).
+As peças chegam cortadas, o que reduz corte, sobra e entulho no canteiro. A estrutura pesa menos, e isso alivia a fundação e ajuda em [ampliações sobre laje existente](/atualidades/ampliacao-vertical-steel-frame-sobre-laje), sempre com cálculo do engenheiro para a estrutura que já está lá.
 
 ## Quando não escolher steel frame
 
-Juntando as três camadas, os cenários em que o sistema deixa de ser a melhor escolha ficam bem definidos, e nenhum deles depende de achismo sobre o aço.
+**Projeto em aberto.** Numa casa de 250 m² com quatro suítes, trocar um banheiro de lugar com os painéis prontos significa refazer peça de fábrica. Se a família quer resolver a planta ao longo da obra, a alvenaria tolera melhor esse ritmo.
 
-O primeiro é o projeto que ainda não está decidido. Numa casa de 250 m² com quatro suítes, mudar a posição de um banheiro depois dos painéis cortados significa refazer peça de fábrica, com aditivo de prazo e de preço. Se a família quer resolver o layout ao longo da obra, a alvenaria tolera melhor esse ritmo.
+**Decisão pelo menor preço de largada.** O retorno do sistema vem de prazo, obra a seco e previsibilidade. Quem não paga aluguel durante a obra nem tem data para mudar aproveita menos esses ganhos.
 
-O segundo é o orçamento que só fecha pelo menor preço de largada. O custo inicial por metro quadrado tende a ser maior, e o retorno vem de prazo menor, obra seca e previsibilidade. Quando esses ganhos não pesam na decisão, como em quem não paga aluguel durante a obra nem tem data para mudar, a conta perde o principal argumento.
+**Região sem equipe nem fornecedor certificado por perto.** Um sistema industrializado montado por equipe improvisada fica com os riscos da industrialização e perde os benefícios.
 
-O terceiro é a região sem equipe treinada nem fornecedor de perfil certificado em raio viável. Sistema industrializado montado por equipe improvisada carrega os riscos da industrialização sem os benefícios.
+**Vãos muito grandes ou vários pavimentos.** A NBR 16970 cobre diretamente edificações de até dois pavimentos. Acima disso, o projeto passa a combinar o sistema com aço laminado ou concreto, o que é viável e exige mais engenharia.
 
-O quarto é o programa que pede grandes vãos livres sem apoio ou muitos pavimentos. Acima do enquadramento direto da NBR 16970, o projeto passa a combinar o LSF com aço laminado ou concreto, o que é viável, mas deixa de ser uma decisão simples de sistema.
+## O que já foi respondido por norma e ensaio
 
-Fora desses quatro cenários, as desvantagens viram itens de projeto e de contrato, e é nesse ponto que a escolha consciente faz diferença.
+Boa parte das listas de desvantagens repete objeções antigas. A mais comum diz que o sistema não passa de cinco pavimentos, número que não aparece em nenhuma norma brasileira.
 
-## O que a gente não resolve
+[TABLE:triagem-objecoes]
 
-O fechamento honesto de um artigo sobre limitação é dizer quais são as nossas. São sete, sem rodeio.
+## O que aparece nas reclamações de quem contratou
 
-Não existe no Brasil programa setorial que publique a conformidade do perfil de steel frame, e nós não temos como oferecer um selo público que não existe. O que fazemos é especificar a NBR 15253, exigir o certificado do fabricante e entregar esse documento para o cliente conferir.
+Os títulos de reclamação sobre construtoras de steel frame falam de obra parada, atraso, problema depois da entrega e assistência que não responde. A leitura aqui é só dos títulos que aparecem na busca, sem contagem nem nome de empresa. Todos descrevem falha de projeto, de execução ou de contrato, e cada um tem um instrumento que protege o cliente.
 
-Nós não começamos obra sem projeto executivo fechado. Se a intenção é decidir no canteiro, não somos a construtora certa, e é melhor saber disso antes de assinar do que descobrir na terceira semana.
+[TABLE:instrumentos-contrato]
 
-Nós não absorvemos mudança de layout depois do painel montado sem aditivo de prazo e de preço. Isso fica dito antes da assinatura, não depois do problema.
+O prazo que mais custa a quem não conhece está no artigo 618 do Código Civil. O empreiteiro responde por cinco anos pela solidez e pela segurança da obra, e o dono tem 180 dias, contados de quando o problema aparece, para entrar com a ação.
 
-Nenhum contrato com a Berkahn prevê entrega sem manual de uso, operação e manutenção e sem termo de garantia com data de início, itens abrangidos e condições de perda. É obrigação de quem constrói, e a garantia de quem contrata só começa a valer com esse papel na mão.
+Para defeito aparente, o artigo 26 do Código de Defesa do Consumidor dá 90 dias a partir da entrega. A reclamação por escrito suspende esse prazo até a resposta do fornecedor, por isso vale guardar o protocolo.
 
-Nós não assumimos obra iniciada por outra construtora ou por autoconstrução, porque herdaríamos decisões e erros que não acompanhamos.
+## O que a Berkahn não faz
 
-Nós não fechamos preço exato de metro quadrado por telefone. Uma média de referência ajuda a começar a conversa, e o valor final depende de projeto, terreno e escopo.
+Alguns limites são escolha nossa, e é melhor que apareçam antes da assinatura. Não começamos obra sem projeto executivo fechado, e mudança de planta depois do painel montado entra como aditivo de prazo e de preço.
 
-Nós não vendemos kit de Light Steel Frame para terceiros montarem. A atuação é de construtora, do projeto à entrega das chaves.
+Também não assumimos obra iniciada por outra construtora ou por autoconstrução, não vendemos kit para terceiros montarem e não fechamos preço exato por telefone. O contrato prevê manual de uso e termo de garantia na entrega.
 
 ## O que pedir por escrito antes de assinar
 
-Vale para nós e vale para qualquer construtora. Nenhum item da lista abaixo depende de confiança, e todos cabem em um anexo de contrato de uma página.
+A lista vale para qualquer construtora e cabe em um anexo de uma página.
 
 [CHECKLIST:exigir-por-escrito]
 
-Quem chegou até aqui não quer ser convencido, quer decidir. A decisão fica bem mais simples quando as três camadas ficam separadas. Boato se resolve com norma. Limitação real se resolve com escolha consciente de projeto e de orçamento. Falha de contrato se resolve com papel assinado antes da obra, e continua sendo a mais cara e a mais evitável das três.
+Com esses papéis em mãos, custo, projeto e equipe viram itens de contrato, e dá para comparar propostas feitas sobre o mesmo escopo.
 
 [FAQ:desvantagens-steel-frame]
 
@@ -131,58 +122,22 @@ Quem chegou até aqui não quer ser convencido, quer decidir. A decisão fica be
 
 <!-- vault-rodape-v1 -->
 
-**Relacionado**: [[blog]] · [[mitos-verdades-steel-frame]] · [[patologias-steel-frame]] · [[40-content/blog/publicados/normas-light-steel-frame-brasil|normas-light-steel-frame-brasil]]
+**Relacionado**: [[blog]] · [[mitos-verdades-steel-frame]] · [[custo-steel-frame-m2-2026]] · [[patologias-steel-frame]]
 
-**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]]
+**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]] · [[article-pipeline]] · [[copy-sem-travessao]]
 
 ---
 
 ## ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO:
 
-**Elementos visuais/interativos sugeridos:**
+**Elementos visuais/interativos:** tabela de balanço logo depois da abertura, tabela de objeções, tabela de instrumentos de contrato (mantida da versão no ar), checklist e FAQ.
 
-1. `[STATS:conformidade-perfil-2026]`: três StatHighlight logo após a abertura. Valores inteiros porque o CountUp usa `Math.floor`: `21` (programas setoriais ativos no PBQP-H), `89` com sufixo ` %` (conformidade dos componentes para drywall) e `0` (programas que medem o perfil de aço do steel frame). É o dado exclusivo do artigo e o único que nenhum concorrente de primeira página tem.
-2. `[TABLE:triagem-objecoes]`: três colunas, objeção que circula, veredito e onde está a resposta. Substitui o bloco de bullets do artigo anterior. Cada linha é veredito de uma linha, nunca refutação, porque a refutação já está em `mitos-verdades-steel-frame`. A coluna de destino é texto simples porque o `DataTable` não renderiza markdown nas células.
-3. `[TABLE:instrumentos-contrato]`: sete linhas ligando reclamação típica ao dispositivo, ao que ele garante e ao prazo para agir. É a tabela que não existe em nenhuma página da SERP e é a espinha da camada 3. `highlightColumn: 3` no prazo, porque o prazo é o que o leitor perde.
-4. `[CHECKLIST:exigir-por-escrito]`: objeto singular no JSONB, o renderer ignora o id e não faz `.find`. Sete itens derivados da seção 7 da NBR 17170 e dos artigos 615, 618 e 619 do Código Civil.
-5. `[FAQ:desvantagens-steel-frame]`: cinco perguntas tiradas do que a SERP não responde.
-6. `[CTA:desvantagens-steel-frame]`: CTA final em `dialog`, segmento residencial. `ctaLocation` é derivado do slug, não enviar.
+**Fontes:** estudos de custo e prazo já conferidos na edição 2027 de [[custo-steel-frame-m2-2026]] (Teófilo Otoni/MG 18,1%, Guarapuava/PR 41,5% e 58 contra 96 dias, Araucária/PR 49,5%); transmitância de 0,70 do ENCAC (Bezerra et al.) e 2,48 do Anexo D da NBR 15220-3, conferidos em `notas/14.md`; PBQP-H com 21 programas, consulta de 11/12/2026; Código Civil art. 618 e CDC art. 26 lidos em 06/09/2026.
 
-**Internal links sugeridos:**
-- mitos e verdades do steel frame → `/atualidades/mitos-verdades-steel-frame`
-- enquadramento normativo completo do sistema → `/atualidades/normas-light-steel-frame-brasil`
-- quanto custa construir em steel frame → `/atualidades/quanto-custa-construir-steel-frame-precos-m2-2026`
-- os dois métodos de montagem → `/atualidades/sistema-painelizado-vs-stick-steel-frame`
-- patologias em steel frame → `/atualidades/patologias-steel-frame`
+**O que mudou em relação à versão no ar:** a abertura respondia por programas do PBQP-H e agora responde à busca. Saiu a frase de que o perfil tem "de 3 a 5 vezes a resistência da alvenaria", que não tinha fonte, e o "de 30 a 120 minutos" de fogo, que dependia de composição. Os sete limites da Berkahn viraram dois parágrafos com o mesmo conteúdo.
 
-**External links incluídos:**
-- PBQP-H, Programas Setoriais da Qualidade do SiMaC: https://pbqp-h.cidades.gov.br/sistemas/simac/programas-setoriais-da-qualidade-psq/
+**Precisa do Bruno:** confirmar que os limites comerciais da seção "O que a Berkahn não faz" continuam valendo. Já estão no ar desde 02/11.
 
-**Imagens necessárias:**
-Capa 1200x800, sem texto embutido. Prompt gerado no passo 2 do `/artigo`, e a mesma foto serve o LinkedIn em 1080x1350.
+**Busca, 22/09 a 20/12/2026:** 1.442 impressões e 13 cliques, posição 16 a 21 nas variações de "vantagens e desvantagens".
 
-**Schema markup recomendado:** Article + FAQPage
-
-**Observações para implementação:**
-
-Atualização de 11/12/2026: números do PBQP-H reverificados (21 programas, 89% drywall, IC médio 85,65%), nova seção "Quando não escolher steel frame" com o ângulo de casa de 250 m², lista "o que a gente não resolve" alinhada às sete do ar, meta title sem ano. Os componentes JSONB do post no ar precisam ser copiados e o STATS atualizado para 21 e 89.
-
-Contagem do corpo publicável: cerca de 1.900 palavras, dentro do teto de 2.500.
-
-Público priorizado: residencial alto padrão em fase de decisão, especificamente quem já pesquisou o sistema, já leu as vantagens e está a um passo de desistir. É o único público que digita a palavra desvantagem. A leitura secundária é de quem já contratou e quer saber o que exigir por escrito.
-
-Este é um reposicionamento, não um artigo novo. A URL `/atualidades/steel-frame-vantagens-desvantagens` está em `Crawled - currently not indexed` desde o rastreamento de 13/04/2026, com 4 pageviews e zero clique no GSC em julho de 2026. O diagnóstico da pesquisa corrigiu a hipótese da pauta: a página não era rasa, era larga demais, um omnibus de 14 minutos que duplicava com menos profundidade oito URLs do próprio domínio. O remédio é cortar escopo, não acrescentar. Saem desta URL os parágrafos de custo comparado, revenda e percepção de mercado, acústica de entrepiso, litoral e maresia, reforma e financiamento. Sem essa remoção, os artigos irmãos de revenda, acústica e litoral nascem canibalizados pela própria página que deveriam complementar.
-
-Slug mantido de propósito. O casamento com a cauda "vantagens e desvantagens" é usado por toda a primeira página da busca, e trocar por `desvantagens-steel-frame` abriria mão dele sem ganho. Título, H1 e `category` mudam, o slug não.
-
-Dois erros herdados do texto anterior foram corrigidos e não podem voltar. O número de cinco pavimentos ganhou o reparo explícito com a NBR 16970 e o handoff para `normas-light-steel-frame-brasil`. A afirmação de que o Minha Casa Minha Vida exige DATec simplesmente saiu, sem abrir o assunto, porque a correção pertence a `normas-light-steel-frame-brasil` e a `mitos-verdades-steel-frame`.
-
-Números herdados que ficaram deliberadamente de fora por não terem sido reverificados na fonte: os 3% de participação de mercado atribuídos à Revista FT, o comparativo CONFEA/CREA-PR de Guarapuava, o Índice Arquitecasa de dezembro de 2025 e o dado da Eletrobras CEPEL sobre zona costeira. Nenhum deles foi substituído por estimativa.
-
-Desvio consciente do prompt de criação: a seção "O que a gente não resolve" usa primeira pessoa do plural dentro do corpo, e não apenas na abertura e no CTA. O desvio é deliberado porque essa lista é a condição de sobrevivência da pauta definida pelo árbitro, e ela só funciona em primeira pessoa. A seção fica adjacente ao fechamento, onde a voz da empresa já é permitida.
-
-**PENDENTE DE APROVAÇÃO HUMANA antes de publicar:** a lista "o que a gente não resolve" descreve política comercial, não fato técnico. Os quatro itens publicados aqui são os que a pesquisa sustenta com fonte, três deles derivados da NBR 17170 e do achado do PBQP-H. Os outros quatro candidatos levantados na pesquisa ficaram fora por não serem verificáveis por mim: não assumir obra de terceiro, raio de atendimento, não passar preço por metro quadrado por telefone e não vender kit de autoconstrução. Bruno precisa confirmar, corrigir ou cortar cada um dos quatro publicados antes da produção.
-
-**Checagem humana pendente sobre a camada de reclamações:** o Reclame Aqui devolveu HTTP 403 no fetch e verificação antibot no navegador, então nenhuma reclamação foi aberta. O texto usa apenas a taxonomia dos títulos visíveis na busca, declara isso no próprio corpo e não publica número, percentual nem nome de empresa. Recomenda-se conferir a amostra a olho antes de publicar.
-
-**Ação P0 de SEO obrigatória depois de publicar:** refazer a solicitação de indexação manual no Google Search Console para `/atualidades/steel-frame-vantagens-desvantagens`. A URL está fora do índice desde 13/04/2026 e, sem novo pedido, a reescrita fica invisível.
+**Schema:** Article + FAQPage.

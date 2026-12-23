@@ -1,39 +1,40 @@
 ---
 tipo: draft-content
-criado: 2026-09-05
-atualizado: 2026-10-20
+criado: 2026-09-06
+atualizado: 2026-12-23
 tags:
   - project/blog
   - status/draft
   - domain/financiamento
-  - domain/lsf
-ai_summary: "Pauta do lote 10. Quanto de dinheiro próprio precisa estar em conta para começar a obra em terreno próprio, decomposto em três bolsos que não se substituem: terreno quitado, despesas que o crédito não cobre e o FGTS não saca, e o giro até a primeira medição. Gancho exclusivo é a antecipação de até 20% do valor financiado prevista no item 2.5.d da Cartilha Habitação PF Versão 12, que precisa ser pedida na contratação e não aparece em nenhuma página da SERP. Recorte LSF é o kit pago ao fornecedor antes de virar estrutura medível."
+ai_summary: "Título e descrição novos para entrada-financiamento-construcao, 23/12/2026, pauta 39c936e8. O texto é o mesmo que está no ar. A página tem 4 mil impressões em 90 dias e CTR de 0,4%, e nem o título nem a descrição diziam que a conta é para terreno próprio nem mostravam um número."
 status: draft
 projeto: blog
 slug: entrada-financiamento-construcao
 title: "Quanto de entrada você precisa para começar a obra em terreno próprio"
-seo_title: "Entrada Financiamento Construção: Quanto Ter em Caixa"
-description: "Quanto de dinheiro próprio precisa estar em conta para começar a obra em terreno próprio, e em que mês cada desembolso acontece antes da primeira medição."
-seo_description: "Em terreno próprio a entrada não é percentual de preço. Veja os três bolsos de caixa próprio, a antecipação de 20% do SBPE e o que sai antes da medição."
+seo_title: "Entrada para construir em terreno próprio: quanto ter"
+description: "Em terreno próprio não existe percentual de entrada. Veja os três bolsos de caixa, a antecipação de 20% do SBPE e quanto sai da sua conta antes da primeira medição."
+seo_description: "Com o terreno quitado, a Caixa financia até 80% da obra, e você ainda precisa de cerca de 18% do custo em caixa. Veja a conta de uma casa de 250 m²."
 palavras_chave:
-  - entrada financiamento construção
-  - construção em terreno próprio
-  - quanto preciso ter para construir
-  - liberação por medição caixa
-  - antecipação de recursos sbpe
-  - custos que o financiamento não cobre
+  - entrada para construir em terreno próprio
+  - financiamento de construção em terreno próprio
+  - quanto a Caixa libera para construir
+  - terreno quitado como entrada
 category: Mercado e Custos
 read_time: 7 min
 author: Equipe Berkahn
-answer_summary: "Em terreno próprio a entrada não é um percentual do preço, porque não existe preço de compra. A Cartilha Habitação PF da Caixa, Versão 12 de dezembro de 2025, financia até 80% do valor total da obra e deixa 20% de contrapartida, que o terreno quitado costuma cobrir sozinho. O caixa próprio é outra conta. Numa obra de 250 m² referenciada pelo CUB paulista de julho de 2026, de R$ 2.231,37 por metro quadrado, o dinheiro que precisa estar disponível fica em torno de R$ 101.700, cerca de 18% do custo da obra, somando projeto legal, tarifas bancárias, cartório, primeira etapa executada antes do reembolso e a retenção de 5% liberada só após a averbação."
+answer_summary: "Em terreno próprio a entrada não é um percentual do preço, porque não existe preço de compra. A Cartilha Habitação PF da Caixa, Versão 12, financia até 80% do valor total da obra, e o terreno quitado costuma cobrir os 20% de contrapartida. O caixa próprio é outra conta. Numa obra de 250 m² sobre o CUB paulista de julho de 2026, de R$ 2.231,37 por m², ficam em torno de R$ 101.700, cerca de 18% do custo, somando projeto legal, tarifas, cartório, a primeira etapa paga antes do reembolso e a retenção final de 5%. O SBPE antecipa até 20% do valor financiado, se pedido na contratação."
+supabase_id: e698b899-b555-4ed8-9b83-34a353d5d4f6
+url_final: "https://www.berkahn.com.br/atualidades/entrada-financiamento-construcao"
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
   - steel-frame-domain
+  - article-pipeline
+  - copy-sem-travessao
 material_visual_slug: cover.webp
 ---
 
-Em terreno próprio a entrada não é um percentual, porque não existe preço de compra. O que existe é caixa próprio, e numa obra de 250 m² ele fica em torno de R$ 101.700, cerca de 18% do custo, somando projeto legal, tarifas bancárias, cartório, a primeira etapa paga antes do reembolso e a retenção de 5% liberada só depois da averbação. A conta é feita sobre o CUB paulista R8-N de julho de 2026, como ordem de grandeza.
+Em terreno próprio a entrada não é um percentual, porque não existe preço de compra. O que existe é caixa próprio, e numa obra de 250 m² ele fica em torno de R$ 101.700, cerca de 18% do custo, somando projeto legal, tarifas bancárias (sem as vistorias de reavaliação), cartório, a primeira etapa paga antes do reembolso e a retenção de 5% liberada só depois da averbação. A conta é feita sobre o CUB paulista R8-N de julho de 2026, como ordem de grandeza.
 
 A pergunta costuma chegar no formato de quantos por cento de entrada. Ela funciona para quem compra apartamento na planta e falha para quem já tem o terreno. A [Cartilha Habitação PF da Caixa](https://www.caixa.gov.br/Downloads/habitacao-documentos-gerais/cartilha-habitacao-PF-construcao-conclusao-reforma-ampliacao-de-unidades-habitacionais.pdf), na Versão 12 de dezembro de 2025, diz que o financiamento cobre "até 80% do valor total da obra, dependendo da capacidade de pagamento e modalidade de financiamento". Os 20% restantes são contrapartida, e o terreno quitado costuma cobri-los sozinho. Cumprir a contrapartida e ter dinheiro em conta são coisas diferentes, e é a segunda que trava obra.
 
@@ -79,7 +80,7 @@ Existe um instrumento que reduz esse bolso e é pouco usado porque precisa ser p
 
 [TABLE:cronograma-caixa-proprio]
 
-Somando o cenário mediano, com projeto no piso, tarifas, cartório, primeira etapa e retenção final, o caixa próprio da obra de 250 m² fica em torno de R$ 101.700, cerca de 18% do custo. Esse número e os 20% de contrapartida não se substituem: o terreno satisfaz a contrapartida, e só dinheiro em conta satisfaz o caixa.
+Somando o cenário mediano, com projeto no piso, tarifas sem as vistorias de reavaliação, cartório, primeira etapa e retenção final, o caixa próprio da obra de 250 m² fica em torno de R$ 101.700, cerca de 18% do custo. Esse número e os 20% de contrapartida não se substituem: o terreno satisfaz a contrapartida, e só dinheiro em conta satisfaz o caixa.
 
 ## O que muda em Light Steel Frame
 
@@ -103,50 +104,18 @@ Quem constrói em terreno próprio não precisa de uma entrada. Precisa de um cr
 
 <!-- vault-rodape-v1 -->
 
-**Relacionado**: [[blog]] · [[40-content/blog/publicados/financiar-construcao-light-steel-frame|financiar-construcao-light-steel-frame]] · [[custos-ocultos-construcao-2026]]
+**Relacionado**: [[blog]] · [[financiar-construcao-light-steel-frame]] · [[quanto-custa-projeto-casa]]
 
-**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]]
+**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]] · [[article-pipeline]] · [[copy-sem-travessao]]
 
 ---
 
 ## ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO:
 
-**Elementos visuais/interativos sugeridos:**
+**O que mudou em relação à versão no ar:** só `meta_title` e `meta_description`. Antes: "Entrada Financiamento Construção: Quanto Ter em Caixa" e "Em terreno próprio a entrada não é percentual de preço. Veja os três bolsos de caixa próprio, a antecipação de 20% do SBPE e o que sai antes da medição.".
 
-1. `[STATS:entrada-obra-2026]` — três StatHighlight logo após a abertura, no trecho que a AEO mais cita. Valores inteiros porque o CountUp usa `Math.floor`: `80` com sufixo ` %` (teto do financiamento sobre o valor total da obra), `20` com sufixo ` %` (antecipação máxima no SBPE, limitada ao valor do terreno) e `5` com sufixo ` %` (mínimo da última parcela, retido até a averbação). Os três são citação literal de fonte primária, não aritmética derivada, o que torna o bloco seguro para ser citado fora de contexto.
-2. `[TABLE:tres-bolsos-250m2]` — a espinha do artigo. Quatro colunas porque o valor em reais sem a coluna "quando sai" reproduz exatamente o erro que o texto critica.
-3. `[TABLE:cronograma-caixa-proprio]` — a linha do tempo do desembolso, da despesa anterior ao contrato até a retenção final. Tabela e não TIMELINE porque a informação decisiva é quem paga em cada momento, e o componente de timeline não tem coluna para isso.
-4. `[CHECKLIST:entrada-obra-contratacao]` — objeto singular no JSONB, o renderer ignora o id e não faz `.find`. Primeiro item é a antecipação, que é o gap acionável da pesquisa.
-5. `[FAQ:entrada-obra]` — cinco perguntas de PAA, todas complementares ao corpo.
-6. `[CTA:entrada-obra]` — CTA final. `ctaLocation` é derivado do slug, não enviar.
+**Busca, 22/09 a 20/12/2026:** 4.131 impressões, 17 cliques, CTR de 0,41%, posição 5.
 
-**Internal links sugeridos:**
-- faixas de preço por metro quadrado → `/atualidades/quanto-custa-construir-steel-frame-precos-m2-2026`
-- construir versus comprar pronto → `/atualidades/construir-ou-comprar-pronto-numeros-grande-sp`
-- escolha da linha de crédito → `/atualidades/financiar-construcao-light-steel-frame`
-- preço do pacote de projetos → `/atualidades/quanto-custa-projeto-casa`
-- custo de canteiro aberto → `/atualidades/custos-ocultos-construcao-2026`
+**Serve ao post 30 (22/03),** sobre terreno quitado como entrada.
 
-Sem link para `financiamento-construcao-steel-frame`, por decisão do contrato de escopo. É o publicado de 2024, elo fraco do par de financiamento, com 5 pageviews em julho contra 35 do de 2026, e linkar aprofundaria a canibalização que já existe.
-
-**External links incluídos:**
-- Caixa, Cartilha Habitação PF, Versão 12 de dezembro de 2025: https://www.caixa.gov.br/Downloads/habitacao-documentos-gerais/cartilha-habitacao-PF-construcao-conclusao-reforma-ampliacao-de-unidades-habitacionais.pdf
-- Caixa, Manual da Moradia Própria, v.035, vigência 02/12/2025: https://www.caixa.gov.br/Downloads/fgts-moradia/MANUAL_DA_MORADIA_PROPRIA_02_12_2025_V_035.pdf
-- ARISP, Tabela II de custas e emolumentos, vigência 08/01/2026: https://arisp.com.br/wp-content/uploads/2026/01/2.pdf
-- Sinduscon-SP, CUB paulista de julho de 2026, via CBIC: https://cbic.org.br/sinduscon-sp-custo-da-construcao-desacelera/
-
-**Imagens necessárias:**
-Capa 1200x800, sem texto embutido. Prompt gerado no passo 2 do `/artigo`, e a mesma foto serve o LinkedIn em 1080x1350.
-
-**Schema markup recomendado:** Article + FAQPage
-
-**Observações para implementação:**
-Público priorizado: residencial alto padrão em terreno próprio na Grande São Paulo, na fase de contratação de crédito. Leitura secundária para quem ainda vai comprar o lote, atendida apenas pela marcação explícita do ITBI como linha da modalidade Aquisição de Terreno e Construção. Comercial e industrial ficaram de fora porque a Cartilha Habitação PF é de pessoa física e o rito descrito não se aplica a eles.
-
-Separação de confiabilidade mantida no texto. Tudo que é regra aparece com documento, versão e data (Cartilha Habitação PF Versão 12 de dezembro de 2025, Manual da Moradia Própria v.035, Tabela de Tarifas PF de 03/07/2026, Tabela II da ARISP com vigência em 08/01/2026, Resolução CMN 5.255/2025, IN RFB 2.021/2021). Tudo que é conta aparece rotulado como aritmética sobre o CUB paulista R8-N de julho de 2026, com o índice declarado como referência de obra convencional e não como orçamento de LSF. A premissa de três vistorias de reavaliação está escrita como premissa. A regra dos 20% de terreno está rotulada como leitura de mercado, com a frase literal da cartilha ao lado. O desconto de 50% em emolumentos aparece como possibilidade a confirmar e não foi somado. O argumento do kit industrializado está apresentado como raciocínio sobre a regra de medição, separado da citação, para não colocar na boca da Caixa uma conclusão sobre steel frame.
-
-Fronteiras respeitadas. Nenhuma taxa, CET, prazo de amortização ou comparação entre linhas de crédito, que pertencem a `financiar-construcao-light-steel-frame` e à pauta de home equity do mesmo lote. Juros de obra entra só como mecanismo, sem percentual. Nenhum checklist de documentos nem rito de licenciamento, que pertencem a `aprovar-projeto-prefeitura-sp`. Nenhuma faixa de preço por padrão construtivo. A primeira etapa está dimensionada em nível de cronograma físico-financeiro, como percentual do custo total, e nunca em composição de serviço, o que foi a razão de o SINAPI ter sido descartado ainda na pesquisa.
-
-Pendência conhecida: os valores de 2026 da ART do CREA-SP e da RRT do CAU não foram confirmados em fonte primária durante a pesquisa. Por isso as duas aparecem no artigo como obrigação documental, com base na cartilha, e sem preço. Se uma revisão futura quiser o número, precisa de nova verificação.
-
-**Revisão de 20/10/2026 (blog-criacao v1.1):** corpo reduzido de 2075 para 1447 palavras, resposta nos dois primeiros parágrafos, parágrafos curtos. Caso de referência refeito de 100 m² para 250 m² (público de médio e grande porte). Recalculado sobre o CUB R8-N de julho de 2026 (R$ 2.231,37/m²): obra R$ 557.843, financiamento 80% R$ 446.274, registro na faixa m da Tabela II da ARISP (R$ 3.324,04, conferido no PDF oficial em 20/10/2026), primeira etapa R$ 46.487, retenção de 5% R$ 22.300, antecipação até R$ 89.255, caixa próprio mediano R$ 101.700 (18%). Os componentes tres-bolsos-250m2 e cronograma-caixa-proprio devem ser montados com esses números.
+**Schema:** Article + FAQPage.

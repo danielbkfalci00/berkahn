@@ -1,0 +1,167 @@
+{
+  "title": "Quanto custa o projeto de uma casa em 2027",
+  "slug": "quanto-custa-projeto-casa",
+  "excerpt": "O projeto completo de uma casa custa de 5% a 15% da obra. Veja a conta por m² com o CUB de São Paulo, o que cada proposta inclui e o que separa planta de projeto.",
+  "category": "Mercado e Custos",
+  "tags": [
+    "projeto arquitetônico",
+    "honorários CAU",
+    "projeto executivo",
+    "projetos complementares",
+    "Light Steel Frame"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 7,
+  "featured": false,
+  "meta_title": "Quanto custa o projeto de uma casa: R$ 112 a R$ 337/m²",
+  "meta_description": "O projeto de uma casa custa de 5% a 15% da obra em 2027. Numa casa de 250 m², de R$ 28.100 a R$ 84.300. Veja o que entra na planta e no projeto completo.",
+  "answer_summary": "O projeto completo de uma casa custa de 5% a 15% do valor estimado da obra, conforme porte e detalhamento. Com o CUB paulista R8-N de novembro de 2026, de R$ 2.247,41 por m², isso dá de R$ 112 a R$ 337 por m² de casa. Numa casa de 250 m², o pacote com arquitetônico, estrutural, hidrossanitário, elétrico e compatibilização fica entre R$ 28.100 e R$ 84.300. A referência da profissão é a Tabela de Honorários aprovada pela Resolução nº 64 do CAU/BR, de 8 de novembro de 2013. A planta feita só para aprovar na prefeitura custa uma parte disso e não basta para construir.",
+  "components": {
+    "ctas": [
+      {
+        "id": "projeto-casa",
+        "label": "PRÓXIMO PASSO",
+        "title": "Tem duas propostas de projeto e não sabe qual comparar com qual?",
+        "actionText": "Solicitar análise",
+        "actionType": "dialog",
+        "description": "Lemos o escopo das duas e apontamos o que cada uma entrega e o que deixa de fora, para a comparação ser entre coisas equivalentes antes de qualquer contratação.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "custo-projeto",
+        "title": "Perguntas frequentes",
+        "questions": [
+          {
+            "question": "Quanto custa o projeto de uma casa por m²?",
+            "answer": "De R$ 112 a R$ 337 por m² em São Paulo, aplicando a faixa de 5% a 15% sobre o CUB de novembro de 2026. Numa casa de 250 m², o pacote completo fica entre R$ 28.100 e R$ 84.300."
+          },
+          {
+            "question": "Quanto custa só a planta de uma casa?",
+            "answer": "Custa uma parte do pacote completo, porque a planta para a prefeitura mostra recuos, áreas e ocupação do terreno. Ela não traz estrutura, instalações nem detalhes de obra. Peça que a proposta diga por escrito se é projeto legal ou projeto executivo."
+          },
+          {
+            "question": "Engenheiro pode fazer a planta de uma casa? Quanto cobra?",
+            "answer": "Pode, dentro das atribuições dele, com ART no Crea. O arquiteto emite RRT no CAU. O valor segue o mesmo método, percentual sobre o custo da obra ou preço por m², e muda mais pelo escopo do que pela profissão."
+          },
+          {
+            "answer": "O projeto legal existe para ser aprovado pela prefeitura e responde a recuo, taxa de ocupação, coeficiente de aproveitamento e acessibilidade. O executivo existe para ser construído e define cota, espessura, material e a posição de cada ponto. Por isso o legal custa menos.",
+            "question": "Qual a diferença entre projeto legal e projeto executivo?"
+          },
+          {
+            "answer": "Dá para começar, e é aí que o custo aparece. Sem detalhamento e sem compatibilização, cada decisão não desenhada é tomada na obra, com equipe esperando. Em construção industrializada como o Light Steel Frame isso deixa de ser possível, porque a montagem segue o projeto.",
+            "question": "Dá para construir só com a planta baixa?"
+          },
+          {
+            "answer": "Precisa. A estrutura responde pela segurança da edificação independentemente do tamanho, e a ausência do projeto costuma sair cara duas vezes: no superdimensionamento por precaução do executor e na anotação de responsabilidade técnica que o financiamento vai exigir.",
+            "question": "Preciso de projeto estrutural mesmo numa casa pequena?"
+          },
+          {
+            "answer": "O CAU/BR descreve a Tabela de Honorários como instrumento de precificação que estabelece parâmetros de remuneração. Ela orienta a negociação e existe calculadora pública no site do conselho, mas nenhum profissional fica obrigado a praticar exatamente aqueles valores.",
+            "question": "A tabela do CAU é obrigatória?"
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "id": "projeto-custo-2026",
+        "stats": [
+          {
+            "label": "Por m², no piso da faixa",
+            "value": 112,
+            "prefix": "R$ ",
+            "description": "5% do CUB R8-N de novembro de 2026, para casa simples e escopo enxuto"
+          },
+          {
+            "label": "Por m², no topo da faixa",
+            "value": 337,
+            "prefix": "R$ ",
+            "description": "15% do mesmo CUB, para projeto complexo e executivo detalhado"
+          },
+          {
+            "label": "CUB paulista R8-N em novembro de 2026",
+            "value": 2247,
+            "prefix": "R$ ",
+            "suffix": "/m²",
+            "description": "Base do cálculo, apurada pelo SindusCon-SP"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": "disciplinas-projeto",
+        "rows": [
+          [
+            "Arquitetônico",
+            "Implantação, plantas, cortes, fachadas e o detalhamento que fecha o acabamento",
+            "Decisão de acabamento migra para o canteiro, no momento mais caro"
+          ],
+          [
+            "Estrutural",
+            "Fundação, laje e o caminho das cargas até o solo",
+            "Dimensionamento por hábito, que erra para o lado caro em aço e concreto"
+          ],
+          [
+            "Hidrossanitário",
+            "Água fria, água quente, esgoto e pluvial",
+            "Parede quebrada meses depois para corrigir caimento não calculado"
+          ],
+          [
+            "Elétrico",
+            "Circuitos, quadro, aterramento e pontos",
+            "Subdimensionamento, que aparece como disjuntor desarmando no uso normal"
+          ],
+          [
+            "Compatibilização",
+            "A conferência entre as disciplinas antes da obra começar",
+            "Viga onde passaria o duto, e retrabalho pago com a parede já levantada"
+          ]
+        ],
+        "caption": "O que cada disciplina entrega e o que costuma acontecer quando ela falta",
+        "headers": [
+          "Disciplina",
+          "O que define",
+          "O que acontece sem ela"
+        ],
+        "highlightColumn": 2
+      }
+    ],
+    "checklist": {
+      "id": "contratar-projeto",
+      "items": [
+        {
+          "label": "Se o escopo é legal ou executivo",
+          "description": "A pergunta que explica a maior parte das diferenças de preço. Projeto legal aprova na prefeitura; executivo permite construir sem inventar."
+        },
+        {
+          "label": "Quais disciplinas estão incluídas",
+          "description": "Arquitetônico, estrutural, hidrossanitário e elétrico têm custo próprio. Proposta que cita apenas projeto arquitetônico não cobre a casa inteira."
+        },
+        {
+          "label": "Se a compatibilização está contratada",
+          "description": "Ter as disciplinas desenhadas não significa que elas conversam. Compatibilizar é trabalho à parte e é onde o retrabalho nasce quando falta."
+        },
+        {
+          "label": "O nível de detalhamento entregue",
+          "description": "Planta, corte e fachada são o mínimo. Detalhamento de esquadria, paginação de piso e caderno de especificações são o que fecha o orçamento da obra."
+        },
+        {
+          "label": "Anotação de responsabilidade técnica",
+          "description": "ART para engenheiro, RRT para arquiteto. É exigida para financiamento, aprovação e averbação, e é o que dá endereço à responsabilidade."
+        },
+        {
+          "label": "Acompanhamento da aprovação",
+          "description": "Aprovação raramente sai na primeira submissão. Contrato que cobre a resposta às exigências evita ter o projeto na mão sem quem o defenda."
+        },
+        {
+          "label": "Como o pagamento acompanha a entrega",
+          "description": "Parcelar por etapa concluída, do estudo preliminar ao executivo, protege os dois lados e mantém a decisão de continuar em aberto."
+        }
+      ],
+      "title": "O que exigir de uma proposta de projeto"
+    }
+  }
+}

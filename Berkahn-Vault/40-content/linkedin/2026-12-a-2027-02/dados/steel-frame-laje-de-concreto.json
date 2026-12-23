@@ -1,0 +1,201 @@
+{
+  "title": "Laje em steel frame: seca, mista ou steel deck",
+  "slug": "steel-frame-laje-de-concreto",
+  "excerpt": "Os três tipos de laje que funcionam em steel frame, o que cada um aceita de piso e de água, quanto custam como referência e como combinar na mesma casa.",
+  "category": "Guias e Tutoriais",
+  "tags": [
+    "laje steel frame",
+    "laje mista",
+    "steel deck",
+    "sobrado steel frame"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 6,
+  "featured": false,
+  "meta_title": "Laje em steel frame: os 3 tipos, piso e preço por m²",
+  "meta_description": "Laje em steel frame pode ser seca, mista ou steel deck. Compare o preço de referência, o piso que cada uma aceita, o ruído e onde usar numa casa de 2 andares.",
+  "answer_summary": "A laje em steel frame pode ser de três tipos. A seca usa placas parafusadas sobre vigas de aço, sem concreto. A mista leva um contrapiso de 3 a 5 cm sobre a placa, o que permite porcelanato e reduz o ruído de passos. O steel deck é uma laje de concreto moldada sobre chapa de aço, usada em áreas molhadas e vãos maiores. Como referência de material, o painel de 40 mm da laje seca custa R$ 155,08 por m² no SINAPI de outubro de 2026, e o contrapiso acústico de 5 cm, R$ 100,43. Numa casa de dois andares, o mais comum é combinar os tipos conforme o piso e a água de cada ambiente, sempre com o peso previsto no cálculo da estrutura.",
+  "components": {
+    "ctas": [
+      {
+        "id": "cta-laje",
+        "label": "PRÓXIMO PASSO",
+        "title": "Qual combinação de lajes faz sentido para o seu projeto?",
+        "actionText": "Solicitar Orçamento",
+        "actionType": "dialog",
+        "description": "A Berkahn projeta e executa a obra completa, com steel frame e soluções que combinam aço e concreto. Mande o seu projeto e receba a indicação de laje para cada ambiente.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-laje",
+        "title": "Perguntas frequentes sobre laje em steel frame",
+        "questions": [
+          {
+            "question": "Steel frame pode ter laje de concreto?",
+            "answer": "Pode. A estrutura precisa ser calculada para receber esse peso desde o projeto, pela NBR 14762 e pela NBR 16970. O mais usado é o contrapiso de 3 a 5 cm sobre placa ou o steel deck."
+          },
+          {
+            "question": "Qual a melhor laje para sobrado de steel frame?",
+            "answer": "Depende do ambiente. Quartos com piso vinílico ou de madeira funcionam bem com laje seca. Salas e quartos com porcelanato pedem laje mista. Banheiros e lavanderia pedem base com concreto e impermeabilização."
+          },
+          {
+            "question": "Quanto custa a laje em steel frame por m²?",
+            "answer": "O painel de 40 mm da laje seca custa R$ 155,08 por m² no SINAPI de outubro de 2026, só o material. O contrapiso acústico de 5 cm sai a R$ 100,43. O valor instalado depende do vão, das vigas e do tratamento de som."
+          },
+          {
+            "question": "A laje de steel frame vibra?",
+            "answer": "Vibra quando a viga foi escolhida só pela resistência. O projeto precisa limitar também a deformação, e o vão, a altura do perfil e a massa do piso são o que controla isso."
+          },
+          {
+            "question": "Posso usar laje seca no banheiro?",
+            "answer": "Não é o indicado. Banheiro pede caimento e impermeabilização contínua, que funcionam melhor sobre contrapiso ou steel deck."
+          }
+        ]
+      }
+    ],
+    "myths": [
+      {
+        "myth": "Steel frame não aguenta laje de concreto.",
+        "truth": "Aguenta quando o peso está no cálculo. O problema é colocar uma laje pesada sobre estrutura dimensionada para outra coisa, o que vale para qualquer sistema."
+      },
+      {
+        "myth": "Laje de steel frame racha.",
+        "truth": "A laje seca não tem concreto. Nas que têm, a tela e a cura controlam a fissura de retração, como em qualquer contrapiso."
+      },
+      {
+        "myth": "Sempre se ouve quem anda em cima.",
+        "truth": "Sem tratamento, a laje leve transmite mais o som de passos. Banda nas vigas, manta sob o piso e forro solto da estrutura mudam esse resultado e precisam entrar no projeto."
+      }
+    ],
+    "norms": [
+      {
+        "code": "NBR 14762",
+        "year": "2010",
+        "title": "Dimensionamento de perfis de aço formados a frio",
+        "description": "Base de cálculo estrutural dos perfis galvanizados que recebem a carga da laje."
+      },
+      {
+        "code": "NBR 16970",
+        "year": "2022",
+        "title": "Light Steel Framing",
+        "description": "Desempenho, projeto estrutural e interface entre sistemas. Cobre edificações de até dois pavimentos."
+      },
+      {
+        "code": "NBR 15575",
+        "year": "2021",
+        "title": "Desempenho de edificações habitacionais",
+        "description": "Níveis de desempenho estrutural, térmico e acústico exigidos do entrepiso."
+      },
+      {
+        "code": "NBR 9575",
+        "year": "2010",
+        "title": "Impermeabilização: seleção e projeto",
+        "description": "Referência para áreas molhadas sobre laje com concreto (banheiro, cozinha, área de serviço)."
+      }
+    ],
+    "tables": [
+      {
+        "id": "tipos-laje",
+        "caption": "Os três tipos de laje para steel frame, lado a lado.",
+        "headers": [
+          "Critério",
+          "Laje seca",
+          "Laje mista",
+          "Steel deck"
+        ],
+        "highlightColumn": 2,
+        "rows": [
+          [
+            "Concreto",
+            "Nenhum",
+            "Contrapiso de 3 a 5 cm",
+            "Laje moldada na chapa"
+          ],
+          [
+            "Peso",
+            "Menor",
+            "Intermediário",
+            "Maior"
+          ],
+          [
+            "Tempo de obra",
+            "Sem cura",
+            "Cura do contrapiso",
+            "Cura da laje"
+          ],
+          [
+            "Porcelanato e cerâmica",
+            "Pede camada extra",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Banheiro e lavanderia",
+            "Não indicada",
+            "Com impermeabilização",
+            "Com impermeabilização"
+          ],
+          [
+            "Som de passos",
+            "Exige mais tratamento",
+            "Melhor, pela massa",
+            "Melhor, pela massa"
+          ],
+          [
+            "Onde rende mais",
+            "Quartos, closet, escritório",
+            "Salas e quartos com porcelanato",
+            "Áreas molhadas e vãos maiores"
+          ]
+        ]
+      },
+      {
+        "id": "custo-laje",
+        "caption": "Referências do SINAPI, média nacional. O painel não inclui vigas, fixação, manta, forro nem mão de obra. O steel deck é ordem de grandeza antiga, de composição com insumos inativos.",
+        "headers": [
+          "Item",
+          "Preço por m²",
+          "Fonte e mês"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Painel de 40 mm para laje seca, só material",
+            "R$ 155,08",
+            "SINAPI 39638, 10/2026"
+          ],
+          [
+            "Contrapiso acústico de 5 cm",
+            "R$ 100,43",
+            "SINAPI 90932, 10/2026"
+          ],
+          [
+            "Laje steel deck de 15 cm",
+            "R$ 243,25",
+            "SINAPI 100779, 08/2024"
+          ]
+        ]
+      }
+    ],
+    "checklist": {
+      "id": "escolher-laje",
+      "title": "Três perguntas para escolher a laje",
+      "items": [
+        {
+          "label": "O ambiente recebe água?",
+          "description": "Banheiro, lavanderia e varanda pedem base com concreto, caimento e impermeabilização conforme a NBR 9575."
+        },
+        {
+          "label": "Qual piso vai por cima?",
+          "description": "Porcelanato e cerâmica pedem laje mista ou steel deck. Vinílico, laminado e madeira funcionam bem na laje seca."
+        },
+        {
+          "label": "O que fica embaixo?",
+          "description": "Quarto embaixo de circulação ou de outra suíte pede meta de ruído escrita em projeto, com manta, banda e forro solto da estrutura."
+        }
+      ]
+    }
+  }
+}
