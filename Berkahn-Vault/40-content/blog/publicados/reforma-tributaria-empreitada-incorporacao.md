@@ -8,7 +8,7 @@ tags:
   - domain/lsf
   - domain/financiamento
 ai_summary: "Revisão de 23/12/2026 da URL publicada, pauta df7906d4. A versão no ar diz que a CBS começa em 1º de janeiro de 2027 e usa 13,25%; o STF adiou para 1º de março e a alíquota de 2027 para obra e venda de imóvel é de 5,25% (CBS mais IBS, com a redução do art. 261). Entra o regime especial de 2,08% da incorporação, que deixa a nota da casa pronta menor que a da obra. A conclusão passa a ser que o imposto pesa menos que terreno e margem, e que o contrato precisa dizer se o preço já inclui o tributo."
-status: draft
+status: published
 projeto: blog
 slug: reforma-tributaria-empreitada-incorporacao
 title: "Construir ou comprar pronto: o imposto de cada caminho em 2027"
@@ -35,6 +35,7 @@ contextos_aplicados:
   - article-pipeline
   - copy-sem-travessao
 material_visual_slug: cover.webp
+data_publicacao: 2026-11-02
 ---
 
 Quem contrata a obra paga, a partir de 1º de março de 2027, cerca de 5,25% de CBS e IBS sobre a nota da construtora. Quem compra a casa pronta paga 2,08% do preço quando a incorporadora está no regime especial, ou 5,25% sobre uma base menor quando não está. Numa casa de 250 m², a diferença entre os caminhos fica em torno de R$ 10 mil a R$ 20 mil.

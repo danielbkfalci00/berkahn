@@ -3,7 +3,7 @@ tipo: documentacao
 criado: 2026-12-21
 atualizado: 2026-12-23
 tags: [project/linkedin, status/active]
-ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta). Regra aprovada em 22/12; seis posts de marca viram vídeo institucional gravado. Faltam texto o I12 e as fotos de I2, I5, I8, 19 e 31. Os textos do blog até março estão guardados no admin e aguardam aprovação; três são urgentes, pela mudança da data da CBS."
+ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta). Regra aprovada em 22/12; seis posts de marca viram vídeo institucional gravado. Faltam texto o I12 e as fotos de I2, I5, I8, 19 e 31. Os textos do blog até março estão guardados no admin e aguardam aprovação; as três correções da data da CBS saíram em 23/12."
 status: active
 projeto: linkedin
 ---
@@ -146,9 +146,9 @@ Em 23/12 os textos de janeiro a março ficaram prontos. Estão guardados no admi
 
 | Quando | Página | O que muda | Pauta |
 |---|---|---|---|
-| **até 29/12** | construir-em-2027-vale-a-pena | data da CBS: 1º de março, e não 1º de janeiro. Recebe o post 06 em 30/12 | e5126d1a |
-| **até 03/01** | tendencias-construcao-2027 | data da CBS. Recebe o post 07 em 04/01 | b443ce0f |
-| **até 03/01** | reforma-tributaria-empreitada-incorporacao | data, alíquota de 5,25% em 2027 e regime especial de 2,08%. Serve ao post 28 | df7906d4 |
+| **no ar em 23/12** | construir-em-2027-vale-a-pena | data da CBS corrigida para 1º de março. Recebe o post 06 em 30/12 | e5126d1a |
+| **no ar em 23/12** | tendencias-construcao-2027 | data da CBS corrigida. Recebe o post 07 em 04/01 | b443ce0f |
+| **no ar em 23/12** | reforma-tributaria-empreitada-incorporacao | data, alíquota de 5,25% em 2027 e regime especial de 2,08%. Serve ao post 28. Falta a leitura de um contador e a decisão do Plenário do STF, a partir de fevereiro | df7906d4 |
 | 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição com número; projeto vira edição 2027 (12 mil impressões, CTR de 0,3%) | 0fbdbc5d e 39c936e8 |
 | 11/01 | custo-steel-frame-m2-2026 | edição 2027, já aprovada. Conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 0197a729 |
 | 18/01 | fundacao-steel-frame e fundacao-steel-frame-vs-alvenaria | a primeira passa a responder "radier para steel frame" e "preço fundação"; as duas têm erro técnico no ar | f734a591; a segunda não tem card |
@@ -179,7 +179,8 @@ A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m
 - [ ] @bruno Foto da apresentação em Limeira ou dos três sócios para I2 (29/12) e I5 (20/01) #pendencia
 - [ ] @bruno Confirmar se os posts 01, 02 e 04 que aparecem no painel em 14, 16 e 18/12 foram publicados por você #pendencia
 - [ ] @bruno Pedir indexação no Search Console das três páginas que estão fora do índice, citadas no fim da tabela do blog #pendencia
-- [ ] @bruno Aprovar até 29/12 e 03/01 as três correções da data da CBS, no topo da tabela do blog #pendencia
+- [x] Três correções da data da CBS aprovadas pelo Bruno e publicadas em 23/12
+- [ ] @bruno Pedir a um contador a leitura de `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Pedir a um engenheiro a leitura final de `fundacao-steel-frame` antes de publicar #pendencia
 - [ ] @bruno Combinar com os sócios o compartilhamento na primeira hora, regra em [[2026-12-regra-de-conteudo]] #pendencia
 
