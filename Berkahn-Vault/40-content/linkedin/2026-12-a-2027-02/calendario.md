@@ -142,7 +142,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 ## Blog, um movimento por semana
 
-Em 23/12 os textos de janeiro a março ficaram prontos e guardados como revisão no admin. O artigo no ar só muda com o "Aprovo" do Bruno. A ordem saiu das buscas de 22/09 a 20/12: o radier e a parede por cômodo entraram em páginas que o Google já mostra, porque abrir outras faria as nossas páginas disputarem a mesma busca.
+Em 23/12 os textos de janeiro a março ficaram prontos. Estão guardados no admin, menos os dois que não têm card. O artigo no ar só muda com o "Aprovo" do Bruno. A ordem saiu das buscas de 22/09 a 20/12: o radier e a parede por cômodo entraram em páginas que o Google já mostra, porque abrir outras faria as nossas páginas disputarem a mesma busca.
 
 | Quando | Página | O que muda | Pauta |
 |---|---|---|---|

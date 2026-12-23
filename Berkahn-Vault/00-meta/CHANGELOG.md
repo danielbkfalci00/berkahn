@@ -14,8 +14,8 @@ Histórico de mudanças estruturais do vault. Append-only.
 
 ## 2026-12-23: textos do blog até março, guiados pelas buscas
 
-- Dez revisões e um artigo novo prontos, com fonte lida no dia. Dez estão guardados no admin e
-  nenhum foi publicado. Lista e datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`
+- Dez revisões e um artigo novo prontos, com fonte lida no dia. Nove estão guardados no admin, dois
+  esperam card e nenhum foi publicado. Lista e datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`
 - **CBS:** o STF homologou em 21/12 o adiamento de 1º de janeiro para 1º de março de 2027. Três
   artigos no ar ainda dizem janeiro
 - **Erros técnicos achados no ar:** parede de alvenaria com 1.200 a 1.500 kg/m² (são cerca de 180),
