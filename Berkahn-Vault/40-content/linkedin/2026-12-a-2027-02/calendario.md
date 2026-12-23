@@ -149,7 +149,7 @@ Em 23/12 os textos de janeiro a março ficaram prontos. Estão guardados no admi
 | **no ar em 23/12** | construir-em-2027-vale-a-pena | data da CBS corrigida para 1º de março. Recebe o post 06 em 30/12 | e5126d1a |
 | **no ar em 23/12** | tendencias-construcao-2027 | data da CBS corrigida. Recebe o post 07 em 04/01 | b443ce0f |
 | **no ar em 23/12** | reforma-tributaria-empreitada-incorporacao | data, alíquota de 5,25% em 2027 e regime especial de 2,08%. Serve ao post 28. Falta a leitura de um contador e a decisão do Plenário do STF, a partir de fevereiro | df7906d4 |
-| 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição com número; projeto vira edição 2027 (12 mil impressões, CTR de 0,3%) | 0fbdbc5d e 39c936e8 |
+| **no ar em 23/12** | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição com número; projeto vira edição 2027 (12 mil impressões, CTR de 0,3%) | 0fbdbc5d e 39c936e8 |
 | 11/01 | custo-steel-frame-m2-2026 | edição 2027, já aprovada. Conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 0197a729 |
 | 18/01 | fundacao-steel-frame e fundacao-steel-frame-vs-alvenaria | a primeira passa a responder "radier para steel frame" e "preço fundação"; as duas têm erro técnico no ar | f734a591; a segunda não tem card |
 | 25/01 | checklist-fiscalizar-obra-steel-frame | publicar o rascunho, serve ao post 17 | 3228a4d7 |

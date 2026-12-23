@@ -7,7 +7,7 @@ tags:
   - status/draft
   - domain/financiamento
 ai_summary: "Título e descrição novos para entrada-financiamento-construcao, 23/12/2026, pauta 39c936e8. O texto é o mesmo que está no ar. A página tem 4 mil impressões em 90 dias e CTR de 0,4%, e nem o título nem a descrição diziam que a conta é para terreno próprio nem mostravam um número."
-status: draft
+status: published
 projeto: blog
 slug: entrada-financiamento-construcao
 title: "Quanto de entrada você precisa para começar a obra em terreno próprio"
@@ -32,6 +32,7 @@ contextos_aplicados:
   - article-pipeline
   - copy-sem-travessao
 material_visual_slug: cover.webp
+data_publicacao: 2026-11-02
 ---
 
 Em terreno próprio a entrada não é um percentual, porque não existe preço de compra. O que existe é caixa próprio, e numa obra de 250 m² ele fica em torno de R$ 101.700, cerca de 18% do custo, somando projeto legal, tarifas bancárias (sem as vistorias de reavaliação), cartório, a primeira etapa paga antes do reembolso e a retenção de 5% liberada só depois da averbação. A conta é feita sobre o CUB paulista R8-N de julho de 2026, como ordem de grandeza.
