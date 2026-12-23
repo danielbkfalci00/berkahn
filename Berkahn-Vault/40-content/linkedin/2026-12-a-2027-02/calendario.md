@@ -153,18 +153,22 @@ Em 23/12 os textos de janeiro a março ficaram prontos. Estão guardados no admi
 | 11/01 | custo-steel-frame-m2-2026 | edição 2027, já aprovada. Conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 0197a729 |
 | 18/01 | fundacao-steel-frame e fundacao-steel-frame-vs-alvenaria | a primeira passa a responder "radier para steel frame" e "preço fundação"; as duas têm erro técnico no ar | f734a591; a segunda não tem card |
 | 25/01 | checklist-fiscalizar-obra-steel-frame | publicar o rascunho, serve ao post 17 | 3228a4d7 |
-| 01/02 | anatomia-parede-steel-frame | espessura, camadas e o que muda por cômodo (ideia do Bertevas); responde "parede steel frame", com mais de 1.200 impressões | a53ddbe1 |
+| **no ar em 23/12** | anatomia-parede-steel-frame | espessura, camadas e o que muda por cômodo (ideia do Bertevas); responde "parede steel frame", com mais de 1.200 impressões | a53ddbe1 |
 | 08/02 | steel-frame-laje-de-concreto | responde "laje steel frame", com mais de 1.200 impressões, e entrega "laje seca" para a página própria | não tem card |
 | 15/02 | steel-frame-vantagens-desvantagens | abertura e tabela para "vantagens e desvantagens", posição 17 | 09e83ca8 |
 | 22/02 | ence-obrigatoria-etiqueta-eficiencia-casa | publicar o rascunho, serve ao post 22 | 181cfeae |
 | 08/03 | steel-frame-comercial-loja-escritorio | publicar o rascunho, com CUB e FipeZAP mais recentes | a66a5dba |
 | 29/03 | balanço do trimestre | relatório `/performance`, decide abril | |
 
-O telhado ganhou título novo em 11/12 e fica como está até ter um mês de dados. A pauta f52ed1a2 (parede por cômodo) foi atendida dentro da página da parede e pode ser arquivada. Correções pequenas em outros sete artigos foram aplicadas em 23/12, com o Aprovo do Bruno: peso da alvenaria, links que davam 404 e uma data da CBS. O texto de antes e de depois está em `dados/errata-2026-12-23.json`. O peso antigo ainda está no ar em quatro artigos, e sai quando os textos novos deles forem publicados: radier, comparativa de fundação, parede e laje.
+O telhado ganhou título novo em 11/12 e fica como está até ter um mês de dados. A pauta f52ed1a2 (parede por cômodo) foi atendida dentro da página da parede e pode ser arquivada. Correções pequenas em outros sete artigos foram aplicadas em 23/12, com o Aprovo do Bruno: peso da alvenaria, links que davam 404 e uma data da CBS. O texto de antes e de depois está em `dados/errata-2026-12-23.json`. O peso antigo ainda está no ar em três artigos, e sai quando os textos novos deles forem publicados: radier, comparativa de fundação e laje.
 
 Seguem pedidos ao Search Console: `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova` e `contrato-obra-art-rrt-cronograma` continuam fora do índice.
 
 A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m² ou mais.
+
+## Imagens
+
+O mapa de todas as imagens que faltam, com 274 prompts em 8 lotes, está em `Docs/banco-imagens/2026-12-lote-geral/LEIA.md`. O Bruno gera e o Claude escolhe, recorta e monta. Fotos de sócios, equipe e obra não entram: precisam ser reais.
 
 ## O que falta do Bruno
 

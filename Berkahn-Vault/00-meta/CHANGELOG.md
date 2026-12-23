@@ -14,14 +14,14 @@ Histórico de mudanças estruturais do vault. Append-only.
 
 ## 2026-12-23: textos do blog até março, guiados pelas buscas
 
-- Dez revisões e um artigo novo prontos, com fonte lida no dia. Cinco foram publicados em 23/12,
-  quatro estão guardados no admin e dois esperam card. Lista e datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`
+- Dez revisões e um artigo novo prontos, com fonte lida no dia. Seis foram publicados em 23/12,
+  três estão guardados no admin e dois esperam card. Lista e datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`
 - **CBS:** o STF homologou em 21/12 o adiamento de 1º de janeiro para 1º de março de 2027. Os
   três artigos que diziam janeiro foram corrigidos e publicados no mesmo dia
 - **Erros técnicos achados no ar:** parede de alvenaria com 1.200 a 1.500 kg/m² (são cerca de 180),
   cobrimento de 7 cm no radier (a NBR 6118 pede 3), sondagem a R$ 1.500, parede dupla com 66 dB
   "de campo" (são 60 a 64 em laboratório) e isolamento que a NBR 15575 não exige dentro da casa. Sete artigos corrigidos no ar em 23/12; o peso
-  antigo só resta em radier, comparativa de fundação, parede e laje, que esperam o texto novo
+  antigo só resta em radier, comparativa de fundação e laje, que esperam o texto novo
 - Carrossel 28 novo, legenda do vídeo 14 corrigida e quatro links do site que dão 404
 - `vault-validate.mjs`: link para artigo publicado que também tem revisão em `drafts/` vale para o
   publicado, em vez de acusar ambiguidade
