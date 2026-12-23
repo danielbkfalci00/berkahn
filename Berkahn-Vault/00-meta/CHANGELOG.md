@@ -12,6 +12,19 @@ status: active
 
 Histórico de mudanças estruturais do vault. Append-only.
 
+## 2026-12-23: textos do blog até março, guiados pelas buscas
+
+- Dez revisões e um artigo novo prontos, com fonte lida no dia. Dez estão guardados no admin e
+  nenhum foi publicado. Lista e datas em `40-content/linkedin/2026-12-a-2027-02/calendario.md`
+- **CBS:** o STF homologou em 21/12 o adiamento de 1º de janeiro para 1º de março de 2027. Três
+  artigos no ar ainda dizem janeiro
+- **Erros técnicos achados no ar:** parede de alvenaria com 1.200 a 1.500 kg/m² (são cerca de 180),
+  cobrimento de 7 cm no radier (a NBR 6118 pede 3), sondagem a R$ 1.500, parede dupla com 66 dB
+  "de campo" (são 60 a 64 em laboratório) e isolamento que a NBR 15575 não exige dentro da casa
+- Carrossel 28 novo, legenda do vídeo 14 corrigida e quatro links do site que dão 404
+- `vault-validate.mjs`: link para artigo publicado que também tem revisão em `drafts/` vale para o
+  publicado, em vez de acusar ambiguidade
+
 ## 2026-12-23: carrosséis e vídeos do LinkedIn refeitos
 
 - O Bruno reprovou o molde único. Os quatro carrosséis e os 14 vídeos de gráfico ainda não

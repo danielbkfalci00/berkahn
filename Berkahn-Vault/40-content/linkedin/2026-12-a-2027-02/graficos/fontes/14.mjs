@@ -1,5 +1,5 @@
 // Quanto calor passa por 1 m² de parede. Post de 08/01/2027.
-// Conta: transmitância x 10 °C de diferença = watts por m². LSF 0,70 (Bezerra et al., ENCAC 2023) e bloco cerâmico de 14 cm com emboço 2,48 (NBR 15220-3).
+// Conta: transmitância x 10 °C de diferença = watts por m². LSF 0,70 (Bezerra et al., ENCAC 2023) e parede de tijolo cerâmico de 14 cm no total, com emboço, 2,48 (NBR 15220-3).
 // Ideia: cada watt que atravessa a parede acende uma lâmpada do lado de dentro. Só a luz muda, então cada lâmpada é traçada uma vez e depois somada.
 import { cil, cx, feita, frio, neutro, produzir, refletor, sai, sorteio, texturas } from './acervo3d.mjs';
 import { projetar } from './cena3d.mjs';
@@ -62,7 +62,7 @@ await produzir({
   nome: '14-steel-frame-esquenta-conforto-termico', w: W, h: H, dur: 8.2, filme: { cena, grupos, pesos, filtro: 5 },
   html: `${tituloVivo(['Quanto calor passa', 'por 1 m² de parede'], 62, 108)}<p class="txt" style="top:318px">Com 10 °C de diferença entre os dois lados.<br>Cada lâmpada vale 1 W.</p>
 <div class="abs col" style="left:72px"><p class="watts" data-t><span id="a">7,0</span> W</p><p class="nome" data-t>Light Steel Frame<br>com lã de vidro</p></div>
-<div class="abs col" style="left:${Math.round(bx - 220)}px"><p class="watts" data-t><span id="b">24,8</span> W</p><p class="nome" data-t>Bloco cerâmico<br>de 14 cm</p></div>
+<div class="abs col" style="left:${Math.round(bx - 220)}px"><p class="watts" data-t><span id="b">24,8</span> W</p><p class="nome" data-t>Tijolo cerâmico,<br>14 cm com reboco</p></div>
 <p class="txt fonte" style="top:1184px">Transmitância de 0,70 e 2,48 W/m²K. ENCAC e NBR 15220-3</p>`,
   css: `.fonte{font-size:34px;color:#a3a09a}.col{top:950px}.watts{font-size:118px;font-weight:300;letter-spacing:-.06em;line-height:1;white-space:nowrap}.nome{font-size:38px;font-weight:500;letter-spacing:-.025em;line-height:1.28;margin-top:16px}`,
   seek: `s=>{let a=0,b=0;for(let k=0;k<25;k++){const v=sai((s-${INI}-k*${PASSO})/.3)*(k===24?.8:1);b+=v;if(k<7)a+=v}um('#a').textContent=num(a,1);um('#b').textContent=num(b,1)}`,

@@ -1,0 +1,271 @@
+{
+  "title": "Radier para steel frame: espessura, preço por m² e quando usar",
+  "slug": "fundacao-steel-frame",
+  "excerpt": "Quanto custa o radier de uma casa em steel frame, qual a espessura, que sondagem vem antes e quando o terreno pede sapata ou estaca.",
+  "category": "Guias e Tutoriais",
+  "tags": [
+    "radier steel frame",
+    "fundação steel frame",
+    "sondagem SPT",
+    "preço fundação"
+  ],
+  "author": "Berkahn",
+  "read_time": 8,
+  "featured": false,
+  "meta_title": "Radier para steel frame: espessura, preço e quando usar",
+  "meta_description": "Radier para steel frame custa de R$ 202 a R$ 244 por m² em São Paulo, com 15 a 20 cm. Veja a sondagem, quando não usar e o que conferir na obra.",
+  "answer_summary": "O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm nos sobrados documentados, e custa de R$ 202,27 a R$ 244,29 por m² em São Paulo, pelo SINAPI de novembro de 2026, sem contar viga de borda, projeto e margem da construtora. Serve quando o terreno é quase plano e a sondagem mostra solo firme perto da superfície. Em terreno inclinado ou solo fraco entram sapata corrida ou estacas. A NBR 8036 pede no mínimo dois furos de sondagem até 200 m² de projeção da casa e três de 200 a 400 m², e três furos de 10 m custam cerca de R$ 6,9 mil na tabela da Prefeitura de São Paulo.",
+  "components": {
+    "ctas": [
+      {
+        "id": "cta-fundacao-orcamento",
+        "label": "PRÓXIMO PASSO",
+        "title": "Vai construir em steel frame? Comece pelo terreno.",
+        "actionText": "Falar com a Berkahn",
+        "actionType": "dialog",
+        "description": "A equipe avalia terreno, sondagem e projeto, indica a fundação e coloca o que está incluído por escrito antes do orçamento da obra.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-fundacao-steel-frame",
+        "title": "Perguntas frequentes sobre fundação para steel frame",
+        "questions": [
+          {
+            "question": "Qual a espessura do radier para steel frame?",
+            "answer": "De 15 a 20 cm nos projetos de casas térreas e sobrados que encontramos publicados. A espessura final sai do cálculo, com vigas no perímetro e sob as paredes que recebem carga."
+          },
+          {
+            "question": "Quanto custa o radier por m²?",
+            "answer": "Em São Paulo, R$ 202,27 por m² com 15 cm e R$ 244,29 com 20 cm, no SINAPI de novembro de 2026, sem desoneração. É custo direto, sem viga de borda, projeto e margem da construtora."
+          },
+          {
+            "question": "Radier serve para sobrado em steel frame?",
+            "answer": "Serve. Um sobrado de quase 350 m² em Mato Grosso do Sul foi feito com radier de 17 cm, vigas de borda e solo compactado. A decisão depende da sondagem e das cargas do projeto."
+          },
+          {
+            "question": "Precisa de sondagem para casa de steel frame?",
+            "answer": "Precisa. A estrutura mais leve não muda o solo. A NBR 8036 pede no mínimo dois furos até 200 m² de projeção da casa e três de 200 a 400 m². Três furos de 10 m custam cerca de R$ 6,9 mil na tabela da Prefeitura de São Paulo."
+          },
+          {
+            "question": "Quais são os tipos de fundação para steel frame?",
+            "answer": "Radier em terreno plano com solo firme, sapata corrida com viga baldrame em terreno com desnível e estacas quando o solo só é firme em profundidade ou a água está perto da superfície."
+          },
+          {
+            "question": "A fundação de steel frame é mais barata que a de alvenaria?",
+            "answer": "Pode ser. Num estudo da Unipar, a fundação custou menos em steel frame na mesma casa. Em outro, de Guarapuava, o radier foi igual nos dois sistemas. O ganho aparece quando o projeto aproveita o peso menor."
+          }
+        ]
+      }
+    ],
+    "myths": [
+      {
+        "myth": "Casa leve dispensa sondagem.",
+        "truth": "O peso menor ajuda, mas quem decide a fundação é o solo. Sem sondagem, a escolha vira aposta."
+      },
+      {
+        "myth": "Dá para ajustar tubulação depois de concretar.",
+        "truth": "Cortar o radier enfraquece a peça e custa caro. Água, esgoto e elétrica precisam estar no lugar e testados antes do concreto."
+      },
+      {
+        "myth": "O projeto de fundação da alvenaria serve para steel frame.",
+        "truth": "As cargas chegam de outro jeito, ao longo das paredes, e os pontos de ancoragem são outros. O projeto precisa partir do mapa de cargas da estrutura de aço."
+      }
+    ],
+    "norms": [
+      {
+        "code": "NBR 6122",
+        "year": "2022",
+        "title": "Projeto e execução de fundações",
+        "description": "Regra geral para qualquer fundação, inclusive a investigação do solo antes do projeto."
+      },
+      {
+        "code": "NBR 8036",
+        "year": "1983",
+        "title": "Programação de sondagens",
+        "description": "Define o número mínimo de furos pela área de projeção do edifício."
+      },
+      {
+        "code": "NBR 6118",
+        "year": "2023",
+        "title": "Projeto de estruturas de concreto",
+        "description": "Dimensionamento e cobrimento da armadura. Em contato com o solo, na classe de agressividade II, são 30 mm."
+      },
+      {
+        "code": "NBR 16970",
+        "year": "2022",
+        "title": "Light Steel Framing",
+        "description": "Parte 2 trata da estrutura e da ancoragem. Parte 3 trata do encontro da parede com a fundação e da proteção contra umidade."
+      }
+    ],
+    "stats": [
+      {
+        "id": "radier-numeros",
+        "title": "Radier para steel frame em números",
+        "stats": [
+          {
+            "label": "Radier de 15 cm, por m²",
+            "value": 202,
+            "prefix": "R$ ",
+            "description": "SINAPI, São Paulo, novembro de 2026, custo direto"
+          },
+          {
+            "label": "Radier de 20 cm, por m²",
+            "value": 244,
+            "prefix": "R$ ",
+            "description": "Mesma composição, com a espessura maior"
+          },
+          {
+            "label": "Furos de sondagem",
+            "value": 3,
+            "suffix": " furos",
+            "description": "Mínimo da NBR 8036 para casas de 200 a 400 m² de projeção"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": "custo-fundacao",
+        "caption": "SINAPI, São Paulo, novembro de 2026, sem desoneração, custo direto. Sondagem: tabela da Prefeitura de São Paulo, julho de 2026.",
+        "headers": [
+          "Item",
+          "Preço",
+          "O que está incluído"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Radier de 10 cm",
+            "R$ 157,29 por m²",
+            "Brita, lona, forma, tela e concreto"
+          ],
+          [
+            "Radier de 15 cm",
+            "R$ 202,27 por m²",
+            "O mesmo, com mais concreto"
+          ],
+          [
+            "Radier de 20 cm",
+            "R$ 244,29 por m²",
+            "O mesmo, com mais concreto"
+          ],
+          [
+            "Estaca hélice contínua de 30 cm",
+            "R$ 142,14 por metro",
+            "Concreto, sem armadura e sem mobilização"
+          ],
+          [
+            "Sondagem, 2 furos de 10 m",
+            "R$ 4.870",
+            "Mobilização, perfuração e boletim"
+          ],
+          [
+            "Sondagem, 3 furos de 10 m",
+            "R$ 6.932",
+            "Mobilização, perfuração e boletim"
+          ]
+        ]
+      },
+      {
+        "id": "espessura-documentada",
+        "caption": "Radiers de casas em steel frame com projeto publicado em trabalhos acadêmicos.",
+        "headers": [
+          "Casa",
+          "Espessura",
+          "Como foi feito"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Sobrado de 349,65 m², Mato Grosso do Sul (UFMS, 2024)",
+            "17 cm",
+            "Concreto de 30 MPa com macrofibra, vigas de borda e internas"
+          ],
+          [
+            "Sobrado de 106,6 m², Joinville (2021)",
+            "20 cm",
+            "Concreto de 30 MPa"
+          ],
+          [
+            "Casa térrea de 136 m², Guaíra (Unipar, 2021)",
+            "15 cm",
+            "Concreto de 30 MPa, com vigas"
+          ],
+          [
+            "Casa térrea, Guarapuava (CONTECC, 2021)",
+            "15 cm",
+            "Mesmo radier para steel frame e alvenaria"
+          ]
+        ]
+      },
+      {
+        "id": "tipos-por-terreno",
+        "caption": "Ponto de partida para a conversa com o projetista. A decisão sai da sondagem e do cálculo.",
+        "headers": [
+          "O terreno",
+          "Fundação que costuma entrar",
+          "Por quê"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Quase plano, com solo firme perto da superfície",
+            "Radier",
+            "Distribui a carga das paredes e vira a base da montagem"
+          ],
+          [
+            "Com desnível",
+            "Sapata corrida com viga baldrame, em degraus",
+            "Acompanha o terreno com menos corte e aterro"
+          ],
+          [
+            "Solo fraco nos primeiros metros",
+            "Radier sobre camada compactada ou estacas",
+            "O cálculo compara tratar o solo com ir mais fundo"
+          ],
+          [
+            "Água perto da superfície",
+            "Estacas, com drenagem",
+            "Evita apoiar a casa em solo encharcado"
+          ]
+        ]
+      }
+    ],
+    "checklist": {
+      "id": "execucao-radier",
+      "title": "O que conferir na execução do radier",
+      "items": [
+        {
+          "label": "Solo limpo e compactado",
+          "description": "Sem terra vegetal, com a compactação registrada."
+        },
+        {
+          "label": "Brita e lona",
+          "description": "A lona fica inteira, com emendas sobrepostas, e corta a umidade que sobe."
+        },
+        {
+          "label": "Tubulações no lugar e testadas",
+          "description": "Água, esgoto e elétrica, com foto antes do concreto."
+        },
+        {
+          "label": "Tela de aço suspensa",
+          "description": "O aço fica a 3 cm do solo, apoiado em espaçadores, e nunca encostado na lona."
+        },
+        {
+          "label": "Vigas de borda e sob as paredes de carga",
+          "description": "Conferidas com o projeto antes de concretar."
+        },
+        {
+          "label": "Concreto e cura",
+          "description": "Resistência conforme o projeto, com corpo de prova, e superfície molhada nos primeiros dias."
+        },
+        {
+          "label": "Nível e medidas",
+          "description": "Nível a laser no concreto fresco e nova conferência antes da montagem."
+        }
+      ]
+    }
+  }
+}

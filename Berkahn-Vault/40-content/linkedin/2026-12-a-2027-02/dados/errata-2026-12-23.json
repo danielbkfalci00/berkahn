@@ -1,0 +1,28 @@
+{
+  "motivo": "Peso da alvenaria (1.200 a 1.500 kg por m²) comparado com peso de estrutura em steel frame, sem base comum, e links internos que dão 404. Fontes em drafts/anatomia-parede-steel-frame.md e drafts/fundacao-steel-frame.md.",
+  "artigos": {
+    "construcao-industrializada-casa-montada-como-carro": [
+      ["A estrutura também é bem mais leve, de 60 a 100 quilos por metro quadrado contra 1.200 a 1.500 da alvenaria, na mesma lógica", "A parede também é bem mais leve, com cerca de 44 quilos por metro quadrado contra 180 da parede de bloco cerâmico com reboco, na mesma lógica"]
+    ],
+    "mitos-verdades-steel-frame": [
+      ["O LSF pesa entre 60 e 100 kg/m², contra 1.200 a 1.500 kg/m² da alvenaria convencional.", "Uma parede externa de LSF pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico com reboco."],
+      ["economia de até 55% na fundação (o LSF pesa cinco vezes menos)", "fundação mais enxuta (26% mais barata num estudo da Unipar que orçou a mesma casa nos dois sistemas)"],
+      ["Peso da estrutura", "Peso da parede externa pronta"],
+      ["60 a 100 kg/m²", "cerca de 44 kg/m²"],
+      ["1.200 a 1.500 kg/m²", "cerca de 180 kg/m²"]
+    ],
+    "steel-frame-terremoto-teste-cfs10": [
+      ["Um edifício em Steel Frame pesa entre **60 e 100 kg/m²**, enquanto um edifício equivalente em alvenaria convencional pesa entre **1.200 e 1.500 kg/m²**.", "Um edifício em Steel Frame pesa bem menos que um equivalente em concreto e alvenaria. Só na parede externa são cerca de **44 kg por m²**, contra perto de **180 kg** da parede de bloco cerâmico com reboco."],
+      ["O Steel Frame pesa entre 60 e 100 kg/m², contra 1.200 a 1.500 kg/m² da alvenaria.", "A parede externa de Steel Frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico com reboco."]
+    ],
+    "terreno-em-declive-quanto-encarece": [
+      ["Uma edificação em alvenaria pesa por volta de 1.250 kg/m² por pavimento, enquanto em LSF esse número fica próximo de 250 kg/m². Cinco vezes menos carga chegando à fundação significa", "Uma casa em LSF leva ao solo de três a quatro vezes menos carga por pavimento que uma de concreto e alvenaria, por estimativa nossa a partir dos manuais do sistema. Menos carga chegando à fundação significa"],
+      ["O Light Steel Frame chega à fundação com cerca de 250 kg/m² por pavimento, contra 1.250 kg/m² da alvenaria", "Carga por pavimento de três a quatro vezes menor que a de concreto e alvenaria, por estimativa a partir dos manuais do sistema"],
+      ["o peso cinco vezes menor reduz a contenção necessária", "o peso menor da casa reduz a contenção necessária"]
+    ],
+    "patologias-steel-frame": [["/atualidades/construir-ou-comprar)", "/atualidades/passo-passo-construcao-steel-frame)"]],
+    "eficiencia-energetica-reforma-tributaria": [["/atualidades/berkahn-reforma-construcao-industrializada)", "/atualidades/reforma-tributaria-construcao-industrializada)"], ["Em 2027 a CBS entra cheia, o PIS e a COFINS são extintos", "Em 1º de março de 2027 a CBS entra cheia, o PIS e a COFINS são extintos"]],
+    "construtora-steel-frame-sao-paulo": [["/atualidades/orcamento-steel-frame)", "/atualidades/orcamento-obra-steel-frame)"]]
+  },
+  "valores": { "terreno-em-declive-quanto-encarece": { "caminho": ["stats", 0, "stats", 2, "value"], "de": 5, "para": 3 } }
+}

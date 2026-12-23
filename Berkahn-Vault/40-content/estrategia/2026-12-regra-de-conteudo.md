@@ -1,7 +1,7 @@
 ---
 tipo: documentacao
 criado: 2026-12-21
-atualizado: 2026-12-22
+atualizado: 2026-12-23
 tags: [project/linkedin, project/blog, status/active, domain/brand]
 ai_summary: "Regra de conteúdo para dez/2026 a mar/2027, tirada do /admin (busca, leitura, leads), do GA4/GSC e dos 47 posts do LinkedIn. Três posts por semana: marca, sistema e conta. O alcance depende de conversa e compartilhamento; o assunto pesa pouco. Institucional fala da empresa, nunca narra serviço de obra. Aprovada em 22/12, com vídeos institucionais gravados na linha de marca."
 status: active
@@ -86,6 +86,7 @@ Cada peça nasce de uma ideia visual tirada do assunto. O Bruno reprovou em 22/1
 | 32, custo por m² | um canto de casa com 1 m² de piso: a estrutura não muda, o acabamento veste a peça e o preço sobe | maquete em corte, fundo preto | 4:5 |
 | 17, checklist | o número fica em cima do lugar exato que o dono precisa olhar | fotografia de obra | 4:5 |
 | I10, três orçamentos | a mesma casa ganha detalhe a cada etapa e a faixa de preço encurta | maquete clara, sempre da mesma câmera | quadrado |
+| 28, imposto | a página inteira é a conta: terra é o terreno, estrutura é a obra, preto é a margem e a faixa branca é o imposto, tudo na mesma escala | faixas de fotografia de ponta a ponta | 4:5 |
 
 **Vídeos de gráfico.** Os 14 seguem a mesma regra desde 23/12. O número vira uma coisa que dá para ver acontecer, em vez de barra ou linha:
 

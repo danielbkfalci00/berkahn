@@ -24,7 +24,7 @@ palavras_chave:
 category: Guias e Tutoriais
 read_time: 7 min
 author: Equipe Berkahn
-answer_summary: "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de bloco cerâmico. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria."
+answer_summary: "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria."
 supabase_id: 3f194dc1-4247-4a24-9f6f-0ad16ba6cdad
 url_final: "https://www.berkahn.com.br/atualidades/steel-frame-vantagens-desvantagens"
 contextos_aplicados:
@@ -66,7 +66,7 @@ Num estudo de Guarapuava (PR) que orçou o mesmo projeto nos dois sistemas, a ob
 
 ### Conforto térmico
 
-Uma parede externa de steel frame com lã tem transmitância de 0,70 W/m²K, contra 2,48 da parede de bloco cerâmico de 14 cm. Isso dá cerca de 72% menos calor atravessando cada metro quadrado.
+Uma parede externa de steel frame com lã tem transmitância de 0,70 W/m²K, contra 2,48 da parede de tijolo cerâmico de 14 cm com reboco. Isso dá cerca de 72% menos calor atravessando cada metro quadrado.
 
 O limite é a inércia. A parede leve guarda pouco calor, então a temperatura da casa passa a depender mais da cobertura, da ventilação e da sombra. A conta completa está em [steel frame esquenta?](/atualidades/steel-frame-esquenta-conforto-termico).
 

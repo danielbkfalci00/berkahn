@@ -3,7 +3,7 @@ tipo: documentacao
 criado: 2026-12-21
 atualizado: 2026-12-23
 tags: [project/linkedin, status/active]
-ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta). Regra aprovada em 22/12; seis posts de marca viram vídeo institucional gravado. Faltam texto o 32 (custo 2027) e o I12. Um movimento de blog por semana."
+ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta). Regra aprovada em 22/12; seis posts de marca viram vídeo institucional gravado. Faltam texto o I12 e as fotos de I2, I5, I8, 19 e 31. Os textos do blog até março estão guardados no admin e aguardam aprovação; três são urgentes, pela mudança da data da CBS."
 status: active
 projeto: linkedin
 ---
@@ -121,7 +121,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 15/03 seg | 28 | Conta | Reforma tributária: empreitada ou casa pronta | carrossel PDF | texto pronto, conferir com o artigo atualizado em 15/03 e com contador |
+| 15/03 seg | 28 | Conta | Reforma tributária: obra contratada ou casa pronta | carrossel PDF, 8 slides, a página é a conta em escala | pronto em 23/12, `graficos/28-reforma-tributaria-empreitada-incorporacao.pdf`; antes de publicar, conferir a decisão do Plenário do STF sobre 1º de março e pedir a leitura de um contador |
 | 17/03 qua | I13 | Marca | Mais gente conhecendo o sistema por dentro | vídeo de visita, 40 s (V4) | texto pronto, só sai se a visita acontecer |
 | 19/03 sex | 29 | Sistema | Vento forte e a casa amarrada ao chão | vídeo horizontal, túnel de vento | refeito em 23/12, `graficos/29-steel-frame-aguenta-vento-forte.mp4` |
 
@@ -142,22 +142,27 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 
 ## Blog, um movimento por semana
 
-| Semana | Página | O que fazer | Motivo |
+Em 23/12 os textos de janeiro a março ficaram prontos e guardados como revisão no admin. O artigo no ar só muda com o "Aprovo" do Bruno. A ordem saiu das buscas de 22/09 a 20/12: o radier e a parede por cômodo entraram em páginas que o Google já mostra, porque abrir outras faria as nossas páginas disputarem a mesma busca.
+
+| Quando | Página | O que muda | Pauta |
 |---|---|---|---|
-| 21/12 | laje-seca-steel-frame, iptu-2027-sao-paulo-casa-nova e contrato-obra-art-rrt-cronograma | pedir indexação no Search Console; em 22/12 o Chrome desta máquina abriu o Search Console sem nenhuma propriedade, então o pedido fica com quem tem acesso a sc-domain:berkahn.com.br | fora do índice e com post neste calendário (10, 15 e 09) |
-| 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição | 9 mil impressões, CTR de 0,3% e 0,2% |
-| 11/01 | custo-steel-frame-m2-2026 | edição 2027, mesma URL. Aprovada pelo Bruno em 22/12 e guardada como revisão na pauta 0197a729 (draft em `blog/drafts/custo-steel-frame-m2-2026.md`, dados em `dados/custo-steel-frame-m2-2026.json`). Em 11/01, conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 42% dos cliques do site, e a busca vai trocar de ano. A versão no ar tem o popular de abril que a fonte refez em 01/12 e percentuais de projeto e gerenciamento que a fonte não publica mais |
-| 18/01 | telhado e steel-frame-vs-alvenaria | título e descrição | 8,6 mil impressões, CTR abaixo de 1% |
-| 25/01 | checklist-fiscalizar-obra-steel-frame | publicar o rascunho; guardado no admin em 22/12 pela pauta 3228a4d7, aguarda Aprovo | serve ao post 17 |
-| 01/02 | anatomia-parede-steel-frame | responder à busca "parede steel frame" | cerca de 360 impressões nas três buscas de parede, sem clique |
-| 08/02 | laje-seca e laje-de-concreto | separar as buscas e ligar as páginas | "laje steel frame" tem 164 impressões e nenhum clique |
-| 15/02 | steel-frame-vantagens-desvantagens | reescrever a abertura | posição 17, e 30 em "desvantagens" |
-| 22/02 | ence-obrigatoria-etiqueta-eficiencia-casa | publicar o rascunho; guardado no admin em 22/12 pela pauta 181cfeae, aguarda Aprovo | serve ao post 22 |
-| 01/03 | radier para Light Steel Frame | artigo novo | pauta de prioridade 5, serve ao post 31 |
-| 08/03 | loja e escritório | publicar o rascunho | público comercial |
-| 15/03 | reforma-tributaria-empreitada-incorporacao | atualizar | serve ao post 28 |
-| 22/03 | parede sob medida por cômodo | artigo novo | pauta já no quadro |
-| 29/03 | balanço do trimestre | relatório `/performance` | decide abril |
+| **até 29/12** | construir-em-2027-vale-a-pena | data da CBS: 1º de março, e não 1º de janeiro. Recebe o post 06 em 30/12 | e5126d1a |
+| **até 03/01** | tendencias-construcao-2027 | data da CBS. Recebe o post 07 em 04/01 | b443ce0f |
+| **até 03/01** | reforma-tributaria-empreitada-incorporacao | data, alíquota de 5,25% em 2027 e regime especial de 2,08%. Serve ao post 28 | df7906d4 |
+| 04/01 | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição com número; projeto vira edição 2027 (12 mil impressões, CTR de 0,3%) | 0fbdbc5d e 39c936e8 |
+| 11/01 | custo-steel-frame-m2-2026 | edição 2027, já aprovada. Conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 0197a729 |
+| 18/01 | fundacao-steel-frame e fundacao-steel-frame-vs-alvenaria | a primeira passa a responder "radier para steel frame" e "preço fundação"; as duas têm erro técnico no ar | f734a591; a segunda não tem card |
+| 25/01 | checklist-fiscalizar-obra-steel-frame | publicar o rascunho, serve ao post 17 | 3228a4d7 |
+| 01/02 | anatomia-parede-steel-frame | espessura, camadas e o que muda por cômodo (ideia do Bertevas); responde "parede steel frame", com mais de 1.200 impressões | a53ddbe1 |
+| 08/02 | steel-frame-laje-de-concreto | responde "laje steel frame", com mais de 1.200 impressões, e entrega "laje seca" para a página própria | não tem card |
+| 15/02 | steel-frame-vantagens-desvantagens | abertura e tabela para "vantagens e desvantagens", posição 17 | 09e83ca8 |
+| 22/02 | ence-obrigatoria-etiqueta-eficiencia-casa | publicar o rascunho, serve ao post 22 | 181cfeae |
+| 08/03 | steel-frame-comercial-loja-escritorio | publicar o rascunho, com CUB e FipeZAP mais recentes | a66a5dba |
+| 29/03 | balanço do trimestre | relatório `/performance`, decide abril | |
+
+O telhado ganhou título novo em 11/12 e fica como está até ter um mês de dados. A pauta f52ed1a2 (parede por cômodo) foi atendida dentro da página da parede e pode ser arquivada. Correções pequenas em outros sete artigos, com o texto de antes e de depois, estão em `dados/errata-2026-12-23.json`: peso da alvenaria e links que dão 404.
+
+Seguem pedidos ao Search Console: `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova` e `contrato-obra-art-rrt-cronograma` continuam fora do índice.
 
 A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m² ou mais.
 
@@ -173,7 +178,9 @@ A pauta de casa de 150 m² sai do plano, porque fica abaixo do público de 200 m
 
 - [ ] @bruno Foto da apresentação em Limeira ou dos três sócios para I2 (29/12) e I5 (20/01) #pendencia
 - [ ] @bruno Confirmar se os posts 01, 02 e 04 que aparecem no painel em 14, 16 e 18/12 foram publicados por você #pendencia
-- [ ] @bruno Pedir indexação das três páginas da tabela de blog de 21/12 no Search Console #pendencia
+- [ ] @bruno Pedir indexação no Search Console das três páginas que estão fora do índice, citadas no fim da tabela do blog #pendencia
+- [ ] @bruno Aprovar até 29/12 e 03/01 as três correções da data da CBS, no topo da tabela do blog #pendencia
+- [ ] @bruno Pedir a um engenheiro a leitura final de `fundacao-steel-frame` antes de publicar #pendencia
 - [ ] @bruno Combinar com os sócios o compartilhamento na primeira hora, regra em [[2026-12-regra-de-conteudo]] #pendencia
 
 - [ ] @bruno Em 11/01, publicar a edição 2027 de custo-steel-frame-m2-2026 pela pauta 0197a729, depois de conferir o índice e o CUB de dezembro #pendencia

@@ -1,0 +1,198 @@
+{
+  "title": "Construir ou comprar pronto: o imposto de cada caminho em 2027",
+  "slug": "reforma-tributaria-empreitada-incorporacao",
+  "excerpt": "Quanto de CBS e IBS entra na obra contratada e na casa pronta em 2027, a partir de quando vale e o que o contrato precisa dizer sobre o preço.",
+  "category": "Mercado e Custos",
+  "tags": [
+    "reforma tributária",
+    "CBS e IBS",
+    "empreitada",
+    "incorporação imobiliária"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 7,
+  "featured": false,
+  "meta_title": "Empreitada ou casa pronta: o imposto em 2027",
+  "meta_description": "Na obra contratada, CBS e IBS somam 5,25% da nota a partir de março de 2027. Na casa pronta, de 2,08% a 5,25%. Veja a conta de uma casa de 250 m².",
+  "answer_summary": "A partir de 1º de março de 2027, a obra contratada por empreitada paga cerca de 5,25% de CBS e IBS sobre a nota da construtora, já com a redução de 50% do artigo 261 da Lei Complementar 214/2025. A casa pronta vendida por incorporadora paga 2,08% do preço quando está no regime especial de patrimônio de afetação, ou 5,25% sobre uma base menor, sem o terreno e com desconto de R$ 100 mil. Numa casa de 250 m², com obra de R$ 900 mil e venda a R$ 1,8 milhão, isso dá R$ 47.250 na obra e de R$ 37.440 a R$ 67.620 na casa pronta. A data era 1º de janeiro e passou para março por decisão do STF de 21 de dezembro de 2026, que já vale e ainda passa pelo Plenário.",
+  "components": {
+    "ctas": [
+      {
+        "id": "empreitada-incorporacao",
+        "label": "PRÓXIMO PASSO",
+        "title": "Tem terreno e quer comparar a obra com a casa pronta?",
+        "actionText": "Falar com a Berkahn",
+        "actionType": "dialog",
+        "description": "A equipe da Berkahn monta a comparação com o seu terreno e o seu orçamento, separando obra, terreno e imposto, para as duas propostas falarem da mesma casa.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "empreitada-incorporacao-reforma",
+        "title": "Perguntas frequentes",
+        "questions": [
+          {
+            "question": "Quanto é a CBS na construção civil em 2027?",
+            "answer": "Com a redução de 50% do artigo 261, a CBS fica em 5,2% e o IBS em 0,05%, o que soma 5,25% sobre a nota. A alíquota cheia de 2027 é de 10,5%."
+          },
+          {
+            "question": "A CBS começa em janeiro ou em março de 2027?",
+            "answer": "Em 1º de março. O STF homologou em 21 de dezembro de 2026 o acordo que adiou a cobrança, prevista para janeiro. A decisão já vale e será levada ao Plenário a partir de fevereiro. PIS e Cofins continuam até 28 de fevereiro."
+          },
+          {
+            "question": "Quem constrói em terreno próprio tem o redutor de R$ 100 mil?",
+            "answer": "Não. O redutor social do artigo 259 vale na venda de imóvel residencial novo por contribuinte do regime regular. Na obra contratada, o imposto incide sobre o serviço, e o terreno não entra na conta."
+          },
+          {
+            "question": "Vale a pena pagar a obra antes de março?",
+            "answer": "Adiantar pagamento não garante a regra antiga, porque o imposto é recalculado pela alíquota da data em que o serviço é entregue. Só fica no PIS e na Cofins o que for executado e cobrado até 28 de fevereiro."
+          },
+          {
+            "question": "Comprar pronto sai mais barato em imposto?",
+            "answer": "Na nota, pode sair. No exemplo de R$ 1,8 milhão, a casa pronta no regime especial recolhe R$ 37.440, contra R$ 47.250 da obra. A incorporadora não aproveita crédito nesse regime, então o imposto dos materiais entra no preço, e a margem pesa bem mais que a diferença."
+          },
+          {
+            "question": "Os 13,25% valem em 2027?",
+            "answer": "Não. São uma estimativa para 2033, metade de uma alíquota de referência de 26,5%. Em 2027, obra e venda de imóvel ficam em 5,25%, somando CBS e IBS. A alíquota de 2028 ainda será fixada."
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "id": "empreitada-incorporacao-imposto",
+        "title": "A conta em três números",
+        "stats": [
+          {
+            "label": "Imposto da obra contratada",
+            "value": 47250,
+            "prefix": "R$ ",
+            "description": "5,25% sobre uma nota de R$ 900 mil, em 2027"
+          },
+          {
+            "label": "Casa pronta no regime especial",
+            "value": 37440,
+            "prefix": "R$ ",
+            "description": "2,08% sobre uma venda de R$ 1,8 milhão"
+          },
+          {
+            "label": "Casa pronta fora dele",
+            "value": 67620,
+            "prefix": "R$ ",
+            "description": "5,25% sobre a base sem terreno e sem R$ 100 mil"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": "rotas-empreitada-incorporacao",
+        "caption": "Casa de 250 m² a R$ 3.600 por m², terreno de R$ 400 mil e ITBI de 3%. Alíquotas de 2027. Terreno e preço de venda são hipóteses, não orçamento.",
+        "headers": [
+          "Linha da conta",
+          "Obra contratada",
+          "Casa pronta, regime especial",
+          "Casa pronta, regime regular"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Valor da nota ou da venda",
+            "R$ 900.000",
+            "R$ 1.800.000",
+            "R$ 1.800.000"
+          ],
+          [
+            "Desconto do terreno e do ITBI",
+            "Não se aplica",
+            "Não tem",
+            "R$ 412.000"
+          ],
+          [
+            "Redutor social",
+            "Não se aplica",
+            "Não tem",
+            "R$ 100.000"
+          ],
+          [
+            "Base do imposto",
+            "R$ 900.000",
+            "R$ 1.800.000",
+            "R$ 1.288.000"
+          ],
+          [
+            "Alíquota de CBS e IBS",
+            "5,25%",
+            "2,08%",
+            "5,25%"
+          ],
+          [
+            "Imposto na nota",
+            "R$ 47.250",
+            "R$ 37.440",
+            "R$ 67.620"
+          ]
+        ]
+      }
+    ],
+    "timelines": [
+      {
+        "id": "cronograma-ibs-cbs-imovel",
+        "title": "As datas que importam para quem vai construir",
+        "milestones": [
+          {
+            "number": 1,
+            "shortTitle": "Até fev. 2027",
+            "duration": "até 28/02/2027",
+            "title": "PIS e Cofins continuam",
+            "description": "A construtora recolhe 3,65% dentro do preço da empreitada. O que for executado e cobrado até aqui fica nessa regra."
+          },
+          {
+            "number": 2,
+            "shortTitle": "Mar. 2027",
+            "duration": "1º/03/2027",
+            "title": "Começa a CBS",
+            "description": "Obra e venda de imóvel passam a 5,25%, somando CBS e IBS. A data vem do acordo homologado no STF."
+          },
+          {
+            "number": 3,
+            "shortTitle": "Fim de 2028",
+            "duration": "31/12/2028",
+            "title": "Último prazo do regime especial",
+            "description": "Incorporações com a opção efetivada até aqui podem recolher 2,08% sobre o que recebem."
+          },
+          {
+            "number": 4,
+            "shortTitle": "2029 a 2033",
+            "duration": "2029 a 2033",
+            "title": "ICMS e ISS saem aos poucos",
+            "description": "O IBS sobe no lugar deles. Os 13,25% que circulam são uma estimativa para o fim desse período."
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "id": "perguntas-antes-de-assinar",
+      "title": "Quatro perguntas para levar às duas propostas",
+      "items": [
+        {
+          "label": "O preço já inclui CBS e IBS?",
+          "description": "Peça a resposta no contrato, com a regra para as parcelas que passarem de 1º de março de 2027."
+        },
+        {
+          "label": "Em qual regime tributário a empresa está?",
+          "description": "Simples, lucro presumido e lucro real mudam o que aparece na nota e o crédito dos materiais."
+        },
+        {
+          "label": "Quanto do contrato é material e quanto é mão de obra?",
+          "description": "O crédito dos materiais só vale até o imposto do serviço, pelo artigo 255, parágrafo 5º. Acima disso ele se perde e vira custo."
+        },
+        {
+          "label": "A incorporação está no regime especial?",
+          "description": "Vale para a casa pronta. Peça por escrito se há patrimônio de afetação e a data da opção pelo regime."
+        }
+      ]
+    }
+  }
+}
