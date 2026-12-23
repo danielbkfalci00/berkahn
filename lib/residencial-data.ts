@@ -27,7 +27,7 @@ export const RESIDENCIAL_SERVICES = [
     title: "Ampliações",
     src: "/images/Residencial/ampliacoes.webp",
     benefits:
-      "Estrutura até 15× mais leve que alvenaria: amplie sobre lajes existentes sem reforço de fundação. Máximo aproveitamento do espaço que você já tem.",
+      "Parede cerca de quatro vezes mais leve que a de bloco cerâmico com reboco. Facilita ampliar sobre laje existente, com avaliação de engenheiro.",
   },
   {
     title: "Investimento",
