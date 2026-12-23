@@ -160,7 +160,7 @@ Em 23/12 os textos de janeiro a março ficaram prontos. Estão guardados no admi
 | 08/03 | steel-frame-comercial-loja-escritorio | publicar o rascunho, com CUB e FipeZAP mais recentes | a66a5dba |
 | 29/03 | balanço do trimestre | relatório `/performance`, decide abril | |
 
-O telhado ganhou título novo em 11/12 e fica como está até ter um mês de dados. A pauta f52ed1a2 (parede por cômodo) foi atendida dentro da página da parede e pode ser arquivada. Correções pequenas em outros sete artigos, com o texto de antes e de depois, estão em `dados/errata-2026-12-23.json`: peso da alvenaria e links que dão 404.
+O telhado ganhou título novo em 11/12 e fica como está até ter um mês de dados. A pauta f52ed1a2 (parede por cômodo) foi atendida dentro da página da parede e pode ser arquivada. Correções pequenas em outros sete artigos foram aplicadas em 23/12, com o Aprovo do Bruno: peso da alvenaria, links que davam 404 e uma data da CBS. O texto de antes e de depois está em `dados/errata-2026-12-23.json`. O peso antigo ainda está no ar em quatro artigos, e sai quando os textos novos deles forem publicados: radier, comparativa de fundação, parede e laje.
 
 Seguem pedidos ao Search Console: `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova` e `contrato-obra-art-rrt-cronograma` continuam fora do índice.
 

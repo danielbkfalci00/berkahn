@@ -26,7 +26,7 @@ palavras_chave:
 category: Mercado e Custos
 read_time: 7 min
 author: Equipe Berkahn
-answer_summary: "Construir em terreno em declive encarece pela contenção, não pelo movimento de terra. Pelo SINAPI de São Paulo de julho de 2026, escavar com carga e transporte custa R$ 14,03 por metro cúbico e o aterro compactado sai por R$ 13,69, valores pequenos diante do total de uma obra. O custo alto está no muro de arrimo, porque o empuxo do solo cresce com o quadrado da altura, então dobrar a altura do muro mais que quadruplica o esforço que ele precisa resistir. No município de São Paulo, alteração topográfica acima de 1,50 m de desnível ou 1.000 m³ exige licenciamento pela Lei de Obras 16.642/17. Em Light Steel Frame, o peso cinco vezes menor reduz a contenção necessária."
+answer_summary: "Construir em terreno em declive encarece pela contenção, não pelo movimento de terra. Pelo SINAPI de São Paulo de julho de 2026, escavar com carga e transporte custa R$ 14,03 por metro cúbico e o aterro compactado sai por R$ 13,69, valores pequenos diante do total de uma obra. O custo alto está no muro de arrimo, porque o empuxo do solo cresce com o quadrado da altura, então dobrar a altura do muro mais que quadruplica o esforço que ele precisa resistir. No município de São Paulo, alteração topográfica acima de 1,50 m de desnível ou 1.000 m³ exige licenciamento pela Lei de Obras 16.642/17. Em Light Steel Frame, o peso menor da casa reduz a contenção necessária."
 supabase_id: 421d4f51-0b59-47a7-9d20-be4a12414adc
 url_final: "https://www.berkahn.com.br/atualidades/terreno-em-declive-quanto-encarece"
 contextos_aplicados:
@@ -77,7 +77,7 @@ Vale reforçar que esse número é do município de São Paulo. As demais prefei
 
 O Light Steel Frame é o sistema construtivo que usa perfis leves de aço galvanizado formados a frio como estrutura, com fechamento em placas. Ele muda a conta do declive em duas direções opostas, e as duas importam.
 
-A favor, e bastante, está o peso. Uma edificação em alvenaria pesa por volta de 1.250 kg/m² por pavimento, enquanto em LSF esse número fica próximo de 250 kg/m². Cinco vezes menos carga chegando à fundação significa fundação menor, e significa também menos sobrecarga aplicada sobre a estrutura de contenção quando a casa fica perto da crista de um talude. Em terreno inclinado, onde a contenção domina o orçamento, essa diferença deixa de ser detalhe técnico e vira dinheiro.
+A favor, e bastante, está o peso. Uma casa em LSF leva ao solo de três a quatro vezes menos carga por pavimento que uma de concreto e alvenaria, por estimativa nossa a partir dos manuais do sistema. Menos carga chegando à fundação significa fundação menor, e significa também menos sobrecarga aplicada sobre a estrutura de contenção quando a casa fica perto da crista de um talude. Em terreno inclinado, onde a contenção domina o orçamento, essa diferença deixa de ser detalhe técnico e vira dinheiro.
 
 Contra, está a precisão. A superfície que recebe os painéis de LSF aceita tolerância de 0,5 cm, contra 2 a 3 cm que a alvenaria absorve na argamassa de assentamento. Um platô mal executado, que na alvenaria seria corrigido no contrapiso, no LSF vira painel fora de prumo. O nivelamento precisa ser mais rigoroso, e isso é exigência de execução, não necessariamente linha extra de orçamento. A decisão do tipo de fundação em si, radier, sapata corrida ou estaca, está tratada em detalhe no guia de [fundação para Steel Frame](/atualidades/fundacao-steel-frame).
 

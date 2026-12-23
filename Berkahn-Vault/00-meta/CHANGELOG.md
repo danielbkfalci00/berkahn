@@ -20,7 +20,8 @@ Histórico de mudanças estruturais do vault. Append-only.
   três artigos que diziam janeiro foram corrigidos e publicados no mesmo dia
 - **Erros técnicos achados no ar:** parede de alvenaria com 1.200 a 1.500 kg/m² (são cerca de 180),
   cobrimento de 7 cm no radier (a NBR 6118 pede 3), sondagem a R$ 1.500, parede dupla com 66 dB
-  "de campo" (são 60 a 64 em laboratório) e isolamento que a NBR 15575 não exige dentro da casa
+  "de campo" (são 60 a 64 em laboratório) e isolamento que a NBR 15575 não exige dentro da casa. Sete artigos corrigidos no ar em 23/12; o peso
+  antigo só resta em radier, comparativa de fundação, parede e laje, que esperam o texto novo
 - Carrossel 28 novo, legenda do vídeo 14 corrigida e quatro links do site que dão 404
 - `vault-validate.mjs`: link para artigo publicado que também tem revisão em `drafts/` vale para o
   publicado, em vez de acusar ambiguidade

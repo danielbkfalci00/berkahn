@@ -57,7 +57,7 @@ Para efeito de comparação, nos Estados Unidos as seguradoras cobram prêmios a
 
 ## "É frágil, não aguenta peso"
 
-Essa percepção nasce da confusão entre "leve" e "frágil". O LSF pesa entre 60 e 100 kg/m², contra 1.200 a 1.500 kg/m² da alvenaria convencional. Ser mais leve, neste caso, é vantagem de engenharia, não fragilidade. O aço galvanizado dos perfis tem limite de escoamento mínimo de 230 MPa conforme a NBR 15253, o que representa de 3 a 5 vezes a resistência da alvenaria estrutural, segundo dados da ABCEM.
+Essa percepção nasce da confusão entre "leve" e "frágil". Uma parede externa de LSF pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico com reboco. Ser mais leve, neste caso, é vantagem de engenharia, não fragilidade. O aço galvanizado dos perfis tem limite de escoamento mínimo de 230 MPa conforme a NBR 15253, o que representa de 3 a 5 vezes a resistência da alvenaria estrutural, segundo dados da ABCEM.
 
 A dúvida mais prática costuma ser sobre as paredes. Placas de gesso acartonado padrão suportam cargas leves como quadros e prateleiras com buchas simples. Placas reforçadas, como a linha Performa, suportam até 50 kg por ponto de fixação. Com placa OSB no sistema, armários de cozinha, TVs de grande formato e prateleiras carregadas de livros são instalados sem qualquer problema. A chave é planejar os pontos de carga no projeto.
 
@@ -109,7 +109,7 @@ O planejamento precisa ser rigoroso. Diferente da alvenaria, onde mudanças impr
 
 Revestimentos pesados como pedras naturais densas e porcelanatos de grande formato e alta espessura têm restrições. A estrutura comporta revestimentos leves e médios sem qualquer problema, mas aplicações com cargas elevadas exigem reforços específicos ou soluções híbridas.
 
-E o custo inicial de materiais é, de fato, superior ao da alvenaria. A diferença varia entre 15% e 30% dependendo do padrão e da região. Esse número, no entanto, precisa ser lido no contexto correto: economia de até 55% na fundação (o LSF pesa cinco vezes menos), prazo de obra 50% a 70% menor, desperdício de materiais abaixo de 5% (contra 25% a 30% na alvenaria), e economia de 20% a 50% em climatização ao longo da vida útil. O payback da diferença inicial costuma ocorrer em torno de cinco anos, segundo estimativas da Eco Agile.
+E o custo inicial de materiais é, de fato, superior ao da alvenaria. A diferença varia entre 15% e 30% dependendo do padrão e da região. Esse número, no entanto, precisa ser lido no contexto correto: fundação mais enxuta (26% mais barata num estudo da Unipar que orçou a mesma casa nos dois sistemas), prazo de obra 50% a 70% menor, desperdício de materiais abaixo de 5% (contra 25% a 30% na alvenaria), e economia de 20% a 50% em climatização ao longo da vida útil. O payback da diferença inicial costuma ocorrer em torno de cinco anos, segundo estimativas da Eco Agile.
 
 ## Como o Light Steel Frame se conecta com construção de alto padrão
 
