@@ -12,6 +12,15 @@ status: active
 
 Histórico de mudanças estruturais do vault. Append-only.
 
+## 2026-12-23: carrosséis e vídeos do LinkedIn refeitos
+
+- O Bruno reprovou o molde único. Os quatro carrosséis e os 14 vídeos de gráfico ainda não
+  publicados foram refeitos, cada um com uma ideia visual própria e a mesma identidade
+- `graficos/fontes/` ganhou `paginas.mjs` (parte fixa), `cena3d.mjs` (maquete 3D na placa de
+  vídeo), `acervo3d.mjs`, `fluido.mjs` e um exportador novo em `video.mjs`. `carrossel.mjs` e
+  `pecas.mjs` ficaram só para o 03 e o 04, já publicados
+- O formato passa a ser em pé, 1080x1350, na maioria das peças. Regra em [[2026-12-regra-de-conteudo]]
+
 ## 2026-12-14: gráficos animados e carrossel do LinkedIn
 
 - `40-content/linkedin/2026-12-a-2027-02/graficos/fontes/` passou a gerar as peças de dado

@@ -1,3 +1,4 @@
+// Molde antigo, usado só pelo vídeo 04 (18/12/2026). Vídeo novo usa acervo3d.mjs.
 // Peças reutilizáveis: cada função devolve { css, corpo, seek } para exportar() em base.mjs.
 const TINTA = '#000', CINZA = '#8C8C8C', TRILHO = '#D9D6CC';
 const FONTE = `todos('.fonte').forEach(e=>e.style.opacity=sai((t-1.3)/.8)*k)`;

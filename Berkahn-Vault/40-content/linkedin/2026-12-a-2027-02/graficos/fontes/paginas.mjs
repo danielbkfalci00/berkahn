@@ -27,7 +27,7 @@ const painel = (i, n) => {
 ${montantes}${i === n - 1 ? `<rect width="${larg}" height="6"/>` : ''}</svg>`;
 };
 
-const assinatura = (i, n) => `<footer><svg class="wm" viewBox="0 0 ${WORDMARK.w} ${WORDMARK.h}" fill="currentColor">
+export const assinatura = (i, n) => `<footer><svg class="wm" viewBox="0 0 ${WORDMARK.w} ${WORDMARK.h}" fill="currentColor">
 <path fill-rule="evenodd" d="${WORDMARK.d}"/></svg>${painel(i, n)}</footer>`;
 
 /** Número do ponto, o mesmo quadrado na foto e na lista. Com deslocamento, puxa uma haste até o lugar exato. */
@@ -61,9 +61,9 @@ export async function foto(arquivo, { corte, w, h, brilho = 1, satur = 0.9, cont
   return { src: `data:image/jpeg;base64,${jpeg.toString('base64')}`, w, h, em: (sx, sy) => [Math.round((sx - x) * e - ox), Math.round((sy - y) * e - oy)] };
 }
 
-const documento = (w, h, paginas, css) => `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>
-@font-face{font-family:Manrope;src:url(data:font/woff2;base64,${fonte});font-weight:200 800}
-@page{margin:0}*{margin:0;padding:0;box-sizing:border-box}
+/** Parte fixa do desenho, igual em carrossel e vídeo. */
+export const identidade = (w, h) => `@font-face{font-family:Manrope;src:url(data:font/woff2;base64,${fonte});font-weight:200 800}
+*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Manrope;-webkit-print-color-adjust:exact;-webkit-font-smoothing:antialiased}
 .pg{position:relative;width:${w}px;height:${h}px;overflow:hidden;break-after:page}.pg:last-child{break-after:auto}
 .preto{background:#000;color:#fff}.branco{background:#fff;color:#000}.claro{background:#F4F2EC;color:#000}
@@ -78,7 +78,10 @@ body{font-family:Manrope;-webkit-print-color-adjust:exact;-webkit-font-smoothing
 .lt li{display:grid;grid-template-columns:54px 1fr;gap:24px;align-items:center;font-size:38px;font-weight:500;letter-spacing:-.025em;line-height:1.22;padding:5px 0}
 .lt .mq{width:54px;height:54px;font-size:34px;align-self:start}
 footer{position:absolute;left:${MARGEM}px;right:${MARGEM}px;bottom:58px;height:44px;display:flex;justify-content:space-between;align-items:flex-end}
-.wm{height:29px;width:${(29 * WORDMARK.w / WORDMARK.h).toFixed(1)}px;display:block}.painel{display:block}
+.wm{height:29px;width:${(29 * WORDMARK.w / WORDMARK.h).toFixed(1)}px;display:block}.painel{display:block}`;
+
+const documento = (w, h, paginas, css) => `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>@page{margin:0}
+${identidade(w, h)}
 ${css}</style>${paginas.map((p, i) => `<section class="pg ${p.fundo ?? 'preto'} ${p.classe ?? ''}">${p.html}${assinatura(i, paginas.length)}</section>`).join('')}</html>`;
 
 /** Roda na página: texto que sai do quadro, encosta na assinatura ou fica pequeno demais para o celular. */

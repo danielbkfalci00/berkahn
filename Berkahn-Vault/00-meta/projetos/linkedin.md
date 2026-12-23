@@ -61,7 +61,7 @@ Em 14/12/2026 o quadro tem 9 posts com data de publicação registrada. Contagem
 > Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].
 > Tem precedência sobre os itens mais antigos abaixo.
 > Agendados pelo Bruno: 16/12 (litoral) e 18/12 (telhado, primeiro vídeo de gráfico). Carrossel de 21/12 aprovado. O post de 23/12 (revenda) espera a foto de casa pronta.
-> Formato aprovado para gráfico e carrossel: horizontal 1920x1080, limpo, com movimento quando for vídeo. Motor em `40-content/linkedin/2026-12-a-2027-02/graficos/fontes/`.
+> Formato de gráfico e carrossel desde 23/12/2026: cada peça com ideia, imagem e composição próprias, em pé (1080x1350) na maioria, e uma identidade só. Regra em [[2026-12-regra-de-conteudo]]. O horizontal limpo de 14/12 ficou só no 03 e no 04. Motor em `40-content/linkedin/2026-12-a-2027-02/graficos/fontes/`.
 
 > [!info] Handoff de sessão em 27/10/2026
 > Contexto completo em [[handoff-2026-10-27-claude-code]]. Os três itens

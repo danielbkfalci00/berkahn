@@ -75,7 +75,7 @@ Cada peça nasce de uma ideia visual tirada do assunto. O Bruno reprovou em 22/1
 
 - Manrope, com título grande em peso 300. É a mesma voz do vídeo da laje seca, que foi aprovado.
 - Preto, branco e off-white. Cor só da fotografia ou do material: madeira, lã, caneta azul, conduíte amarelo.
-- Assinatura embaixo à esquerda e, à direita, o painel de parede que ganha um montante a cada slide e fecha no último.
+- Assinatura embaixo à esquerda e, à direita, o painel de parede que ganha um montante a cada slide e fecha no último. No vídeo, ele sobe conforme o tempo anda.
 - Marcador quadrado para número, canto vivo e traço grosso. Nada de fio fino, etiqueta em maiúsculas ou cartão com sombra.
 
 **O que muda** de um para outro: o formato da página, o tipo de imagem, a composição e o fundo.
@@ -87,9 +87,30 @@ Cada peça nasce de uma ideia visual tirada do assunto. O Bruno reprovou em 22/1
 | 17, checklist | o número fica em cima do lugar exato que o dono precisa olhar | fotografia de obra | 4:5 |
 | I10, três orçamentos | a mesma casa ganha detalhe a cada etapa e a faixa de preço encurta | maquete clara, sempre da mesma câmera | quadrado |
 
+**Vídeos de gráfico.** Os 14 seguem a mesma regra desde 23/12. O número vira uma coisa que dá para ver acontecer, em vez de barra ou linha:
+
+| Vídeo | O que se vê |
+|---|---|
+| 06, esperar para construir | a trena puxa um mês de fita por vez e a conta sobe junto |
+| 14, calor | cada watt que atravessa 1 m² de parede acende uma lâmpada |
+| 18, chuva | doze vasos com a altura de água de cada mês, em escala |
+| 12, custo em 10 anos | um fardo de perfis em que cada peça vale R$ 1 mil |
+| 24, fogo | a parede cortada, com o incêndio de um lado e a casa do outro |
+| 20, ruído de passo | a máquina do ensaio no porcelanato e depois no laminado |
+| 16, Selic | uma passarela de concreto e um deck de madeira sobre a mesma régua |
+| 25, terremoto | o prédio de 10 andares na mesa que treme 18 vezes |
+| 22, etiqueta de energia | uma cidade à noite que acende no ano em que a regra chega |
+| 26, dentro da parede | a fachada se abre até sobrar o drywall |
+| 27, norma | o perfil de aço passa por três gabaritos |
+| 29, vento | a fumaça contorna a casa num túnel de vento |
+| 30, terreno como entrada | a casa cresce sobre o terreno até fechar 80% |
+| 08, orçamento antigo | dois contadores mecânicos corrigem R$ 1 milhão |
+
+Duram de 8 a 11 segundos, sem som, com o texto na tela. Abrem com a cena final parada, que o LinkedIn usa de miniatura, e emendam quando repetem. Saem em pé (1080x1350), porque a maior parte lê no celular; só o 29 é horizontal e o 08 é quadrado.
+
 **Antes de chamar de pronto:** ver a tira inteira com cada slide em 390 px de largura, que é o tamanho no celular, e ao lado das outras peças do mês. Texto nunca abaixo de 34 px em página de 1080. Se dois carrosséis puderem trocar de conteúdo sem ninguém notar, um deles está errado.
 
-As fontes ficam em `linkedin/2026-12-a-2027-02/graficos/fontes/`: `paginas.mjs` tem a parte fixa, `cena3d.mjs` renderiza as maquetes na placa de vídeo e os arquivos `-cena.mjs` guardam cada maquete. `carrossel.mjs` é o molde antigo, só do 03.
+As fontes ficam em `linkedin/2026-12-a-2027-02/graficos/fontes/`: `paginas.mjs` tem a parte fixa, `cena3d.mjs` renderiza as maquetes na placa de vídeo e os arquivos `-cena.mjs` guardam cada maquete. `carrossel.mjs` é o molde antigo, só do 03, e `pecas.mjs`, só do 04. Os vídeos usam `acervo3d.mjs` (peças, texturas e o comando), `video.mjs` (texto e MP4) e `fluido.mjs` (fogo e vento). `node NN.mjs teste 0 3 8` mostra só esses segundos, `node NN.mjs` grava tudo e `node NN.mjs texto` refaz só a letra.
 
 ## Distribuição
 

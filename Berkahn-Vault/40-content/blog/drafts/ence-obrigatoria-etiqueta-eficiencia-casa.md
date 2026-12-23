@@ -1,7 +1,7 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-11
+atualizado: 2026-12-23
 tags:
   - project/blog
   - status/draft
@@ -51,6 +51,9 @@ O artigo 10 é o que dá peso prático à regra. Ele determina que as prefeitura
 |---|---|---|---|
 | Pública federal | Nacional, exceto RS | 01/01/2027 | A, e NZEB a partir de 2035 |
 | Pública federal | Rio Grande do Sul | 01/01/2028 | A, e NZEB a partir de 2037 |
+| Pública estadual e distrital | Nacional | 01/01/2032 | A, e NZEB a partir de 2037 |
+| Pública municipal | Municípios acima de 100 mil habitantes | 01/01/2035 | A, e NZEB a partir de 2040 |
+| Pública municipal | Municípios acima de 50 mil habitantes | 01/01/2040 | A |
 | Residencial | Municípios acima de 100 mil habitantes | 01/01/2030 | C |
 | Habitação de interesse social | Nacional, sem corte de população | 01/01/2030 | C |
 | Comercial e de serviços | Municípios acima de 100 mil habitantes | 01/01/2030 | C |
