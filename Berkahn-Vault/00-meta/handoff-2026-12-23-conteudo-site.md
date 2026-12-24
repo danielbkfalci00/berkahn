@@ -24,7 +24,7 @@ projeto: blog
 
 | O quê | Onde parou | Próximo passo |
 |---|---|---|
-| Artigo de fogo | conferindo a fonte e escrevendo a troca | mostrar antes e depois ao Bruno; publicar só com "Aprovo" |
+| Artigo de fogo | correção escrita e testada em 23/12, na página de aprovação | com o "Aprovo", rodar `node --env-file=.env.local scripts/.cache/errata.mjs errata-fogo.json --aplicar`, conferir no ar e sincronizar o `.md` em `blog/publicados/` |
 | Imagens do Codex | 274 prompts prontos em 8 lotes | esperar o Bruno avisar que um lote terminou |
 
 ## Com data
@@ -58,7 +58,7 @@ projeto: blog
 - [ ] @bruno Checklist, pauta `3228a4d7`: o plano de inspeção é serviço prestado de verdade? #pendencia
 - [ ] @bruno ENCE, pauta `181cfeae` #pendencia
 - [ ] @bruno Laje e comparativa de fundação: aprovar o texto e autorizar a criação dos dois cards #pendencia
-- [ ] @bruno Artigo de fogo: o texto no ar diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfil grosso e não para o perfil fino. Autorizar a correção #pendencia
+- [ ] @bruno Artigo de fogo: o texto no ar diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfil grosso e não para o perfil fino (65%). A correção está na página, antes e depois #pendencia
 
 **Decidir**
 
@@ -86,14 +86,13 @@ projeto: blog
 
 ## Backlog do Claude, em ordem
 
-1. Texto da correção do artigo de fogo, para o Bruno aprovar.
-2. Modelo de edição dos vídeos institucionais: corte 4:5, legenda, tarja de nome e marca no fim.
-3. Portfólio: tirar o que não é real, em PR próprio, depois da resposta do Bruno. Arquivos: `app/portfolio/layout.tsx:6`, `PortfolioHeroCinematic.tsx:16`, `SegmentShowcase.tsx:60`, `StatsCounter.tsx:19`. Em `data/projects.ts:240-712` há dez projetos fictícios com foto de banco; as páginas deles dão 404, então ninguém vê, mas o código deve sair.
-4. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
-5. Três carrosséis novos (parede por cômodo, radier em etapas, calendário de manutenção), depois do lote 4.
-6. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
-7. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
-8. `vida-util-casa-steel-frame` cita 4 e 8 anos sem fonte confirmada na NBR 15575.
+1. Modelo de edição dos vídeos institucionais: corte 4:5, legenda, tarja de nome e marca no fim.
+2. Portfólio: tirar o que não é real, em PR próprio, depois da resposta do Bruno. Arquivos: `app/portfolio/layout.tsx:6`, `PortfolioHeroCinematic.tsx:16`, `SegmentShowcase.tsx:60`, `StatsCounter.tsx:19`. Em `data/projects.ts:240-712` há dez projetos fictícios com foto de banco; as páginas deles dão 404, então ninguém vê, mas o código deve sair.
+3. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
+4. Três carrosséis novos (parede por cômodo, radier em etapas, calendário de manutenção), depois do lote 4.
+5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
+6. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
+7. `vida-util-casa-steel-frame` cita 4 e 8 anos sem fonte confirmada na NBR 15575.
 
 ## Feito
 
