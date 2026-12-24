@@ -24,8 +24,7 @@ projeto: blog
 
 | O quê | Onde parou | Próximo passo |
 |---|---|---|
-| Página do sistema (`/lsf`) | título e metragens aprovados pelo Bruno em 23/12 | PR separado, branch `fix/lsf-galeria-usos` |
-| Vídeo de fotos do I6, plano B (27/01) | a começar | montar só com fotos sem rosto: 01, 09, 10, 12 e 13 de `obras-projetos/2026-12-obra-interior-comercial/` |
+| Artigo de fogo | conferindo a fonte e escrevendo a troca | mostrar antes e depois ao Bruno; publicar só com "Aprovo" |
 | Imagens do Codex | 274 prompts prontos em 8 lotes | esperar o Bruno avisar que um lote terminou |
 
 ## Com data
@@ -65,7 +64,9 @@ projeto: blog
 
 - [ ] @bruno Garantia: o site mostra "150+ anos de garantia" (`lib/lsf-data.ts:193`) e a FAQ diz 5 anos. Sugestão: "50 anos de vida útil de projeto" #pendencia
 - [ ] @bruno Post 12 (22/01): premissas da conta de 10 anos, R$ 5.000/m², Light Steel Frame 6% acima e 30% menos climatização #pendencia
-- [ ] @bruno Merge do PR 170 (conteúdo) e do PR 171 (peso e promessa de reforço no site) #pendencia
+- [ ] @bruno Portfólio: a página `/portfolio` diz "projetos realizados pela Berkahn", "155+ projetos", "25 anos de mercado", "50 mil m² construídos" e, mais abaixo, "50+ projetos entregues". Os números brigam entre si e com a obra única que temos registrada. Dizer o que é real; o resto sai #pendencia
+- [ ] @bruno Empresa: `/empresa` mostra "+23 projetos" e "+85 mil m²" da trajetória dos fundadores. Confirmar #pendencia
+- [ ] @bruno Merge dos PRs 170 (conteúdo), 171 (peso e promessa de reforço no site) e 172 (galeria do `/lsf`) #pendencia
 
 **Mandar material**
 
@@ -85,9 +86,9 @@ projeto: blog
 
 ## Backlog do Claude, em ordem
 
-1. Vídeo de fotos do I6 (plano B, 27/01).
+1. Texto da correção do artigo de fogo, para o Bruno aprovar.
 2. Modelo de edição dos vídeos institucionais: corte 4:5, legenda, tarja de nome e marca no fim.
-3. Texto da correção do artigo de fogo, para o Bruno aprovar.
+3. Portfólio: tirar o que não é real, em PR próprio, depois da resposta do Bruno. Arquivos: `app/portfolio/layout.tsx:6`, `PortfolioHeroCinematic.tsx:16`, `SegmentShowcase.tsx:60`, `StatsCounter.tsx:19`. Em `data/projects.ts:240-712` há dez projetos fictícios com foto de banco; as páginas deles dão 404, então ninguém vê, mas o código deve sair.
 4. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
 5. Três carrosséis novos (parede por cômodo, radier em etapas, calendário de manutenção), depois do lote 4.
 6. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
@@ -98,6 +99,8 @@ projeto: blog
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 23/12 | Galeria do `/lsf` com título "O que dá para construir" e sem metragens. Checks passando; não vista no navegador, porque a prévia da Vercel pede outra conta | PR 172, espera merge |
+| 23/12 | Vídeo do I6 com fotos reais, 20 s, plano B de 27/01. Se a obra for filmada até 22/01, o vídeo gravado entra no lugar | PR 170, `graficos/I6-mostrar-o-sistema.mp4` |
 | 23/12 | Seis artigos corrigidos ou refeitos no ar: três da CBS, projeto, entrada e parede | PR 170 |
 | 23/12 | Errata em sete artigos no ar (peso da alvenaria, links 404, uma data da CBS) | PR 170, `dados/errata-2026-12-23.json` |
 | 23/12 | Mapa de imagens: 274 prompts em 8 lotes | PR 170, `Docs/banco-imagens/2026-12-lote-geral/LEIA.md` |

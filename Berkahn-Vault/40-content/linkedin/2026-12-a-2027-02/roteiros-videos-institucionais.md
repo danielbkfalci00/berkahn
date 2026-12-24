@@ -45,7 +45,7 @@ O Bruno confirmou em 22/12 que haverá vídeos institucionais. Eles ficam na lin
   1. "Light Steel Frame em obra." A obra fotografada em dezembro é um interior comercial, então a legenda só diz "casa" se a gravação for de uma casa.
   2. "Estrutura de aço galvanizado, montada a seco."
   3. "Em 2027 vamos mostrar mais das nossas obras por aqui."
-- **Plano B:** sequência de fotos da obra, com o mesmo texto.
+- **Plano B, pronto em 23/12:** `graficos/I6-mostrar-o-sistema.mp4`, 20 s, com quatro fotos reais sem rosto. Para mudar, editar `graficos/fontes/I6.mjs`.
 
 ## V3 → I9, 17/02, Quem faz a Berkahn
 

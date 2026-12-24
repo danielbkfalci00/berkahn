@@ -66,7 +66,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 26/01 ter | 24 | Sistema | Fogo: quanto tempo a parede segura | vídeo, a parede em corte com o fogo de um lado | refeito em 23/12, `graficos/24-steel-frame-fogo-incendio.mp4`; texto corrigido em 22/12 (dispensa até 750 m²) |
-| 27/01 qua | I6 | Marca | Mostrar o sistema a quem nunca viu | vídeo da obra, 40 s (V2) | texto pronto, falta gravar |
+| 27/01 qua | I6 | Marca | Mostrar o sistema a quem nunca viu | vídeo da obra, 40 s (V2) | texto pronto; plano B pronto em 23/12, `graficos/I6-mostrar-o-sistema.mp4`, com fotos reais. Se a obra for gravada até 22/01, entra a gravação |
 | 29/01 sex | 32 | Conta | Custo por m² em 2027 | carrossel PDF, 7 slides, maquete de 1 m² | refeito em 22/12, `graficos/32-custo-steel-frame-m2-2027.pdf`; só publicar depois da edição 2027 do artigo no ar |
 
 ## Semana 7, 01/02 a 05/02
