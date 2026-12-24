@@ -26,7 +26,7 @@ palavras_chave:
 category: Guias e Tutoriais
 read_time: 8 min
 author: Berkahn
-answer_summary: "O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm nos sobrados documentados, e custa de R$ 202,27 a R$ 244,29 por m² em São Paulo, pelo SINAPI de novembro de 2026, sem contar viga de borda, projeto e margem da construtora. Serve quando o terreno é quase plano e a sondagem mostra solo firme perto da superfície. Em terreno inclinado ou solo fraco entram sapata corrida ou estacas. A NBR 8036 pede no mínimo dois furos de sondagem até 200 m² de projeção da casa e três de 200 a 400 m², e três furos de 10 m custam cerca de R$ 6,9 mil na tabela da Prefeitura de São Paulo."
+answer_summary: "O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm nas casas documentadas, e custa de R$ 202,27 a R$ 244,29 por m² em São Paulo, pelo SINAPI de novembro de 2026, sem contar viga de borda estrutural, projeto e margem da construtora. Serve quando o terreno é quase plano e a sondagem mostra solo firme perto da superfície. Em terreno inclinado ou solo fraco entram sapata corrida ou estacas. A NBR 8036 pede no mínimo dois furos de sondagem até 200 m² de projeção da casa e três de 200 a 400 m², e três furos de 10 m custam cerca de R$ 6,9 mil na tabela da Prefeitura de São Paulo."
 supabase_id: c011a2d4-ac61-4a94-8518-6567c6e27d40
 url_final: "https://www.berkahn.com.br/atualidades/fundacao-steel-frame"
 contextos_aplicados:
@@ -38,7 +38,7 @@ contextos_aplicados:
 material_visual_slug: cover.webp
 ---
 
-O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm de espessura num sobrado, e custa de R$ 202 a R$ 244 por m² em São Paulo, pelo SINAPI de novembro de 2026. Numa casa com 175 m² de térreo, são de R$ 35 mil a R$ 43 mil.
+O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm de espessura em casas térreas e sobrados, e custa de R$ 202 a R$ 244 por m² em São Paulo, pelo SINAPI de novembro de 2026. Numa casa com 175 m² de térreo, são de R$ 35 mil a R$ 43 mil.
 
 Ele serve quando o terreno é quase plano e a sondagem mostra solo firme perto da superfície. Em terreno inclinado ou solo fraco, entram sapata corrida ou estacas. Quem define é o projeto de fundação, feito com a sondagem e com as cargas da casa em mãos.
 
@@ -50,9 +50,9 @@ Os valores abaixo são de custo direto, do SINAPI, a referência de preços da C
 
 [TABLE:custo-fundacao]
 
-O radier do SINAPI já inclui compactação, brita, lona, forma, tela de aço e concreto bombeado. Ficam de fora a viga de borda, a terraplenagem e o polimento, que custa R$ 38,55 por m² quando o concreto vai ficar aparente ou receber piso fino.
+O radier do SINAPI já inclui compactação, brita, lona, forma, tela de aço e concreto bombeado. Ficam de fora a viga de borda estrutural, a terraplenagem e o polimento, que custa R$ 38,55 por m² quando o concreto vai ficar aparente ou receber piso fino.
 
-No total da obra, a fundação pesa pouco. Um estudo da Unipar orçou a mesma casa térrea nos dois sistemas e chegou a 6,77% do custo em steel frame. Em Guarapuava, outro estudo usou o mesmo radier de 15 cm para steel frame e alvenaria, e a fundação não gerou economia. A leveza ajuda, e o ganho depende do projeto.
+No total da obra, a fundação pesa pouco. Um estudo da Unipar orçou a mesma casa térrea nos dois sistemas e chegou a 6,77% do custo em steel frame, sem mão de obra nem equipamentos. Em Guarapuava, outro estudo usou o mesmo radier de 15 cm para steel frame e alvenaria, e a fundação não gerou economia. A leveza ajuda, e o ganho depende do projeto.
 
 ## Qual a espessura do radier para steel frame
 
@@ -130,7 +130,7 @@ A Berkahn começa pela sondagem e pelo mapa de cargas da estrutura, e só então
 - [NBR 8036, item 4.1.1.2](https://www.ipaam.am.gov.br/wp-content/uploads/2021/01/NBR-8036-Programacao-de-sondagens-de-simples-reconhecimento-dos-solos-para-fundacoes.pdf).
 - [Tabela 7.2 da NBR 6118, em apostila da UNESP](https://wwwp.feb.unesp.br/pbastos/concreto1/Fundamentos%20CA.pdf).
 - [Projeto da NBR 16970-3, 2021](https://transparencia.caubr.gov.br/arquivos/ABNT-CB-002-CE002125004_N0_Minuta-LSF-NBR-16970-Parte-III-27082021.pdf). O texto final não foi lido, por isso o artigo diz "projeto de norma".
-- [UFMS, 2024](https://repositorio.ufms.br/handle/123456789/9681), figura 25; [Unipar, 2021](https://www.unipar.br/documentos/259/ANALISE_COMPARATIVA_ORCAMENTARIA_DOS_SISTEMAS_CONSTRUTIVOS_CONVENCIONAL.pdf), quadro 2; CONTECC 2021, Guarapuava.
+- [UFMS, 2024](https://repositorio.ufms.br/handle/123456789/9681), figura 25; [Unipar, 2021](https://www.unipar.br/documentos/259/ANALISE_COMPARATIVA_ORCAMENTARIA_DOS_SISTEMAS_CONSTRUTIVOS_CONVENCIONAL.pdf), quadro 2; [CONTECC 2021, Guarapuava](https://confea.org.br/midias/uploads-imce/Contecc2021/Civil/ESTUDO%20COMPARATIVO%20ENTRE%20ALVENARIA%20CONVENCIONAL%20E%20SISTEMA%20LIGHT%20STEEL%20FRAME%20EM%20UM%20PROJETO%20RESIDENCIAL%20DE%20GUARAPUAVA-PR.pdf); [Joinville, 2021](https://repositorio-api.animaeducacao.com.br/server/api/core/bitstreams/8509227a-c92e-46bd-9c04-b0cf186770e3/content).
 
 **O que estava errado na versão no ar e foi corrigido:**
 1. Cobrimento de 7 cm da armadura. A NBR 6118 pede 30 mm em contato com o solo na classe II, e 7 cm não cabem num radier de 10 a 15 cm com duas telas.

@@ -14,7 +14,7 @@
   "featured": false,
   "meta_title": "Fundação em steel frame x alvenaria: custo, peso e prazo",
   "meta_description": "Na mesma casa, a fundação saiu 26% mais barata em steel frame que em alvenaria num estudo, e igual em outro. Veja o que muda no custo, no peso e no prazo.",
-  "answer_summary": "A fundação de uma casa em steel frame pode custar menos que a de alvenaria, porque a casa pesa menos e a carga chega distribuída pelas paredes. Num estudo da Unipar, de 2021, que orçou a mesma casa térrea de 136 m² nos dois sistemas, a fundação saiu R$ 33.961 em steel frame e R$ 45.653 em alvenaria, 26% a menos. Em outro, de Guarapuava, o mesmo radier de 15 cm serviu aos dois projetos e não houve economia. Uma parede externa de steel frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco. Em troca, o steel frame exige base nivelada com precisão, porque a estrutura chega cortada na medida.",
+  "answer_summary": "A fundação de uma casa em steel frame pode custar menos que a de alvenaria, porque a casa pesa menos e a carga chega distribuída pelas paredes. Num estudo da Unipar, de 2021, que orçou a mesma casa térrea de 136 m² nos dois sistemas, sem mão de obra nem equipamentos, a fundação saiu R$ 33.961 em steel frame e R$ 45.653 em alvenaria, 26% a menos. Em outro, de Guarapuava, o mesmo radier de 15 cm serviu aos dois projetos e não houve economia. Uma parede externa de steel frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco. Em troca, o steel frame exige base nivelada com precisão, porque a estrutura chega cortada na medida.",
   "components": {
     "ctas": [
       {
@@ -38,7 +38,7 @@
           },
           {
             "question": "Qual fundação é mais barata, a de steel frame ou a de alvenaria?",
-            "answer": "Num estudo que orçou a mesma casa nos dois sistemas, a de steel frame saiu 26% mais barata. Em outro, o radier foi igual nos dois. A economia aparece quando o projeto aproveita o peso menor."
+            "answer": "Num estudo que orçou a mesma casa nos dois sistemas, sem mão de obra, a de steel frame saiu 26% mais barata. Em outro, o radier foi igual nos dois. A economia aparece quando o projeto aproveita o peso menor."
           },
           {
             "question": "O que é fundação rápida?",
@@ -54,7 +54,7 @@
     "tables": [
       {
         "id": "comparativo-tecnico",
-        "caption": "Custos: Unipar, 2021, casa térrea de 136 m² em Guaíra (PR). Peso: ensaio da UFSM e guia da CBIC para a NBR 15575.",
+        "caption": "Custos: Unipar, 2021, casa térrea de 136 m² em Guaíra (PR), sem mão de obra nem equipamentos. Peso: ensaio da UFSM e guia da CBIC para a NBR 15575.",
         "headers": [
           "Critério",
           "Steel frame",

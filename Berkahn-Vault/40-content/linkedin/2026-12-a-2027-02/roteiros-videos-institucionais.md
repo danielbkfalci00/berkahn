@@ -99,3 +99,17 @@ O Bruno confirmou em 22/12 que haverá vídeos institucionais. Eles ficam na lin
 - Há autorização de imagem de cada rosto.
 
 Relacionado: [[calendario]] · [[2026-12-regra-de-conteudo]] · [[berkahn-brand]]
+
+## Como montar
+
+O gerador é `graficos/fontes/institucional.mjs`, e cada vídeo tem a própria configuração. O modelo comentado é `graficos/fontes/institucional-I3.mjs`.
+
+1. Colocar a gravação original do celular na pasta com data, sem passar pelo WhatsApp, que reduz a qualidade.
+2. Preencher trechos, foco, nome e função na configuração, com `legendas: []`.
+3. Conferir o corte em alguns segundos, sem gravar o vídeo. As imagens saem em `scripts/.cache/amostras/`:
+   `node Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/graficos/fontes/institucional.mjs Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/graficos/fontes/institucional-I3.mjs 0 4 30`
+4. Gravar com o mesmo comando sem os números no fim. O MP4 sai em `graficos/`.
+5. Transcrever a fala a partir desse vídeo, em `legendas` ou em um `.srt`, e gravar de novo.
+6. Assistir inteiro, com som, antes de publicar.
+
+O gerador para e explica o que corrigir se sobrar campo a preencher, travessão, legenda com mais de duas linhas ou tempo fora do vídeo.

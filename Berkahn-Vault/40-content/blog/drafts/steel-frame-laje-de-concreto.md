@@ -25,7 +25,7 @@ palavras_chave:
 category: Guias e Tutoriais
 read_time: 6 min
 author: Equipe Berkahn
-answer_summary: "A laje em steel frame pode ser de três tipos. A seca usa placas parafusadas sobre vigas de aço, sem concreto. A mista leva um contrapiso de 3 a 5 cm sobre a placa, o que permite porcelanato e reduz o ruído de passos. O steel deck é uma laje de concreto moldada sobre chapa de aço, usada em áreas molhadas e vãos maiores. Como referência de material, o painel de 40 mm da laje seca custa R$ 155,08 por m² no SINAPI de outubro de 2026, e o contrapiso acústico de 5 cm, R$ 100,43. Numa casa de dois andares, o mais comum é combinar os tipos conforme o piso e a água de cada ambiente, sempre com o peso previsto no cálculo da estrutura."
+answer_summary: "A laje em steel frame pode ser de três tipos. A seca usa placas parafusadas sobre vigas de aço, sem concreto. A mista leva um contrapiso de 3 a 5 cm sobre a placa, o que permite porcelanato e reduz o ruído de passos. O steel deck é uma laje de concreto moldada sobre chapa de aço, usada em áreas molhadas e vãos maiores. Como referência, o painel de 40 mm da laje seca custa R$ 155,08 por m², só o material, no SINAPI de outubro de 2026, e o contrapiso acústico de 5 cm, com mão de obra, R$ 100,43. Numa casa de dois andares, o mais comum é combinar os tipos conforme o piso e a água de cada ambiente, sempre com o peso previsto no cálculo da estrutura."
 supabase_id: 1b558a21-52ad-4882-94ad-076645a088d6
 url_final: "https://www.berkahn.com.br/atualidades/steel-frame-laje-de-concreto"
 contextos_aplicados:

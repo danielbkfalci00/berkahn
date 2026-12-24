@@ -14,7 +14,7 @@
   "featured": false,
   "meta_title": "Radier para steel frame: espessura, preço e quando usar",
   "meta_description": "Radier para steel frame custa de R$ 202 a R$ 244 por m² em São Paulo, com 15 a 20 cm. Veja a sondagem, quando não usar e o que conferir na obra.",
-  "answer_summary": "O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm nos sobrados documentados, e custa de R$ 202,27 a R$ 244,29 por m² em São Paulo, pelo SINAPI de novembro de 2026, sem contar viga de borda, projeto e margem da construtora. Serve quando o terreno é quase plano e a sondagem mostra solo firme perto da superfície. Em terreno inclinado ou solo fraco entram sapata corrida ou estacas. A NBR 8036 pede no mínimo dois furos de sondagem até 200 m² de projeção da casa e três de 200 a 400 m², e três furos de 10 m custam cerca de R$ 6,9 mil na tabela da Prefeitura de São Paulo.",
+  "answer_summary": "O radier é a fundação mais usada em casa de steel frame. É uma laje de concreto armado apoiada no solo, com 15 a 20 cm nas casas documentadas, e custa de R$ 202,27 a R$ 244,29 por m² em São Paulo, pelo SINAPI de novembro de 2026, sem contar viga de borda estrutural, projeto e margem da construtora. Serve quando o terreno é quase plano e a sondagem mostra solo firme perto da superfície. Em terreno inclinado ou solo fraco entram sapata corrida ou estacas. A NBR 8036 pede no mínimo dois furos de sondagem até 200 m² de projeção da casa e três de 200 a 400 m², e três furos de 10 m custam cerca de R$ 6,9 mil na tabela da Prefeitura de São Paulo.",
   "components": {
     "ctas": [
       {
@@ -38,7 +38,7 @@
           },
           {
             "question": "Quanto custa o radier por m²?",
-            "answer": "Em São Paulo, R$ 202,27 por m² com 15 cm e R$ 244,29 com 20 cm, no SINAPI de novembro de 2026, sem desoneração. É custo direto, sem viga de borda, projeto e margem da construtora."
+            "answer": "Em São Paulo, R$ 202,27 por m² com 15 cm e R$ 244,29 com 20 cm, no SINAPI de novembro de 2026, sem desoneração. É custo direto, sem viga de borda estrutural, projeto e margem da construtora."
           },
           {
             "question": "Radier serve para sobrado em steel frame?",
@@ -154,7 +154,7 @@
           [
             "Estaca hélice contínua de 30 cm",
             "R$ 142,14 por metro",
-            "Concreto, sem armadura e sem mobilização"
+            "Concreto e armadura mínima, sem mobilização"
           ],
           [
             "Sondagem, 2 furos de 10 m",

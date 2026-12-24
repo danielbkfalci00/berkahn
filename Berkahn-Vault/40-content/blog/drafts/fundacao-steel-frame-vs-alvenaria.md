@@ -24,7 +24,7 @@ palavras_chave:
 category: Guias e Tutoriais
 read_time: 5 min
 author: Equipe Berkahn
-answer_summary: "A fundação de uma casa em steel frame pode custar menos que a de alvenaria, porque a casa pesa menos e a carga chega distribuída pelas paredes. Num estudo da Unipar, de 2021, que orçou a mesma casa térrea de 136 m² nos dois sistemas, a fundação saiu R$ 33.961 em steel frame e R$ 45.653 em alvenaria, 26% a menos. Em outro, de Guarapuava, o mesmo radier de 15 cm serviu aos dois projetos e não houve economia. Uma parede externa de steel frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco. Em troca, o steel frame exige base nivelada com precisão, porque a estrutura chega cortada na medida."
+answer_summary: "A fundação de uma casa em steel frame pode custar menos que a de alvenaria, porque a casa pesa menos e a carga chega distribuída pelas paredes. Num estudo da Unipar, de 2021, que orçou a mesma casa térrea de 136 m² nos dois sistemas, sem mão de obra nem equipamentos, a fundação saiu R$ 33.961 em steel frame e R$ 45.653 em alvenaria, 26% a menos. Em outro, de Guarapuava, o mesmo radier de 15 cm serviu aos dois projetos e não houve economia. Uma parede externa de steel frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco. Em troca, o steel frame exige base nivelada com precisão, porque a estrutura chega cortada na medida."
 supabase_id: 6ec0196a-1049-4893-acc3-b40181607ffd
 url_final: "https://www.berkahn.com.br/atualidades/fundacao-steel-frame-vs-alvenaria"
 contextos_aplicados:
@@ -44,7 +44,7 @@ O ganho depende do projeto e do solo. Usar em steel frame a fundação pensada p
 
 ## Quanto a fundação custa em cada sistema
 
-O trabalho da Unipar, de 2021, orçou uma casa térrea de 136 m² em Guaíra, no Paraná. A fundação ficou em R$ 45.653 na alvenaria e em R$ 33.961 no steel frame, R$ 11.692 a menos.
+O trabalho da Unipar, de 2021, orçou uma casa térrea de 136 m² em Guaíra, no Paraná. Sem mão de obra nem equipamentos, a fundação ficou em R$ 45.653 na alvenaria, com estacas e blocos, e em R$ 33.961 no steel frame, com radier, R$ 11.692 a menos.
 
 A fatia no orçamento caiu ainda mais, de 12,1% para 6,8% da obra. Parte dessa queda vem do outro lado da conta, porque a obra inteira em steel frame custou mais. Por isso o percentual sozinho engana, e vale comparar em reais.
 

@@ -55,12 +55,12 @@ projeto: blog
 
 **Aprovar textos** (página privada: https://claude.ai/artifact/DVfxjqKAHqLVG2PuPNBVFr)
 
-- [ ] @bruno Radier, pauta `f734a591`, depois da leitura de um engenheiro #pendencia
+- [ ] @bruno Radier, comparativa de fundação e laje: conferidos com a fonte em 24/12. Antes do "Aprovo", passar a um engenheiro as sete perguntas da seção "Perguntas ao engenheiro" #pendencia
 - [ ] @bruno Vantagens, pauta `09e83ca8`: confirmar os 7 itens do que a Berkahn não resolve, que são política comercial (post 11, 18/01) #pendencia
 - [ ] @bruno Loja, pauta `a66a5dba`: não aprovar ainda. Falta a fonte dos "35 a 47 dias" de shopping, publicar antes a edição 2027 do custo e atualizar CUB e FipeZAP em março #pendencia
 - [ ] @bruno Checklist, pauta `3228a4d7`: o plano de inspeção é serviço prestado de verdade? #pendencia
 - [ ] @bruno ENCE, pauta `181cfeae`: conferido com a resolução em 24/12, pronto #pendencia
-- [ ] @bruno Laje e comparativa de fundação: aprovar o texto e autorizar a criação dos dois cards #pendencia
+- [ ] @bruno Laje e comparativa de fundação: autorizar a criação dos dois cards no admin #pendencia
 - [ ] @bruno Artigo de fogo: o texto no ar diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfil grosso e não para o perfil fino (65%). A correção está na página, antes e depois #pendencia
 
 **Decidir**
@@ -88,9 +88,21 @@ projeto: blog
 - [ ] @bruno Confirmar que os posts 01, 02 e 04, que o painel mostra em 14, 16 e 18/12, saíram mesmo #pendencia
 - [ ] @bruno Combinar com os sócios o comentário e o compartilhamento na primeira hora #pendencia
 
+## Perguntas ao engenheiro
+
+Servem aos artigos de radier, comparativa de fundação e laje.
+
+1. A casa leva de três a quatro vezes menos carga ao solo, somando piso, cobertura e uso, também com laje mista ou steel deck?
+2. A tabela de terreno e fundação está correta, inclusive estacas com água perto da superfície?
+3. A NBR 16970-3 publicada mantém 15 mm e 1 mm/m de tolerância? O texto se apoia no projeto de 2021.
+4. Pino de pólvora serve só para posicionar, e hold-down vai só nas pontas dos painéis que resistem ao vento?
+5. Contrapiso de 3 a 5 cm com tela sobre OSB ou painel serve para porcelanato e banheiro impermeabilizado?
+6. Instalado, o steel deck é mesmo o mais caro e a laje seca a mais barata? Pelos números do artigo, painel mais contrapiso dá R$ 255,51 e o steel deck, R$ 243,25. Sem confirmação, a frase sai.
+7. A NBR 14762:2010 ainda é a edição vigente?
+
 ## Backlog do Claude, em ordem
 
-1. Modelo de edição dos vídeos institucionais: corte 4:5, legenda, tarja de nome e marca no fim.
+1. Editor dos vídeos institucionais pronto (`graficos/fontes/institucional.mjs`, uso na seção "Como montar" do roteiro). Testado com clipes sintéticos; falta um teste com gravação real de celular antes do V1.
 2. Limpeza do resto do site, depois da decisão do Bruno e do merge do PR 171, que mexe nos mesmos arquivos.
 3. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
 4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
@@ -106,6 +118,8 @@ projeto: blog
 | 24/12 | Portfólio sem números de obra, anos e satisfação, e sem os projetos fictícios no código. Visto no navegador, revisado por outro agente | PR 173, espera merge |
 | 24/12 | Post 06 com INCC-M de dezembro e Focus de 18/12, texto e vídeo | `06-2026-12-30.txt`, `graficos/06-construir-em-2027-vale-a-pena.mp4` |
 | 24/12 | ENCE, checklist, vantagens e loja conferidos com a fonte. Loja: 38 dias úteis eram tratados como corridos e a conta de aluguel mudou | `dados/` e `blog/drafts/` |
+| 24/12 | Editor dos vídeos institucionais: corte 4:5, legenda, tarja, marca no fim e volume de rede social | `graficos/fontes/institucional.mjs` |
+| 24/12 | Radier, comparativa de fundação e laje conferidos com a fonte, seis correções | `dados/` e `blog/drafts/` |
 | 24/12 | Roteiro e texto de três carrosséis | `carrossel-*.md` |
 | 23/12 | Galeria do `/lsf` com título "O que dá para construir" e sem metragens. Checks passando; não vista no navegador, porque a prévia da Vercel pede outra conta | PR 172, espera merge |
 | 23/12 | Vídeo do I6 com fotos reais, 20 s, plano B de 27/01. Se a obra for filmada até 22/01, o vídeo gravado entra no lugar | PR 170, `graficos/I6-mostrar-o-sistema.mp4` |

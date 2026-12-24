@@ -137,3 +137,10 @@ tmpgitleaks*.json
 /.worktrees/
 # Clone auxiliar antigo, removido do índice por nunca ter tido .gitmodules.
 /claude-code-workflows/
+
+# Gravacao bruta de obra e de pessoas: fica so na maquina.
+/Docs/banco-imagens/obras-projetos/**/*.mov
+/Docs/banco-imagens/obras-projetos/**/*.MOV
+/Docs/banco-imagens/obras-projetos/**/*.mp4
+/Docs/banco-imagens/obras-projetos/**/*.MP4
+/Docs/banco-imagens/**/codex.log
