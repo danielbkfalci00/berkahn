@@ -24,7 +24,7 @@ palavras_chave:
 category: Guias e Tutoriais
 read_time: 7 min
 author: Equipe Berkahn
-answer_summary: "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria."
+answer_summary: "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias úteis contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria."
 supabase_id: 3f194dc1-4247-4a24-9f6f-0ad16ba6cdad
 url_final: "https://www.berkahn.com.br/atualidades/steel-frame-vantagens-desvantagens"
 contextos_aplicados:
@@ -62,7 +62,7 @@ O material também pede atenção. Os 21 programas setoriais do [PBQP-H](https:/
 
 ### Prazo
 
-Num estudo de Guarapuava (PR) que orçou o mesmo projeto nos dois sistemas, a obra em steel frame levou 58 dias, contra 96 da alvenaria. A diferença vem de montar em paralelo o que a alvenaria faz em sequência, sem esperar cura entre as etapas. Para quem paga aluguel durante a obra, cada mês a menos entra na conta.
+Num estudo de Guarapuava (PR) que orçou o mesmo projeto nos dois sistemas, o cronograma calculado deu 58 dias úteis em steel frame, contra 96 na alvenaria, sem contar acabamento, esquadrias, elétrica e hidráulica. A diferença vem de montar em paralelo o que a alvenaria faz em sequência, sem esperar cura entre as etapas. Para quem paga aluguel durante a obra, cada mês a menos entra na conta.
 
 ### Conforto térmico
 
@@ -98,7 +98,7 @@ Os títulos de reclamação sobre construtoras de steel frame falam de obra para
 
 O prazo que mais custa a quem não conhece está no artigo 618 do Código Civil. O empreiteiro responde por cinco anos pela solidez e pela segurança da obra, e o dono tem 180 dias, contados de quando o problema aparece, para entrar com a ação.
 
-Para defeito aparente, o artigo 26 do Código de Defesa do Consumidor dá 90 dias a partir da entrega. A reclamação por escrito suspende esse prazo até a resposta do fornecedor, por isso vale guardar o protocolo.
+Para defeito aparente, o artigo 26 do Código de Defesa do Consumidor dá 90 dias a partir da entrega. A reclamação por escrito suspende esse prazo até a resposta negativa do fornecedor, por isso vale guardar o protocolo.
 
 ## O que a Berkahn não faz
 
@@ -132,7 +132,7 @@ Com esses papéis em mãos, custo, projeto e equipe viram itens de contrato, e d
 
 **Elementos visuais/interativos:** tabela de balanço logo depois da abertura, tabela de objeções, tabela de instrumentos de contrato (mantida da versão no ar), checklist e FAQ.
 
-**Fontes:** estudos de custo e prazo já conferidos na edição 2027 de [[custo-steel-frame-m2-2026]] (Teófilo Otoni/MG 18,1%, Guarapuava/PR 41,5% e 58 contra 96 dias, Araucária/PR 49,5%); transmitância de 0,70 do ENCAC (Bezerra et al.) e 2,48 do Anexo D da NBR 15220-3, conferidos em `notas/14.md`; PBQP-H com 21 programas, consulta de 11/12/2026; Código Civil art. 618 e CDC art. 26 lidos em 06/09/2026.
+**Fontes:** estudos de custo e prazo já conferidos na edição 2027 de [[custo-steel-frame-m2-2026]] (Teófilo Otoni/MG 18,1%, Guarapuava/PR 41,5% e 58 contra 96 dias úteis, Araucária/PR 49,5%); transmitância de 0,70 do ENCAC (Bezerra et al.) e 2,48 do Anexo D da NBR 15220-3, conferidos em `notas/14.md`; PBQP-H com 21 programas, consulta de 11/12/2026; Código Civil art. 618 e CDC art. 26 lidos em 06/09/2026.
 
 **O que mudou em relação à versão no ar:** a abertura respondia por programas do PBQP-H e agora responde à busca. Saiu a frase de que o perfil tem "de 3 a 5 vezes a resistência da alvenaria", que não tinha fonte, e o "de 30 a 120 minutos" de fogo, que dependia de composição. Os sete limites da Berkahn viraram dois parágrafos com o mesmo conteúdo.
 

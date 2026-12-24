@@ -3,7 +3,7 @@
 import { cil, clamp, cx, desenhada, feita, marcaSvg, neutro, produzir, refletor, vai } from './acervo3d.mjs';
 import { tituloVivo } from './video.mjs';
 
-const OBRA = 1500, INCC = 6.77, ANO = OBRA * INCC / 100; // R$ mil
+const OBRA = 1500, INCC = 6.78, ANO = OBRA * INCC / 100; // R$ mil
 const MESES = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET', 'OUT', 'NOV', 'DEZ'];
 const mil = v => (Math.floor(v * 10) / 10).toFixed(1).replace('.', ',');
 const PUXA = 4.6, MES = 0.225, INICIO = 0.2, BOCA = -1.05, X = 1.02, LARG = 0.4; // unidade: 10 cm
@@ -52,7 +52,7 @@ await produzir({
   html: `${tituloVivo(['Quanto custa', 'esperar para', 'construir'], 78, 104)}
 <p class="abs conta" data-t><small>R$</small><span id="v">${mil(ANO)}</span> mil</p><p class="abs prazo" data-t>a mais em <span id="m">12 meses</span></p>
 <p class="txt" style="top:850px;width:640px">Casa orçada em R$ 1,5 milhão, no ritmo do INCC-M dos últimos 12 meses, de ${String(INCC).replace('.', ',')}%.</p>
-<p class="txt" id="mes" style="top:1066px;font-weight:700">São R$ ${(ANO / 12).toFixed(1).replace('.', ',')} mil por mês.</p><p class="txt fonte" style="top:1130px">FGV, novembro de 2026</p>`,
+<p class="txt" id="mes" style="top:1066px;font-weight:700">São R$ ${(ANO / 12).toFixed(1).replace('.', ',')} mil por mês.</p><p class="txt fonte" style="top:1130px">FGV, dezembro de 2026</p>`,
   css: `.conta{left:66px;top:520px;font-size:136px;font-weight:300;letter-spacing:-.06em;line-height:1;white-space:nowrap}.conta small{font-size:54px;letter-spacing:-.03em;margin-right:14px}
 .prazo{left:72px;top:680px;font-size:46px;font-weight:500;letter-spacing:-.03em}.fonte{font-size:34px;color:#5f5d57}`,
   seek: `s=>{const m=12*vai(s/${PUXA}),n=Math.max(1,Math.round(m));um('#v').textContent=m<.1?'0':num(Math.floor(${ANO / 12}*m*10+.001)/10,1);um('#m').textContent=n+(n===1?' mês':' meses');ver('#mes',sai((s-${PUXA + 0.2})/.6),18)}`,

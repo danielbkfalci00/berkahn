@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-23
-atualizado: 2026-12-23
+atualizado: 2026-12-24
 tags:
   - project/blog
   - project/linkedin
@@ -24,7 +24,10 @@ projeto: blog
 
 | O quê | Onde parou | Próximo passo |
 |---|---|---|
-| Artigo de fogo | correção escrita e testada em 23/12, na página de aprovação | com o "Aprovo", rodar `node --env-file=.env.local scripts/.cache/errata.mjs errata-fogo.json --aplicar`, conferir no ar e sincronizar o `.md` em `blog/publicados/` |
+| Artigo de fogo | correção escrita e testada em 23/12, na página de aprovação | com o "Aprovo", rodar `node --env-file=.env.local scripts/conteudo/errata.mjs errata-fogo.json --aplicar`, conferir no ar e sincronizar o `.md` em `blog/publicados/` |
+| Artigo "construir em 2027" | INCC-M de dezembro (6,78%) e Focus de 18/12 (12,75%) prontos em `dados/errata-indices-dezembro.json`, testados sem gravar | conferir o Focus de 28/12 e, com o "Aprovo", aplicar com o mesmo script antes do post de 30/12 |
+| Artigo de vida útil | uma frase chama a junta (4 anos) de componente mais curto, mas a pintura interna tem 3. Correção em `dados/errata-vida-util.json`, testada sem gravar | com o "Aprovo", aplicar |
+| Rascunhos de loja e vantagens | corrigidos em 24/12 no `.md` e no JSON; o admin ainda guarda a versão anterior | antes de aprovar, refazer `pauta.mjs produzir` nos dois |
 | Imagens do Codex | 274 prompts prontos em 8 lotes | esperar o Bruno avisar que um lote terminou |
 
 ## Com data
@@ -33,7 +36,7 @@ projeto: blog
 |---|---|---|
 | 28/12 | Post 05, foto. O lote 1 traz duas opções novas | Bruno agenda |
 | 29/12 | Post I2, falta a foto dos sócios ou de Limeira | Bruno |
-| 29/12 | Conferir INCC-M de dezembro e Focus de 28/12; se mudarem, refazer texto e vídeo do 06 (`graficos/fontes/06.mjs`) | Claude |
+| 29/12 | Conferir o Focus de 28/12. O INCC-M de dezembro já entrou no texto e no vídeo do 06; o Focus só aparece no texto e no artigo | Claude |
 | 30/12 | Post 06 | Bruno agenda |
 | 02/01 | Gravar o V1, para o I3 de 06/01 | Bruno |
 | 11/01 | Conferir índice Arquitecasa e CUB de dezembro e publicar o artigo de custo 2027, pauta `0197a729`, já aprovado. Se mudarem, refazer `produzir` e `aprovar` | Claude |
@@ -54,19 +57,20 @@ projeto: blog
 
 - [ ] @bruno Radier, pauta `f734a591`, depois da leitura de um engenheiro #pendencia
 - [ ] @bruno Vantagens, pauta `09e83ca8`: confirmar os 7 itens do que a Berkahn não resolve, que são política comercial (post 11, 18/01) #pendencia
-- [ ] @bruno Loja, pauta `a66a5dba` #pendencia
+- [ ] @bruno Loja, pauta `a66a5dba`: não aprovar ainda. Falta a fonte dos "35 a 47 dias" de shopping, publicar antes a edição 2027 do custo e atualizar CUB e FipeZAP em março #pendencia
 - [ ] @bruno Checklist, pauta `3228a4d7`: o plano de inspeção é serviço prestado de verdade? #pendencia
-- [ ] @bruno ENCE, pauta `181cfeae` #pendencia
+- [ ] @bruno ENCE, pauta `181cfeae`: conferido com a resolução em 24/12, pronto #pendencia
 - [ ] @bruno Laje e comparativa de fundação: aprovar o texto e autorizar a criação dos dois cards #pendencia
 - [ ] @bruno Artigo de fogo: o texto no ar diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfil grosso e não para o perfil fino (65%). A correção está na página, antes e depois #pendencia
 
 **Decidir**
 
 - [ ] @bruno Garantia: o site mostra "150+ anos de garantia" (`lib/lsf-data.ts:193`) e a FAQ diz 5 anos. Sugestão: "50 anos de vida útil de projeto" #pendencia
-- [ ] @bruno Post 12 (22/01): premissas da conta de 10 anos, R$ 5.000/m², Light Steel Frame 6% acima e 30% menos climatização #pendencia
-- [ ] @bruno Portfólio: a página `/portfolio` diz "projetos realizados pela Berkahn", "155+ projetos", "25 anos de mercado", "50 mil m² construídos" e, mais abaixo, "50+ projetos entregues". Os números brigam entre si e com a obra única que temos registrada. Dizer o que é real; o resto sai #pendencia
+- [ ] @bruno Post 12 (22/01): os 30% de climatização e os 6% de obra não têm fonte. Uma simulação para São Paulo achou 23% (ENCAC). Sugestão: usar 23%, dizer que os 6% são hipótese nossa e publicar antes a revisão do artigo, porque a página no ar diz o contrário do post #pendencia
+- [ ] @bruno Portfólio: "Construímos histórias" e "nossa unidade industrial" ficaram na página. Confirmar ou trocar #pendencia
+- [ ] @bruno Resto do site: home, `/residencial`, `/orcamento`, `/apresentacao-executiva`, PDF institucional e `llms.txt` têm frases que se contradizem ou que só você pode confirmar. Decidir se a limpeza é feita também aí, num PR único #pendencia
 - [ ] @bruno Empresa: `/empresa` mostra "+23 projetos" e "+85 mil m²" da trajetória dos fundadores. Confirmar #pendencia
-- [ ] @bruno Merge dos PRs 170 (conteúdo), 171 (peso e promessa de reforço no site) e 172 (galeria do `/lsf`) #pendencia
+- [ ] @bruno Merge dos PRs 170 (conteúdo), 171 (peso e promessa de reforço no site), 172 (galeria do `/lsf`) e 173 (números do portfólio) #pendencia
 
 **Mandar material**
 
@@ -87,17 +91,22 @@ projeto: blog
 ## Backlog do Claude, em ordem
 
 1. Modelo de edição dos vídeos institucionais: corte 4:5, legenda, tarja de nome e marca no fim.
-2. Portfólio: tirar o que não é real, em PR próprio, depois da resposta do Bruno. Arquivos: `app/portfolio/layout.tsx:6`, `PortfolioHeroCinematic.tsx:16`, `SegmentShowcase.tsx:60`, `StatsCounter.tsx:19`. Em `data/projects.ts:240-712` há dez projetos fictícios com foto de banco; as páginas deles dão 404, então ninguém vê, mas o código deve sair.
+2. Limpeza do resto do site, depois da decisão do Bruno e do merge do PR 171, que mexe nos mesmos arquivos.
 3. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
-4. Três carrosséis novos (parede por cômodo, radier em etapas, calendário de manutenção), depois do lote 4.
+4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
 5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
 6. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
-7. `vida-util-casa-steel-frame` cita 4 e 8 anos sem fonte confirmada na NBR 15575.
+7. `custo-steel-frame-m2-2026` e `cronograma-obra-steel-frame` citam 58 e 96 dias sem dizer que são dias úteis. Juntar numa errata.
+8. `eficiencia-energetica-reforma-tributaria` diz que a ENCE chega ao restante do país em 2040; a tabela limita a municípios acima de 50 mil habitantes.
 
 ## Feito
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 24/12 | Portfólio sem números de obra, anos e satisfação, e sem os projetos fictícios no código. Visto no navegador, revisado por outro agente | PR 173, espera merge |
+| 24/12 | Post 06 com INCC-M de dezembro e Focus de 18/12, texto e vídeo | `06-2026-12-30.txt`, `graficos/06-construir-em-2027-vale-a-pena.mp4` |
+| 24/12 | ENCE, checklist, vantagens e loja conferidos com a fonte. Loja: 38 dias úteis eram tratados como corridos e a conta de aluguel mudou | `dados/` e `blog/drafts/` |
+| 24/12 | Roteiro e texto de três carrosséis | `carrossel-*.md` |
 | 23/12 | Galeria do `/lsf` com título "O que dá para construir" e sem metragens. Checks passando; não vista no navegador, porque a prévia da Vercel pede outra conta | PR 172, espera merge |
 | 23/12 | Vídeo do I6 com fotos reais, 20 s, plano B de 27/01. Se a obra for filmada até 22/01, o vídeo gravado entra no lugar | PR 170, `graficos/I6-mostrar-o-sistema.mp4` |
 | 23/12 | Seis artigos corrigidos ou refeitos no ar: três da CBS, projeto, entrada e parede | PR 170 |

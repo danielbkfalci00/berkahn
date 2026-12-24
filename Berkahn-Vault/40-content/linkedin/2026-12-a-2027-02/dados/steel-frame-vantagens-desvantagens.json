@@ -14,7 +14,7 @@
   "featured": false,
   "meta_title": "Steel frame: vantagens e desvantagens com números",
   "meta_description": "Custo de obra maior, projeto fechado e pouca equipe treinada são as 3 desvantagens do steel frame. Veja as vantagens, os números e quando não escolher.",
-  "answer_summary": "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria.",
+  "answer_summary": "As três desvantagens do steel frame que pesam na decisão são o custo de obra maior que o da alvenaria, de 18% a 49% nos três estudos brasileiros comparáveis, o projeto que precisa estar fechado antes de começar e a pouca mão de obra treinada. As vantagens que compensam são prazo menor, com 58 dias úteis contra 96 no mesmo projeto em estudo de Guarapuava, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. O sistema serve melhor a quem tem projeto e prazo definidos. Quem pretende decidir a casa durante a obra costuma se dar melhor com a alvenaria.",
   "components": {
     "ctas": [
       {
@@ -38,7 +38,7 @@
           },
           {
             "question": "Quais são as vantagens do steel frame?",
-            "answer": "Prazo menor, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. No mesmo projeto, um estudo de Guarapuava mediu 58 dias de obra contra 96 da alvenaria."
+            "answer": "Prazo menor, obra a seco com menos entulho, estrutura mais leve sobre a fundação e parede que deixa passar cerca de 72% menos calor que a de tijolo cerâmico de 14 cm com reboco. No mesmo projeto, um estudo de Guarapuava calculou 58 dias úteis de obra contra 96 da alvenaria."
           },
           {
             "question": "Steel frame vale a pena?",
@@ -87,7 +87,7 @@
           ],
           [
             "Vantagem: prazo",
-            "58 dias contra 96 no mesmo projeto",
+            "58 dias úteis contra 96 no mesmo projeto",
             "Quem paga aluguel ou tem data para mudar"
           ],
           [
@@ -217,7 +217,7 @@
         },
         {
           "label": "Procedimento para reclamar vício aparente, com protocolo por escrito",
-          "description": "O art. 26 do CDC dá 90 dias, suspensos enquanto o fornecedor não responder. Reclamar por escrito e guardar o protocolo é o que sustenta essa suspensão."
+          "description": "O art. 26 do CDC dá 90 dias, suspensos até a resposta negativa do fornecedor. Reclamar por escrito e guardar o protocolo é o que sustenta essa suspensão."
         },
         {
           "label": "Certificado do fabricante do perfil conforme a NBR 15253",

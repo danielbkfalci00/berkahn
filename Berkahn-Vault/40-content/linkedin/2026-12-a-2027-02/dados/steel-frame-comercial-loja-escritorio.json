@@ -13,8 +13,8 @@
   "read_time": 6,
   "featured": false,
   "meta_title": "Loja em steel frame: preço por m², prazo e aluguel",
-  "meta_description": "Loja ou escritório em steel frame: preço de referência por m², 38 dias a menos de obra e a conta do aluguel com números de São Paulo para você refazer.",
-  "answer_summary": "Loja ou escritório em steel frame costuma custar mais para levantar que em alvenaria e ficar pronto antes. No único estudo brasileiro que mediu prazo e custo no mesmo projeto, foram 58 dias contra 96 e R$ 69,4 mil a mais. Com o aluguel comercial médio de São Paulo em novembro de 2026, R$ 63,69 por m² ao mês pelo FipeZAP, esses 38 dias valem cerca de R$ 12,1 mil num ponto de 150 m², ou 17% da diferença. O que fecha a conta é o faturamento do ponto, que não acontece enquanto a obra dura. Não há índice público de preço para obra comercial em steel frame, e a referência residencial no Sudeste vai de R$ 3.240 a R$ 6.290 por m².",
+  "meta_description": "Loja ou escritório em steel frame: preço de referência por m², 38 dias úteis a menos de obra e a conta do aluguel com números de São Paulo para você refazer.",
+  "answer_summary": "Loja ou escritório em steel frame costuma custar mais para levantar que em alvenaria e ficar pronto antes. Num estudo brasileiro que calculou prazo e custo no mesmo projeto, foram 58 dias úteis contra 96 e R$ 69,4 mil a mais. Com o aluguel comercial médio de São Paulo em novembro de 2026, R$ 63,69 por m² ao mês pelo FipeZAP, esses 38 dias úteis, ou 53 dias corridos, valem cerca de R$ 16,9 mil num ponto de 150 m², ou 24% da diferença. O que fecha a conta é o faturamento do ponto, que não acontece enquanto a obra dura. Não há índice público de preço para obra comercial em steel frame, e a referência residencial no Sudeste vai de R$ 3.240 a R$ 6.290 por m².",
   "components": {
     "ctas": [
       {
@@ -38,11 +38,11 @@
           },
           {
             "question": "Steel frame é mais rápido que alvenaria em obra comercial?",
-            "answer": "No estudo que comparou o mesmo projeto nos dois sistemas, foram 58 dias contra 96. A diferença vale para a obra. Aprovação, bombeiros e ligação de energia levam o mesmo tempo."
+            "answer": "No estudo que comparou o mesmo projeto nos dois sistemas, foram 58 dias úteis contra 96. A diferença vale para a obra. Aprovação, bombeiros e ligação de energia levam o mesmo tempo."
           },
           {
             "question": "O aluguel economizado paga a diferença de custo?",
-            "answer": "Sozinho, em geral não. Num ponto de 150 m² em São Paulo, 38 dias de aluguel valem cerca de R$ 12,1 mil, ou 17% da diferença medida no estudo. O que costuma pagar é o faturamento do período."
+            "answer": "Sozinho, em geral não. Num ponto de 150 m² em São Paulo, os 38 dias úteis a menos (53 corridos) valem cerca de R$ 16,9 mil de aluguel, ou 24% da diferença calculada no estudo. O que costuma pagar é o faturamento do período."
           },
           {
             "question": "Dá para fazer clínica ou escritório em steel frame?",
@@ -66,12 +66,12 @@
           {
             "label": "A menos de obra",
             "value": 38,
-            "suffix": " dias",
-            "description": "58 dias em steel frame contra 96 em alvenaria, no mesmo projeto (CONTECC, 2021)"
+            "suffix": " dias úteis",
+            "description": "58 dias úteis em steel frame contra 96 em alvenaria, no mesmo projeto (CONTECC, 2021)"
           },
           {
             "label": "Da diferença de custo coberta pelo aluguel",
-            "value": 17,
+            "value": 24,
             "suffix": "%",
             "description": "Ponto de 150 m² em São Paulo, com o FipeZAP de novembro de 2026"
           },
@@ -123,7 +123,7 @@
         "headers": [
           "Tamanho do ponto",
           "Aluguel por mês",
-          "Aluguel de 38 dias",
+          "Aluguel de 53 dias corridos",
           "Quanto cobre da diferença"
         ],
         "highlightColumn": 3,
@@ -131,20 +131,20 @@
           [
             "100 m²",
             "R$ 6.369",
-            "R$ 8.067",
-            "12%"
+            "R$ 11.294",
+            "16%"
           ],
           [
             "150 m²",
             "R$ 9.554",
-            "R$ 12.101",
-            "17%"
+            "R$ 16.942",
+            "24%"
           ],
           [
             "200 m²",
             "R$ 12.738",
-            "R$ 16.135",
-            "23%"
+            "R$ 22.589",
+            "33%"
           ]
         ]
       },
@@ -170,7 +170,7 @@
           ],
           [
             "Ligação de energia sem obra na rede",
-            "até 10 dias úteis",
+            "até 5 dias úteis em baixa tensão e 10 em média tensão",
             "Resolução ANEEL 1.000/2021"
           ]
         ]
