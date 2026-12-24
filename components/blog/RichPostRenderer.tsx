@@ -681,7 +681,7 @@ const SERVICE_LINKS: Record<string, { href: string; label: string; description: 
   portfolio: {
     href: "/portfolio",
     label: "Portfólio de Projetos",
-    description: "Veja nossos projetos realizados.",
+    description: "Veja modelos e usos do sistema.",
   },
   faq: {
     href: "/perguntas-frequentes",

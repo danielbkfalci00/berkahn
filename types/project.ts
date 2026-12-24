@@ -67,7 +67,6 @@ export interface ProjectSegmentInfo {
   namePlural: string;
   description: string;
   icon?: string;
-  projectCount: number;
   image: string;
 }
 
@@ -142,7 +141,6 @@ export const SEGMENTS: ProjectSegmentInfo[] = [
     name: 'Residencial',
     namePlural: 'Residenciais',
     description: 'Casas, chalés e moradias personalizadas',
-    projectCount: 85,
     image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -150,7 +148,6 @@ export const SEGMENTS: ProjectSegmentInfo[] = [
     name: 'Comercial',
     namePlural: 'Comerciais',
     description: 'Lojas, showrooms e espaços de varejo',
-    projectCount: 35,
     image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -158,7 +155,6 @@ export const SEGMENTS: ProjectSegmentInfo[] = [
     name: 'Industrial',
     namePlural: 'Industriais',
     description: 'Galpões, fábricas e centros de distribuição',
-    projectCount: 20,
     image: '/images/comercial_steel_frame.webp',
   },
   // TEMPORÁRIO: Segmento corporativo ocultado até disponibilização de projetos
@@ -167,7 +163,6 @@ export const SEGMENTS: ProjectSegmentInfo[] = [
   //   name: 'Corporativo',
   //   namePlural: 'Corporativos',
   //   description: 'Franquias, escritórios e clínicas',
-  //   projectCount: 15,
   //   image: '/images/mac_steel_frame.webp',
   // },
 ];

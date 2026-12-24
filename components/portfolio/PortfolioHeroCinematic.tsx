@@ -4,19 +4,6 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import Image from "next/image";
 import { CharReveal, LineReveal } from "@/components/animations/TextReveal";
-import { CountUp } from "@/components/animations/CountUp";
-
-interface StatBadge {
-  value: number;
-  suffix: string;
-  label: string;
-}
-
-const stats: StatBadge[] = [
-  { value: 150, suffix: "+", label: "Projetos" },
-  { value: 50, suffix: "mil m²", label: "Construídos" },
-  { value: 4, suffix: "", label: "Segmentos" },
-];
 
 export function PortfolioHeroCinematic() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -54,7 +41,7 @@ export function PortfolioHeroCinematic() {
         />
       </motion.div>
 
-      {/* Dark Gradient Overlay for text readability - vignette (top title + bottom stats) */}
+      {/* Dark Gradient Overlay for text readability */}
       <div className="absolute inset-0 hero-overlay-vignette z-5" aria-hidden="true" />
 
       {/* Content */}
@@ -100,39 +87,6 @@ export function PortfolioHeroCinematic() {
               lineClassName="text-left"
               delay={1.2}
             />
-          </div>
-        </div>
-
-        {/* Bottom Stats Badges */}
-        <div className="self-start w-full">
-          <div className="hero-content-left">
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1.6, duration: 0.8, ease: [0.19, 1, 0.22, 1] }}
-              className="flex flex-wrap items-center justify-start gap-4 md:gap-6"
-            >
-              {stats.map((stat, index) => (
-                <motion.div
-                  key={stat.label}
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{
-                    delay: 1.8 + index * 0.1,
-                    duration: 0.6,
-                    ease: [0.19, 1, 0.22, 1],
-                  }}
-                  className="backdrop-blur-sm bg-white/10 rounded-lg px-4 py-3 md:px-6 md:py-4 border border-white/20"
-                >
-                  <span className="text-white font-heading font-bold text-2xl md:text-3xl block hero-text-shadow-strong">
-                    <CountUp end={stat.value} suffix={stat.suffix} duration={2000} />
-                  </span>
-                  <span className="text-white/80 text-xs md:text-sm uppercase tracking-wider block mt-1 hero-text-shadow">
-                    {stat.label}
-                  </span>
-                </motion.div>
-              ))}
-            </motion.div>
           </div>
         </div>
       </motion.div>

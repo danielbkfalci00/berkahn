@@ -8,7 +8,6 @@ import { ProjectCardPremium } from "@/components/project/ProjectCardPremium";
 import { CategoryFilterMinimal } from "@/components/portfolio/CategoryFilter";
 import { PortfolioHeroCinematic } from "@/components/portfolio/PortfolioHeroCinematic";
 import { SegmentShowcase } from "@/components/portfolio/SegmentShowcase";
-import { StatsCounter } from "@/components/sections/StatsCounter";
 import { CTA } from "@/components/sections/CTA";
 import { LineReveal } from "@/components/animations/TextReveal";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
@@ -73,11 +72,11 @@ function PortfolioGrid({ scrollToRef }: { scrollToRef: React.RefObject<HTMLDivEl
           transition={{ duration: 0.8, ease: [0.19, 1, 0.22, 1] }}
           className="text-center mb-12"
         >
-          <p className="label-text text-black-50 mb-4">TODOS OS PROJETOS</p>
+          <p className="label-text text-black-50 mb-4">MODELOS</p>
           <h2 className="headline-md mb-6">Explore Nosso Portfolio</h2>
           <p className="body-lg text-black-70 max-w-2xl mx-auto">
-            Projetos exclusivos em Light Steel Frame para residencias,
-            comercios, industrias e corporacoes.
+            Modelos de referência em Light Steel Frame, adaptados ao terreno
+            e ao programa de cada cliente.
           </p>
         </motion.div>
 
@@ -101,7 +100,7 @@ function PortfolioGrid({ scrollToRef }: { scrollToRef: React.RefObject<HTMLDivEl
             animate={{ opacity: 1 }}
             className="text-center text-black-50 text-sm mt-4"
           >
-            {getCategoryCount(activeCategory)} projeto{getCategoryCount(activeCategory) !== 1 ? 's' : ''} encontrado{getCategoryCount(activeCategory) !== 1 ? 's' : ''}
+            {getCategoryCount(activeCategory)} modelo{getCategoryCount(activeCategory) !== 1 ? 's' : ''} encontrado{getCategoryCount(activeCategory) !== 1 ? 's' : ''}
           </motion.p>
         </motion.div>
 
@@ -134,7 +133,7 @@ function PortfolioGrid({ scrollToRef }: { scrollToRef: React.RefObject<HTMLDivEl
             className="text-center py-16"
           >
             <p className="text-black-50 text-lg">
-              Nenhum projeto encontrado nesta categoria.
+              Nenhum modelo nesta categoria por enquanto.
             </p>
           </motion.div>
         )}
@@ -264,10 +263,7 @@ export default function PortfolioPage() {
       {/* 5. Processo Construtivo */}
       <PortfolioProcess />
 
-      {/* 6. Stats Counter */}
-      <StatsCounter />
-
-      {/* 7. CTA Final */}
+      {/* 6. CTA Final */}
       <CTA />
     </main>
   );
