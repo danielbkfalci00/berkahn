@@ -13,6 +13,9 @@ projeto: blog
 
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
 
+> [!danger] Histórico desde 23/12/2026
+> O handoff que vale é [[handoff-2026-12-23-conteudo-site]]. Esta nota guarda só o que foi feito e decidido até 14/12.
+
 > [!warning] Datas substituídas em 21/12/2026
 > O calendário que vale é `40-content/linkedin/2026-12-a-2027-02/calendario.md`: 3 posts por semana, com institucionais. A tabela, o "Por onde começar" e as datas abaixo ficam como histórico. Pautas, bloqueios e revalidações continuam valendo.
 
@@ -116,10 +119,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Decisões que só o Bruno toma
 
-- [ ] @bruno Post 12 (21/01): topa publicar conta em que o Light Steel Frame sai mais caro que a alvenaria em 10 anos (diferença cai de R$ 75 mil para R$ 55 mil)? As premissas R$ 5.000/m², LSF 6% acima e 30% menos climatização são nossas #pendencia
-- [ ] @bruno Post 11 (18/01): confirmar os 7 itens do que a Berkahn não resolve, que são política comercial #pendencia
-- [ ] @bruno Post 17 (10/02): o plano de inspeção da obra é serviço prestado de verdade? #pendencia
-- [ ] @bruno Post 14 (28/01): pedir a um técnico a zona bioclimática de São Paulo. O artigo no ar diz que passou da 3 para a 2 e isso não foi confirmado. O gráfico agora cita só "zonas 3 a 8 com fachada escura" e não depende dessa resposta; o artigo depende #pendencia
+Passaram para [[handoff-2026-12-23-conteudo-site]].
 
 ## Próximos passos, em ordem
 

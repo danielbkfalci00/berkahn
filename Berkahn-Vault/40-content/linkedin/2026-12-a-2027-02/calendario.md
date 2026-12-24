@@ -172,25 +172,7 @@ O mapa de todas as imagens que faltam, com 274 prompts em 8 lotes, está em `Doc
 
 ## O que falta do Bruno
 
-- [x] Fotos da obra liberadas pelo Bruno em 21/12 para o I1 (22/12)
-- [ ] @bruno Confirmar se a liberação vale para os próximos posts da obra (I3, I4 e os de março) e se dá para citar cliente, local e sistema #pendencia
-- [ ] @bruno Autorização de imagem de quem aparece de rosto nas fotos 02 a 08 da obra; I4 depende disso #pendencia
-- [x] Posicionamento e regra aprovados pelo Bruno em 22/12
-- [ ] @bruno Gravar a obra (lista abaixo) até 22/01 e os vídeos V1 a V6 de [[roteiros-videos-institucionais]]: V1 até 02/01, V3 até 10/02, V4 a V6 até a semana anterior a cada post #pendencia
-- [ ] @bruno Foto de casa pronta para o 19, com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`, até 22/02 #pendencia
-- [ ] @bruno Decisões do handoff sobre os posts 11, 12 e 17 #pendencia
-
-- [ ] @bruno Foto da apresentação em Limeira ou dos três sócios para I2 (29/12) e I5 (20/01) #pendencia
-- [ ] @bruno Confirmar se os posts 01, 02 e 04 que aparecem no painel em 14, 16 e 18/12 foram publicados por você #pendencia
-- [ ] @bruno Pedir indexação no Search Console das três páginas que estão fora do índice, citadas no fim da tabela do blog #pendencia
-- [x] Três correções da data da CBS aprovadas pelo Bruno e publicadas em 23/12
-- [ ] @bruno Pedir a um contador a leitura de `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
-- [ ] @bruno Pedir a um engenheiro a leitura final de `fundacao-steel-frame` antes de publicar #pendencia
-- [ ] @bruno Combinar com os sócios o compartilhamento na primeira hora, regra em [[2026-12-regra-de-conteudo]] #pendencia
-
-- [ ] @bruno Em 11/01, publicar a edição 2027 de custo-steel-frame-m2-2026 pela pauta 0197a729, depois de conferir o índice e o CUB de dezembro #pendencia
-- [ ] @bruno Gerar no Codex a foto do 31 com `prompts/terreno-em-declive-quanto-encarece.prompt.txt` até 18/03 #pendencia
-- [ ] @bruno Aprovar a correção do artigo `steel-frame-fogo-incendio`: diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfis grossos (Eurocode 3, tabela 3.1), não para os perfis finos de Light Steel Frame (classe 4, anexo E). A seo_description também tem travessão e "3x acima da exigência" sem a ressalva de dispensa até 750 m². Publicar a correção pede "Aprovo" #pendencia
+A lista única de pendências está em [[handoff-2026-12-23-conteudo-site]].
 
 ## O que gravar na obra
 

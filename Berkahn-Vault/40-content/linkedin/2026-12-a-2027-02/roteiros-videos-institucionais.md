@@ -42,7 +42,7 @@ O Bruno confirmou em 22/12 que haverá vídeos institucionais. Eles ficam na lin
 - **Duração:** 40 s, de 6 a 8 cenas de 5 s.
 - **O que gravar:** a lista "O que gravar na obra" do calendário, com câmera parada, 10 s por cena e a equipe trabalhando normalmente.
 - **Legenda na tela,** três frases ao longo do vídeo:
-  1. "Uma casa em Light Steel Frame em obra, em São Paulo."
+  1. "Light Steel Frame em obra." A obra fotografada em dezembro é um interior comercial, então a legenda só diz "casa" se a gravação for de uma casa.
   2. "Estrutura de aço galvanizado, montada a seco."
   3. "Em 2027 vamos mostrar mais das nossas obras por aqui."
 - **Plano B:** sequência de fotos da obra, com o mesmo texto.

@@ -57,8 +57,8 @@ Em 14/12/2026 o quadro tem 9 posts com data de publicação registrada. Contagem
 > Em 21/12 a regra foi refeita com os dados do /admin (busca, leitura, 76 leads) e dos 47 posts do LinkedIn, em [[dados-desempenho-dez-2026]]. O alcance depende de comentário e compartilhamento dos sócios na primeira hora. 38 dos 44 textos estão prontos e verificados; faltam o 32 e cinco de marca que dependem de fato real.
 > O painel do LinkedIn mostra 01, 02 e 04 publicados em 14, 16 e 18/12, os três que o handoff de 14/12 registra como agendados.
 
-> [!info] Handoff de 14/12/2026
-> Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].
+> [!info] Handoff vivo
+> Situação, pendências e próximos passos em [[handoff-2026-12-23-conteudo-site]].
 > Tem precedência sobre os itens mais antigos abaixo.
 > Agendados pelo Bruno: 16/12 (litoral) e 18/12 (telhado, primeiro vídeo de gráfico). Carrossel de 21/12 aprovado. O post de 23/12 (revenda) espera a foto de casa pronta.
 > Formato de gráfico e carrossel desde 23/12/2026: cada peça com ideia, imagem e composição próprias, em pé (1080x1350) na maioria, e uma identidade só. Regra em [[2026-12-regra-de-conteudo]]. O horizontal limpo de 14/12 ficou só no 03 e no 04. Motor em `40-content/linkedin/2026-12-a-2027-02/graficos/fontes/`.

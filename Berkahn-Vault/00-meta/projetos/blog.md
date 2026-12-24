@@ -112,10 +112,9 @@ Tráfego seguiu crescendo: 1.179 users em junho, 1.407 nos primeiros 26 dias de 
 
 ## Próximos 7 dias
 
-> [!info] Handoff de 14/12/2026
-> Calendário até 28/02/2027, decisões pendentes e próximos passos em [[handoff-2026-12-14-conteudo-dez-fev]].
+> [!info] Handoff vivo
+> Situação, pendências e próximos passos em [[handoff-2026-12-23-conteudo-site]].
 > Tem precedência sobre os itens mais antigos abaixo.
-> Faltam publicar 4 artigos do lote: tendências 2027 (post em 04/01), preço e CUB (07/01), checklist de obra (10/02) e ENCE (25/02).
 
 > [!info] Handoff de sessão em 27/10/2026
 > A sessão de conteúdo foi encerrada por troca de conta do Claude Code.

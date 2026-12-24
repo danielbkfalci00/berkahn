@@ -29,9 +29,8 @@ semana_fim: 2026-10-30
 > responsáveis; histórico vive em `00-meta/standup/`, `00-meta/wrap-up/` e
 > [[CHANGELOG]]. O agregador de tarefas é [[MOC#MOC_Pendencias]].
 
-> [!info] Troca de sessão em 14/12/2026
-> Conteúdo de dezembro a fevereiro: ler [[handoff-2026-12-14-conteudo-dez-fev]] primeiro.
-> Em 14/12: 6 artigos novos no ar, posts de 16 e 18/12 agendados, carrossel de 21/12 aprovado. Próximo prazo é a foto do post de 23/12.
+> [!info] Handoff vivo desde 23/12/2026
+> Conteúdo, vídeos, imagens e ajustes de site: ler [[handoff-2026-12-23-conteudo-site]] primeiro. Ele é atualizado a cada entrega.
 > O restante desta nota é de outubro.
 
 > [!info] Troca de sessão em 27/10/2026

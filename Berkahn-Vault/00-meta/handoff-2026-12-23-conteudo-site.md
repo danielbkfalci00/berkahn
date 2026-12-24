@@ -1,0 +1,118 @@
+---
+tipo: meta
+criado: 2026-12-23
+atualizado: 2026-12-23
+tags:
+  - project/blog
+  - project/linkedin
+  - project/site
+  - status/active
+ai_summary: "Handoff vivo do conteúdo (blog, LinkedIn, vídeos, imagens) e dos ajustes de site ligados a ele. Diz onde o trabalho parou, o que o Claude faz a seguir, o que espera o Bruno e o que tem data. Atualizado a cada entrega; ler primeiro ao abrir sessão nova."
+status: active
+projeto: blog
+---
+
+# Handoff: conteúdo e site
+
+> [!tip] Para retomar em outra sessão
+> Abrir a sessão em `.worktrees/conteudo-dez`, ler esta nota e seguir pela seção "Agora". As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
+
+> [!info] Como manter
+> Toda entrega terminada muda esta nota no mesmo commit: sai de "Agora" ou do backlog, entra em "Feito" com a data e o PR, e a pendência que sobrar vai para a lista de quem resolve. Pendência fica só aqui, sem cópia no calendário nem nos hubs.
+
+## Agora
+
+| O quê | Onde parou | Próximo passo |
+|---|---|---|
+| Página do sistema (`/lsf`) | título e metragens aprovados pelo Bruno em 23/12 | PR separado, branch `fix/lsf-galeria-usos` |
+| Vídeo de fotos do I6, plano B (27/01) | a começar | montar só com fotos sem rosto: 01, 09, 10, 12 e 13 de `obras-projetos/2026-12-obra-interior-comercial/` |
+| Imagens do Codex | 274 prompts prontos em 8 lotes | esperar o Bruno avisar que um lote terminou |
+
+## Com data
+
+| Data | O que fazer | Quem |
+|---|---|---|
+| 28/12 | Post 05, foto. O lote 1 traz duas opções novas | Bruno agenda |
+| 29/12 | Post I2, falta a foto dos sócios ou de Limeira | Bruno |
+| 29/12 | Conferir INCC-M de dezembro e Focus de 28/12; se mudarem, refazer texto e vídeo do 06 (`graficos/fontes/06.mjs`) | Claude |
+| 30/12 | Post 06 | Bruno agenda |
+| 02/01 | Gravar o V1, para o I3 de 06/01 | Bruno |
+| 11/01 | Conferir índice Arquitecasa e CUB de dezembro e publicar o artigo de custo 2027, pauta `0197a729`, já aprovado. Se mudarem, refazer `produzir` e `aprovar` | Claude |
+| 18/01 | Radier e comparativa de fundação | Bruno aprova, Claude publica |
+| 22/01 | Post 12, só com as premissas aprovadas. Mesmo prazo para gravar a obra | Bruno |
+| 25/01 | Checklist, serve ao post 17 de 10/02 | Bruno aprova, Claude publica |
+| 28/01 | Selic depois do Copom de 27/01: refazer o 16 (`fontes/16.mjs`) e atualizar o artigo | Claude |
+| 08/02 | Artigo da laje | Bruno aprova, Claude publica |
+| 15/02 | Artigo de vantagens | Bruno aprova, Claude publica |
+| 22/02 | Artigo da ENCE, serve ao post 22 de 01/03 | Bruno aprova, Claude publica |
+| início de março | Decisão do Plenário do STF sobre a CBS, antes do post 28 de 15/03. CUB e FipeZAP no artigo de loja. CUB de fevereiro no 08 | Claude |
+| 21/03 | Conferir o teto do SFH antes do post 30 | Claude |
+| 29/03 | Balanço do trimestre com `/performance`, decide abril | Claude |
+
+## Espera o Bruno
+
+**Aprovar textos** (página privada: https://claude.ai/artifact/DVfxjqKAHqLVG2PuPNBVFr)
+
+- [ ] @bruno Radier, pauta `f734a591`, depois da leitura de um engenheiro #pendencia
+- [ ] @bruno Vantagens, pauta `09e83ca8`: confirmar os 7 itens do que a Berkahn não resolve, que são política comercial (post 11, 18/01) #pendencia
+- [ ] @bruno Loja, pauta `a66a5dba` #pendencia
+- [ ] @bruno Checklist, pauta `3228a4d7`: o plano de inspeção é serviço prestado de verdade? #pendencia
+- [ ] @bruno ENCE, pauta `181cfeae` #pendencia
+- [ ] @bruno Laje e comparativa de fundação: aprovar o texto e autorizar a criação dos dois cards #pendencia
+- [ ] @bruno Artigo de fogo: o texto no ar diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfil grosso e não para o perfil fino. Autorizar a correção #pendencia
+
+**Decidir**
+
+- [ ] @bruno Garantia: o site mostra "150+ anos de garantia" (`lib/lsf-data.ts:193`) e a FAQ diz 5 anos. Sugestão: "50 anos de vida útil de projeto" #pendencia
+- [ ] @bruno Post 12 (22/01): premissas da conta de 10 anos, R$ 5.000/m², Light Steel Frame 6% acima e 30% menos climatização #pendencia
+- [ ] @bruno Merge do PR 170 (conteúdo) e do PR 171 (peso e promessa de reforço no site) #pendencia
+
+**Mandar material**
+
+- [ ] @bruno Rodar os lotes de imagem no Codex, começando pelo `LOTE-1.md` de `Docs/banco-imagens/2026-12-lote-geral/`. Inclui as fotos dos posts 19 (até 22/02) e 31 (até 18/03) #pendencia
+- [ ] @bruno Foto dos sócios ou de Limeira para I2 (29/12) e I5 (20/01) #pendencia
+- [ ] @bruno Gravar V1 até 02/01, a obra até 22/01, V3 até 10/02 e V4 a V6 até a semana anterior a cada post, com [[roteiros-videos-institucionais]] #pendencia
+- [ ] @bruno Autorização de imagem de quem aparece de rosto nas fotos 02 a 08 e 11 da obra; o I4 (13/01) depende disso #pendencia
+- [ ] @bruno Dizer se a liberação das fotos vale para os próximos posts da obra e se dá para citar cliente, local e sistema #pendencia
+
+**Pedir a terceiros ou fazer fora daqui**
+
+- [ ] @bruno Contador: ler `reforma-tributaria-empreitada-incorporacao`, já no ar, antes do post 28 #pendencia
+- [ ] @bruno Técnico: zona bioclimática de São Paulo no artigo de conforto térmico, antes do post 14 (08/01) #pendencia
+- [ ] @bruno Search Console: pedir indexação de `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova` e `contrato-obra-art-rrt-cronograma` #pendencia
+- [ ] @bruno Confirmar que os posts 01, 02 e 04, que o painel mostra em 14, 16 e 18/12, saíram mesmo #pendencia
+- [ ] @bruno Combinar com os sócios o comentário e o compartilhamento na primeira hora #pendencia
+
+## Backlog do Claude, em ordem
+
+1. Vídeo de fotos do I6 (plano B, 27/01).
+2. Modelo de edição dos vídeos institucionais: corte 4:5, legenda, tarja de nome e marca no fim.
+3. Texto da correção do artigo de fogo, para o Bruno aprovar.
+4. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
+5. Três carrosséis novos (parede por cômodo, radier em etapas, calendário de manutenção), depois do lote 4.
+6. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
+7. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
+8. `vida-util-casa-steel-frame` cita 4 e 8 anos sem fonte confirmada na NBR 15575.
+
+## Feito
+
+| Data | Entrega | Onde |
+|---|---|---|
+| 23/12 | Seis artigos corrigidos ou refeitos no ar: três da CBS, projeto, entrada e parede | PR 170 |
+| 23/12 | Errata em sete artigos no ar (peso da alvenaria, links 404, uma data da CBS) | PR 170, `dados/errata-2026-12-23.json` |
+| 23/12 | Mapa de imagens: 274 prompts em 8 lotes | PR 170, `Docs/banco-imagens/2026-12-lote-geral/LEIA.md` |
+| 23/12 | 14 vídeos de gráfico e 5 carrosséis | PR 170, `graficos/` |
+| 21 a 22/12 | Calendário de 44 posts até 31/03 e os textos, menos o I12 | PR 170 |
+| 14/12 e antes | Seis artigos novos, dois publicados à tarde, capas | [[handoff-2026-12-14-conteudo-dez-fev]] |
+
+## Como o trabalho funciona
+
+- **Pasta:** `.worktrees/conteudo-dez`, branch `conteudo/revalidar-05-06`, PR 170. Commit e push nele estão liberados; o merge é do Bruno. Mudança de código do site vai em branch própria a partir de `origin/main`.
+- **Não tocar:** o checkout principal está em `codex/admin-performance-mobile`, com mais de 260 arquivos não commitados. `secrets/` (GA4 e GSC) só existe lá. O `node_modules` daqui é um atalho para `.worktrees/feedback-triage`, então aquela pasta não pode ser apagada.
+- **Publicar artigo:** só com "Aprovo" do Bruno para aquele texto. `node --env-file=.env.local scripts/conteudo/pauta.mjs aprovar <id> --canais=blog --confirmar-aprovacao-humana --expected-updated-at=<iso>` e depois `publicar <id> --expected-updated-at=<iso>`. O comando regrava a capa local: desfazer com `git checkout`. O site leva 60 s para mostrar. O CLI pede o UUID completo.
+- **Não publicar** a comparação com alvenaria pela pauta `0197a729`, que é do artigo de custo.
+- **Vídeos e carrosséis:** um gerador por peça em `graficos/fontes/NN.mjs`, um por vez, de 10 a 15 minutos cada vídeo.
+- **Verificar:** `check-linkedin.mjs` e `check-lote-linkedin.mjs` nos textos, `vault-validate.mjs` nas notas.
+- **Regras de conteúdo:** público de 200 m² ou mais; sem travessão, aforismo nem cara de ChatGPT; post de marca fala da empresa e não descreve a foto; imagem gerada nunca entra como obra ou projeto da Berkahn; sem volume nem histórico de entregas. `30-prompts/` é travado.
+
+Relacionado: [[blog]] · [[linkedin]] · [[site]] · [[2026-12-regra-de-conteudo]] · [[berkahn-brand]]
