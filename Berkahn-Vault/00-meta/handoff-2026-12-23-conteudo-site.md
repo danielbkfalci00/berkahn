@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-23
-atualizado: 2026-12-24
+atualizado: 2026-12-25
 tags:
   - project/blog
   - project/linkedin
@@ -24,69 +24,34 @@ projeto: blog
 
 | O quê | Onde parou | Próximo passo |
 |---|---|---|
-| Artigo de fogo | correção escrita e testada em 23/12, na página de aprovação | com o "Aprovo", rodar `node --env-file=.env.local scripts/conteudo/errata.mjs errata-fogo.json --aplicar`, conferir no ar e sincronizar o `.md` em `blog/publicados/` |
-| Artigo "construir em 2027" | INCC-M de dezembro (6,78%) e Focus de 18/12 (12,75%) prontos em `dados/errata-indices-dezembro.json`, testados sem gravar | conferir o Focus de 28/12 e, com o "Aprovo", aplicar com o mesmo script antes do post de 30/12 |
-| Artigo de vida útil | uma frase chama a junta (4 anos) de componente mais curto, mas a pintura interna tem 3. Correção em `dados/errata-vida-util.json`, testada sem gravar | com o "Aprovo", aplicar |
-| Rascunhos de loja e vantagens | corrigidos em 24/12 no `.md` e no JSON; o admin ainda guarda a versão anterior | antes de aprovar, refazer `pauta.mjs produzir` nos dois |
-| Imagens do Codex | 274 prompts prontos em 8 lotes | esperar o Bruno avisar que um lote terminou |
+| LinkedIn até 26/02 | 27 posts prontos em `entrega-linkedin/` (fora do git, refeita por `scripts/.cache/pacote.cjs`), com página privada para copiar os textos | Bruno agenda |
+| Blog | tudo no ar em 25/12, conferido no site público | Bruno pede indexação |
+| Errata pequena | `dados/errata-dias-uteis-ence.json`, preparada e não aplicada: dias úteis no cronograma e municípios de 2040 na eficiência energética | aplicar com o ok |
 
 ## Com data
 
 | Data | O que fazer | Quem |
 |---|---|---|
-| 28/12 | Post 05, foto. O lote 1 traz duas opções novas | Bruno agenda |
-| 29/12 | Post I2, falta a foto dos sócios ou de Limeira | Bruno |
-| 29/12 | Conferir o Focus de 28/12. O INCC-M de dezembro já entrou no texto e no vídeo do 06; o Focus só aparece no texto e no artigo | Claude |
-| 30/12 | Post 06 | Bruno agenda |
-| 02/01 | Gravar o V1, para o I3 de 06/01 | Bruno |
-| 11/01 | Conferir índice Arquitecasa e CUB de dezembro e publicar o artigo de custo 2027, pauta `0197a729`, já aprovado. Se mudarem, refazer `produzir` e `aprovar` | Claude |
-| 18/01 | Radier e comparativa de fundação | Bruno aprova, Claude publica |
-| 22/01 | Post 12, só com as premissas aprovadas. Mesmo prazo para gravar a obra | Bruno |
-| 25/01 | Checklist, serve ao post 17 de 10/02 | Bruno aprova, Claude publica |
-| 28/01 | Selic depois do Copom de 27/01: refazer o 16 (`fontes/16.mjs`) e atualizar o artigo | Claude |
-| 08/02 | Artigo da laje | Bruno aprova, Claude publica |
-| 15/02 | Artigo de vantagens | Bruno aprova, Claude publica |
-| 22/02 | Artigo da ENCE, serve ao post 22 de 01/03 | Bruno aprova, Claude publica |
-| início de março | Decisão do Plenário do STF sobre a CBS, antes do post 28 de 15/03. CUB e FipeZAP no artigo de loja. CUB de fevereiro no 08 | Claude |
-| 21/03 | Conferir o teto do SFH antes do post 30 | Claude |
-| 29/03 | Balanço do trimestre com `/performance`, decide abril | Claude |
+| 28/12 | Focus novo: ver se muda a projeção de 12,75% do post de 30/12 e do artigo | Claude |
+| 11/01 | Arquitecasa e CUB de dezembro: ver se mudam o post de 29/01 e o artigo de custo | Claude |
+| 28/01 | Copom de 27/01: atualizar o vídeo do post de 15/02 (`fontes/16.mjs`), que hoje mostra a Selic até dezembro | Claude |
+| início de março | Decisão do STF sobre a CBS antes do post 28; CUB de fevereiro no 08; CUB e FipeZAP no artigo de loja | Claude |
+| 21/03 | Teto do SFH antes do post 30 | Claude |
+| 29/03 | Balanço do trimestre com `/performance` | Claude |
 
 ## Espera o Bruno
 
-**Aprovar textos** (página privada: https://claude.ai/artifact/DVfxjqKAHqLVG2PuPNBVFr)
-
-- [ ] @bruno Radier, comparativa de fundação e laje: conferidos com a fonte em 24/12. Antes do "Aprovo", passar a um engenheiro as sete perguntas da seção "Perguntas ao engenheiro" #pendencia
-- [ ] @bruno Vantagens, pauta `09e83ca8`: confirmar os 7 itens do que a Berkahn não resolve, que são política comercial (post 11, 18/01) #pendencia
-- [ ] @bruno Loja, pauta `a66a5dba`: não aprovar ainda. Falta a fonte dos "35 a 47 dias" de shopping, publicar antes a edição 2027 do custo e atualizar CUB e FipeZAP em março #pendencia
-- [ ] @bruno Checklist, pauta `3228a4d7`: o plano de inspeção é serviço prestado de verdade? #pendencia
-- [ ] @bruno ENCE, pauta `181cfeae`: conferido com a resolução em 24/12, pronto #pendencia
-- [ ] @bruno Laje e comparativa de fundação: autorizar a criação dos dois cards no admin #pendencia
-- [ ] @bruno Artigo de fogo: o texto no ar diz que o aço mantém 100% da resistência até 400 °C, o que vale para perfil grosso e não para o perfil fino (65%). A correção está na página, antes e depois #pendencia
-
-**Decidir**
-
-- [ ] @bruno Garantia: o site mostra "150+ anos de garantia" (`lib/lsf-data.ts:193`) e a FAQ diz 5 anos. Sugestão: "50 anos de vida útil de projeto" #pendencia
-- [ ] @bruno Post 12 (22/01): os 30% de climatização e os 6% de obra não têm fonte. Uma simulação para São Paulo achou 23% (ENCAC). Sugestão: usar 23%, dizer que os 6% são hipótese nossa e publicar antes a revisão do artigo, porque a página no ar diz o contrário do post #pendencia
-- [ ] @bruno Portfólio: "Construímos histórias" e "nossa unidade industrial" ficaram na página. Confirmar ou trocar #pendencia
-- [ ] @bruno Resto do site: home, `/residencial`, `/orcamento`, `/apresentacao-executiva`, PDF institucional e `llms.txt` têm frases que se contradizem ou que só você pode confirmar. Decidir se a limpeza é feita também aí, num PR único #pendencia
-- [ ] @bruno Empresa: `/empresa` mostra "+23 projetos" e "+85 mil m²" da trajetória dos fundadores. Confirmar #pendencia
-- [ ] @bruno Merge dos PRs 170 (conteúdo), 171 (peso e promessa de reforço no site), 172 (galeria do `/lsf`) e 173 (números do portfólio) #pendencia
-
-**Mandar material**
-
-- [ ] @bruno Rodar os lotes de imagem no Codex, começando pelo `LOTE-1.md` de `Docs/banco-imagens/2026-12-lote-geral/`. Inclui as fotos dos posts 19 (até 22/02) e 31 (até 18/03) #pendencia
-- [ ] @bruno Foto dos sócios ou de Limeira para I2 (29/12) e I5 (20/01) #pendencia
-- [ ] @bruno Gravar V1 até 02/01, a obra até 22/01, V3 até 10/02 e V4 a V6 até a semana anterior a cada post, com [[roteiros-videos-institucionais]] #pendencia
-- [ ] @bruno Autorização de imagem de quem aparece de rosto nas fotos 02 a 08 e 11 da obra; o I4 (13/01) depende disso #pendencia
-- [ ] @bruno Dizer se a liberação das fotos vale para os próximos posts da obra e se dá para citar cliente, local e sistema #pendencia
-
-**Pedir a terceiros ou fazer fora daqui**
-
-- [ ] @bruno Contador: ler `reforma-tributaria-empreitada-incorporacao`, já no ar, antes do post 28 #pendencia
-- [ ] @bruno Técnico: zona bioclimática de São Paulo no artigo de conforto térmico, antes do post 14 (08/01) #pendencia
-- [ ] @bruno Search Console: pedir indexação de `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova` e `contrato-obra-art-rrt-cronograma` #pendencia
-- [ ] @bruno Confirmar que os posts 01, 02 e 04, que o painel mostra em 14, 16 e 18/12, saíram mesmo #pendencia
-- [ ] @bruno Combinar com os sócios o comentário e o compartilhamento na primeira hora #pendencia
+- [ ] @bruno Agendar os 27 posts e pedir indexação dos 15 links #pendencia
+- [ ] @bruno Merge dos PRs 170, 171, 172 e 173. O 173 também faz o sitemap se atualizar sozinho: hoje ele só muda no deploy, e os três artigos novos estão fora dele #pendencia
+- [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
+- [ ] @bruno Aplicar a errata dos dias úteis e da ENCE #pendencia
+- [ ] @bruno Terceiro sócio: o site mostra um nome e os textos do LinkedIn, outro. Dizer qual vale #pendencia
+- [ ] @bruno Foto real de Limeira para o post de 03/02; gravar V1 até 04/01 e V3 quando der #pendencia
+- [ ] @bruno Rodar o lote 1 no Codex para trocar as fotos repetidas e o lote 4 para os três carrosséis novos #pendencia
+- [ ] @bruno Resto do site: garantia de "150+ anos" contra 5 anos, números da empresa e outras frases que se contradizem. Limpar num PR? #pendencia
+- [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
+- [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
+- [ ] @bruno Card vazio "Laje em steel frame: seca, mista ou steel deck", criado em 25/12 por engano: pode arquivar no admin #pendencia
 
 ## Perguntas ao engenheiro
 
@@ -115,6 +80,9 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 25/12 | Nove artigos publicados e três corrigidos, com cópia do texto anterior em `scripts/.cache/backup/` | blog, no ar |
+| 25/12 | Post 12, vídeo e artigo com 23% de economia (ENCAC) no lugar de 30%; a diferença em dez anos vai a R$ 61 mil | `12-2027-01-22.txt` |
+| 25/12 | Calendário refeito e pacote de 27 posts | [[calendario]] |
 | 24/12 | Portfólio sem números de obra, anos e satisfação, e sem os projetos fictícios no código. Visto no navegador, revisado por outro agente | PR 173, espera merge |
 | 24/12 | Post 06 com INCC-M de dezembro e Focus de 18/12, texto e vídeo | `06-2026-12-30.txt`, `graficos/06-construir-em-2027-vale-a-pena.mp4` |
 | 24/12 | ENCE, checklist, vantagens e loja conferidos com a fonte. Loja: 38 dias úteis eram tratados como corridos e a conta de aluguel mudou | `dados/` e `blog/drafts/` |

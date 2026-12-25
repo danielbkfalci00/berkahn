@@ -1,14 +1,14 @@
 ---
 tipo: draft-content
 criado: 2026-09-06
-atualizado: 2026-12-23
+atualizado: 2026-12-25
 tags:
   - project/blog
   - status/draft
   - domain/lsf
   - domain/normas
 ai_summary: "Artigo novo da pauta a66a5dba, previsto para 08/03/2027. Responde a \"loja steel frame preço\" (78 impressões, posição 10). Preço de referência por m², conta aberta de prazo contra aluguel (38 dias úteis, 53 corridos, cobrem 24% da diferença de custo) e o faturamento do ponto como o que decide. Revisto em 23/12/2026 com CUB de outubro e FipeZAP de novembro."
-status: draft
+status: published
 projeto: blog
 slug: steel-frame-comercial-loja-escritorio
 title: "Loja e escritório em steel frame: preço, prazo e aluguel"
@@ -32,6 +32,9 @@ contextos_aplicados:
   - article-pipeline
   - copy-sem-travessao
 material_visual_slug: cover.webp
+data_publicacao: 2026-12-25
+supabase_id: c36dc3dd-2599-4019-a74f-09121891033f
+url_final: "https://www.berkahn.com.br/atualidades/steel-frame-comercial-loja-escritorio"
 ---
 
 Uma loja ou um escritório em steel frame costuma custar mais para levantar que em alvenaria e ficar pronto antes. Num estudo brasileiro que calculou as duas coisas no mesmo projeto, foram 38 dias úteis a menos de obra e R$ 69,4 mil a mais de custo. O aluguel economizado nesse prazo cobre cerca de 24% da diferença.

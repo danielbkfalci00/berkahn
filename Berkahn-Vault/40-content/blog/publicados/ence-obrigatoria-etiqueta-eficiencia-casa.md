@@ -1,14 +1,14 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-23
+atualizado: 2026-12-25
 tags:
   - project/blog
   - status/draft
   - domain/normas
   - domain/eficiencia-energetica
 ai_summary: "Artigo da pauta 181cfeae (slot 22 de 25/02/2027) sobre a ENCE obrigatória. Corrige a premissa de 2028: pela Resolução CGIEE 4/2025, casas novas em municípios acima de 100 mil habitantes precisam de classe C a partir de 01/01/2030 (protocolo de alvará). Explica classes A a E, autodeclaração nível C e o papel da envoltória em LSF. Complementa eficiencia-energetica-reforma-tributaria sem repetir a parte tributária."
-status: draft
+status: published
 projeto: blog
 slug: ence-obrigatoria-etiqueta-eficiencia-casa
 title: "ENCE obrigatória: o prazo para casas é 2030, e não 2028"
@@ -29,6 +29,9 @@ answer_summary: "A Etiqueta Nacional de Conservação de Energia (ENCE) passa a 
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
+data_publicacao: 2026-12-25
+supabase_id: 3b748cc9-34d3-4d4f-b1d1-34b30af1fe7a
+url_final: "https://www.berkahn.com.br/atualidades/ence-obrigatoria-etiqueta-eficiencia-casa"
 ---
 
 A etiqueta de eficiência energética (ENCE) passa a ser exigida das casas novas a partir de 1º de janeiro de 2030, e não em 2028, nos municípios com mais de 100 mil habitantes, como São Paulo. O piso é a classe C, segundo a Resolução CGIEE nº 4, de 26 de setembro de 2025, do Ministério de Minas e Energia.

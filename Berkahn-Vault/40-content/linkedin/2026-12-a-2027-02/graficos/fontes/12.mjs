@@ -1,10 +1,10 @@
 // Light Steel Frame e alvenaria em 10 anos. Post de 22/01/2027. Estimativa da Berkahn; as premissas estão no artigo e esperam aprovação do Bruno.
-// Escala de R$ 1,2 milhão; energia de 6.000 kWh/ano na alvenaria e 4.200 no LSF, R$ 1,00/kWh com alta de 6% ao ano; manutenção de 0,5% ao ano.
+// Escala de R$ 1,2 milhão; energia de 6.000 kWh/ano na alvenaria e 4.620 no LSF (23% a menos, simulação do ENCAC), R$ 1,00/kWh com alta de 6% ao ano; manutenção de 0,5% ao ano.
 // Ideia: a diferença é um fardo de perfis e cada perfil vale R$ 1 mil. A cada ano saem os que a energia e a manutenção pagaram.
 import { cx, frio, neutro, perfil, produzir, quente, refletor, texturas } from './acervo3d.mjs';
 import { tituloVivo } from './video.mjs';
 
-const ALV = [1250000, 1262250, 1274860, 1287852, 1301248, 1315073, 1329352, 1344113, 1359385, 1375198, 1391585], LSF = [1325000, 1335825, 1346902, 1358246, 1369873, 1381801, 1394046, 1406629, 1419569, 1432889, 1446609];
+const ALV = [1250000, 1262250, 1274860, 1287852, 1301248, 1315073, 1329352, 1344113, 1359385, 1375198, 1391585], LSF = [1325000, 1336245, 1347767, 1359583, 1371711, 1384168, 1396976, 1410155, 1423726, 1437715, 1452145];
 const DIF = LSF.map((v, i) => Math.round((v - ALV[i]) / 1000)), N = DIF[0], FILA = 10, INI = 0.9, ANO = 0.44; // DIF em R$ mil, um perfil por mil
 const PX = 0.955, PZ = 0.43, COMP = 9.5, X0 = -FILA * PX / 2; // unidade: 10 cm; perfil de 90 x 40 mm deitado
 

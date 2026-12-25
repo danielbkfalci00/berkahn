@@ -144,3 +144,4 @@ tmpgitleaks*.json
 /Docs/banco-imagens/obras-projetos/**/*.mp4
 /Docs/banco-imagens/obras-projetos/**/*.MP4
 /Docs/banco-imagens/**/codex.log
+/entrega-linkedin/

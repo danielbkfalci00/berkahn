@@ -1,6 +1,6 @@
 # Lote 1. LinkedIn: fotos dos posts
 
-18 imagens. Posts de 28/12 a 25/03 que saem com foto. Duas opções por post; eu escolho uma.
+20 imagens. Posts de 28/12 a 25/03 que saem com foto. Duas opções por post; eu escolho uma.
 
 ## Tarefa
 
@@ -34,6 +34,11 @@ Gere cada imagem da lista com a ferramenta de imagem e salve em `C:/Users/bruno/
 
 3. `li-07-a-painel-na-fabrica.png` (em pé, 1024x1536): Oficina clara e organizada onde um painel de parede de aço galvanizado está deitado sobre uma mesa de montagem comprida. A luz vem de janelas altas. Ao fundo, outros painéis prontos em pé num cavalete. Nenhuma pessoa.
 4. `li-07-b-terreno-pronto-de-manha.png` (em pé, 1024x1536): Primeira luz do dia num terreno urbano já com a base de concreto lisa e seca, e um conjunto de painéis de aço empilhados com calços de madeira, prontos para subir. Muro branco atrás, canteiro varrido.
+
+### I7 Arquitetos e corretores (03/02), se não aparecer a foto real de Limeira
+
+19. `li-i7-a-mesa-de-projeto.png` (em pé, 1024x1536): Mesa clara de escritório de arquitetura vista em ângulo, com maquete branca de uma casa de dois pavimentos, planta sem texto legível, um pedaço curto de perfil de aço galvanizado e duas amostras de revestimento. Luz de janela lateral. Nenhuma pessoa.
+20. `li-i7-b-perfil-e-maquete.png` (em pé, 1024x1536): Close de uma maquete de madeira balsa em que metade das paredes mostra a estrutura fina de aço e a outra metade está fechada em branco. Fundo cinza claro, luz suave de lado.
 
 ### 11 Quando não usar Light Steel Frame (18/01)
 

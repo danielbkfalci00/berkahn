@@ -1,9 +1,9 @@
 ---
 tipo: documentacao
 criado: 2026-12-21
-atualizado: 2026-12-23
+atualizado: 2026-12-25
 tags: [project/linkedin, status/active]
-ai_summary: "Calendário do LinkedIn e do blog de 21/12/2026 a 31/03/2027: 44 posts, 3 por semana (marca, sistema, conta). Regra aprovada em 22/12; seis posts de marca viram vídeo institucional gravado. Faltam texto o I12 e as fotos de I2, I5, I8, 19 e 31. Os textos do blog até março estão guardados no admin e aguardam aprovação; as três correções da data da CBS saíram em 23/12."
+ai_summary: "Calendário do LinkedIn até 31/03/2027. De 28/12 a 26/02 são 27 posts com texto e mídia prontos, refeito em 25/12. Março segue com 14. Os artigos do blog planejados até março já estão no ar."
 status: active
 projeto: linkedin
 ---
@@ -13,93 +13,44 @@ projeto: linkedin
 > [!info] Fonte única de datas
 > Três posts por semana, um de cada linha: marca, sistema e conta. A regra está em [[2026-12-regra-de-conteudo]]. O Bruno agenda à mão. O texto é o `NN-<data>.txt` desta pasta; os de marca começam com `I`. Refeito em 21/12/2026 depois da leitura dos números do ano.
 
-São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 e 04 deste lote já publicados em 14, 16 e 18/12 pelo perfil de Bruno Falci, por isso não entram de novo. "Pauta" quer dizer tema e formato definidos, sem texto. Em 21/12 todos os textos foram cortados para uma ideia, de 100 a 150 palavras e até três números, e passaram no `check-linkedin` e no `check-lote-linkedin`. Em 22/12 o Bruno aprovou a regra e confirmou vídeos institucionais. Seis posts de marca viraram vídeo gravado, com roteiro em [[roteiros-videos-institucionais]], e ganharam texto. Faltam o 32, que depende da edição 2027 do artigo de custo, e o I12, que só sai com uma profissional real.
+Refeito em 25/12/2026. O Bruno não publicou os posts de 21 a 23/12, então 03 e I1 passaram para a semana seguinte, 05 foi para 17/02 e o 10 para 26/02. O I2 virou reserva, porque dependia de foto e repetia o I1. O I9 virou reserva até os sócios gravarem. O 25 foi para 10/03, no lugar do I12. O I3 sai com foto e troca pelo vídeo se for gravado a tempo.
 
-> [!note] Vídeos de gráfico, 23/12
-> Os 14 foram refeitos, cada um com uma ideia própria, em pé (1080x1350), menos o 29, que é horizontal, e o 08, que é quadrado. Subir sempre o MP4. Os GIFs que continuam em `graficos/` são da versão antiga e não devem ser usados. Para trocar um número, editar `graficos/fontes/NN.mjs` e rodar `node` nele.
+## De 28/12 a 26/02, 27 posts prontos
 
-> [!note] Cards do admin, 21/12
-> Os cards de 07, 08, 09, 10, 15, 16, 17, 18, 21 e 22 receberam o texto e a data deste calendário. Os de 03, 05, 06, 11, 12, 13, 14, 19, 20 e 23 guardam o texto antigo da mesma pauta, em boa parte já publicado entre setembro e novembro, e não foram alterados. Para esses, o texto deste lote está só no arquivo `.txt`. Os posts 24 a 31 e os de marca não têm card.
+Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git, traz um diretório por post.
 
-## Semana 1, 21/12 a 23/12
+| Data | Post | Tema | Formato |
+|---|---|---|---|
+| 28/12 seg | 03 | Cronograma da casa de 250 m² | carrossel PDF |
+| 29/12 ter | I1 | Fim de ano da Berkahn | 2 fotos |
+| 30/12 qua | 06 | Construir em 2027 vale a pena | vídeo |
+| 04/01 seg | 07 | O que muda na construção em 2027 | foto |
+| 06/01 qua | I3 | Que empresa a gente quer ser | foto |
+| 08/01 sex | 14 | Calor e parede leve | vídeo |
+| 11/01 seg | 09 | Contrato, ART e cláusulas | carrossel PDF |
+| 13/01 qua | I4 | A equipe e o ambiente de obra | foto |
+| 15/01 sex | 18 | Chuva e calendário de obra | vídeo |
+| 18/01 seg | 11 | Quando não usar Light Steel Frame | foto |
+| 20/01 qua | I5 | Um ano da página | foto |
+| 22/01 sex | 12 | Light Steel Frame e alvenaria em 10 anos | vídeo |
+| 26/01 ter | 24 | Quanto tempo a parede segura o fogo | vídeo |
+| 27/01 qua | I6 | Mostrar o sistema a quem nunca viu | vídeo |
+| 29/01 sex | 32 | Custo por m² em 2027 | carrossel PDF |
+| 01/02 seg | 15 | IPTU depois da obra | foto |
+| 03/02 qua | I7 | Arquitetos e corretores | foto |
+| 05/02 sex | 23 | Quanto dura a casa | foto |
+| 10/02 qua | 17 | 20 pontos para fiscalizar a obra | carrossel PDF |
+| 11/02 qui | I8 | O que é entregar com qualidade | foto |
+| 12/02 sex | 20 | Ruído de passo como meta de contrato | vídeo |
+| 15/02 seg | 16 | Selic e taxa do financiamento | vídeo |
+| 17/02 qua | 05 | Casa de alto padrão, vão de 10 m | foto |
+| 19/02 sex | 21 | Subir um andar sobre a laje | foto |
+| 22/02 seg | 13 | Comparar propostas pelo escopo | foto |
+| 24/02 qua | I10 | Preço em três etapas antes da obra | carrossel PDF |
+| 26/02 sex | 10 | As seis camadas do piso | vídeo |
 
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 21/12 seg | 03 | Conta | Cronograma da casa de 250 m² | carrossel PDF | pronto |
-| 22/12 ter | I1 | Marca | Terminar 2026 em obra e levar o sistema a mais gente | 2 fotos da obra | pronto, reescrito em 21/12 |
-| 23/12 qua | 10 | Sistema | As seis camadas do piso | vídeo 3D | pronto |
-
-## Semana 2, 28/12 a 30/12
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 28/12 seg | 05 | Sistema | Casa de alto padrão, vão de 10 m | foto | pronto |
-| 29/12 ter | I2 | Marca | O ano da Berkahn e agradecimento | foto de Limeira ou dos sócios | texto pronto, falta foto |
-| 30/12 qua | 06 | Conta | Construir em 2027 vale a pena | vídeo, trena que mede a espera | refeito em 23/12, `graficos/06-construir-em-2027-vale-a-pena.mp4`; conferir Focus e INCC-M na véspera |
-
-## Semana 3, 04/01 a 08/01
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 04/01 seg | 07 | Conta | O que muda na construção em 2027 | foto | pronto |
-| 06/01 qua | I3 | Marca | Que empresa a gente quer ser | vídeo de um sócio, 45 s (V1); plano B foto | texto pronto, posicionamento aprovado em 22/12 |
-| 08/01 sex | 14 | Sistema | Calor e parede leve | vídeo, uma lâmpada por watt | refeito em 23/12, `graficos/14-steel-frame-esquenta-conforto-termico.mp4`; conferir zona climática no artigo |
-
-## Semana 4, 11/01 a 15/01
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 11/01 seg | 09 | Conta | Contrato, ART e cláusulas | carrossel PDF, 10 slides, o contrato fotografado | refeito em 22/12, `graficos/09-contrato-obra-art-rrt-cronograma.pdf` |
-| 13/01 qua | I4 | Marca | A equipe e o ambiente de obra | foto da equipe | texto pronto, falta autorização de imagem |
-| 15/01 sex | 18 | Sistema | Chuva e calendário de obra | vídeo, a chuva de cada mês em vasos | refeito em 23/12, `graficos/18-obra-epoca-de-chuva-steel-frame.mp4` |
-
-## Semana 5, 18/01 a 22/01
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 18/01 seg | 11 | Sistema | Quando não usar Light Steel Frame | foto | pronto |
-| 20/01 qua | I5 | Marca | Um ano da página | foto dos sócios | texto pronto, falta foto |
-| 22/01 sex | 12 | Conta | Light Steel Frame e alvenaria em 10 anos | vídeo, fardo de perfis que diminui | refeito em 23/12, `graficos/12-steel-frame-vs-alvenaria.mp4`; texto pronto, aprovar as premissas |
-
-## Semana 6, 26/01 a 29/01
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 26/01 ter | 24 | Sistema | Fogo: quanto tempo a parede segura | vídeo, a parede em corte com o fogo de um lado | refeito em 23/12, `graficos/24-steel-frame-fogo-incendio.mp4`; texto corrigido em 22/12 (dispensa até 750 m²) |
-| 27/01 qua | I6 | Marca | Mostrar o sistema a quem nunca viu | vídeo da obra, 40 s (V2) | texto pronto; plano B pronto em 23/12, `graficos/I6-mostrar-o-sistema.mp4`, com fotos reais. Se a obra for gravada até 22/01, entra a gravação |
-| 29/01 sex | 32 | Conta | Custo por m² em 2027 | carrossel PDF, 7 slides, maquete de 1 m² | refeito em 22/12, `graficos/32-custo-steel-frame-m2-2027.pdf`; só publicar depois da edição 2027 do artigo no ar |
-
-## Semana 7, 01/02 a 05/02
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 01/02 seg | 15 | Conta | IPTU depois da obra | foto | pronto |
-| 03/02 qua | I7 | Marca | Trabalhar junto com arquitetos e corretores | foto de Limeira | texto pronto |
-| 05/02 sex | 23 | Sistema | Quanto dura a casa | foto | pronto |
-
-## Semana 8, 10/02 a 12/02 (Carnaval)
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 10/02 qua | 17 | Conta | 20 pontos para fiscalizar a obra | carrossel PDF, 9 slides, foto com o ponto marcado | refeito em 22/12, `graficos/17-checklist-fiscalizar-obra-steel-frame.pdf`; depende de publicar o artigo em 25/01, já guardado como rascunho no admin |
-| 11/02 qui | I8 | Marca | O que é entregar com qualidade | fotos do avanço da obra | texto pronto, faltam fotos |
-| 12/02 sex | 20 | Sistema | Ruído de passo como meta de contrato | vídeo, a máquina do ensaio em dois pisos | refeito em 23/12, `graficos/20-acustica-entrepiso-steel-frame.mp4` |
-
-## Semana 9, 15/02 a 19/02
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 15/02 seg | 16 | Conta | Selic e taxa do financiamento | vídeo, passarela de concreto e deck de madeira | refeito em 23/12, `graficos/16-selic-2027-financiamento-construcao.mp4`; texto cortado, atualizar números depois do Copom de 27/01 (listas SELIC e CREDITO em `fontes/16.mjs`) |
-| 17/02 qua | I9 | Marca | Quem faz a Berkahn | vídeo dos três sócios, 60 s (V3) | texto pronto, falta gravar |
-| 19/02 sex | 21 | Sistema | Subir um andar sobre a laje | foto | pronto |
-
-## Semana 10, 22/02 a 26/02
-
-| Data | Post | Linha | Tema | Formato | Situação |
-|---|---|---|---|---|---|
-| 22/02 seg | 13 | Conta | Comparar propostas pelo escopo | foto | pronto, trocar pelo CUB mais recente |
-| 24/02 qua | I10 | Marca | Preço em três etapas antes da obra | carrossel PDF quadrado, 6 slides, maquete que ganha detalhe | refeito em 22/12, `graficos/I10-preco-em-tres-etapas.pdf` |
-| 26/02 sex | 25 | Sistema | O prédio de 10 andares no teste de terremoto | vídeo, o prédio na mesa que treme | refeito em 23/12, `graficos/25-steel-frame-terremoto-teste-cfs10.mp4` |
+> [!note] Março
+> As tabelas abaixo continuam valendo. O texto é o `NN-<data>.txt` desta pasta, e os de marca começam com `I`.
 
 ## Semana 11, 01/03 a 05/03
 
@@ -114,7 +65,7 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
 | 08/03 seg | 19 | Conta | Revenda e avaliação do banco | foto | texto pronto, falta foto de casa pronta |
-| 10/03 qua | I12 | Marca | Mulheres na construção | foto real | pauta, só com uma profissional real contando a própria história |
+| 10/03 qua | 25 | Sistema | O prédio de 10 andares no teste de terremoto | vídeo | pronto; o I12 entra no lugar se houver uma profissional real |
 | 12/03 sex | 27 | Sistema | NBR 16970, a norma do Light Steel Frame | vídeo, o perfil passa por três gabaritos | refeito em 23/12, `graficos/27-normas-light-steel-frame-brasil.mp4` |
 
 ## Semana 13, 15/03 a 19/03
@@ -140,27 +91,9 @@ São 44 posts: 30 até 26/02 e 14 em março. O painel do LinkedIn mostra 01, 02 
 | 29/03 seg | 08 | Conta | Orçamento antigo corrigido pelo CUB | vídeo quadrado, dois contadores | refeito em 23/12, `graficos/08-preco-steel-frame-cub-incc-2023-2026.mp4`; atualizar com o CUB de fevereiro (lista PONTOS em `fontes/08.mjs`) |
 | 31/03 qua | I15 | Marca | O primeiro trimestre da Berkahn | vídeo de um sócio, 45 s (V6) | texto pronto, ajustar ao que for dito |
 
-## Blog, um movimento por semana
+## Blog
 
-Em 23/12 os textos de janeiro a março ficaram prontos. Estão guardados no admin, menos os dois que não têm card. O artigo no ar só muda com o "Aprovo" do Bruno. A ordem saiu das buscas de 22/09 a 20/12: o radier e a parede por cômodo entraram em páginas que o Google já mostra, porque abrir outras faria as nossas páginas disputarem a mesma busca.
-
-| Quando | Página | O que muda | Pauta |
-|---|---|---|---|
-| **no ar em 23/12** | construir-em-2027-vale-a-pena | data da CBS corrigida para 1º de março. Recebe o post 06 em 30/12 | e5126d1a |
-| **no ar em 23/12** | tendencias-construcao-2027 | data da CBS corrigida. Recebe o post 07 em 04/01 | b443ce0f |
-| **no ar em 23/12** | reforma-tributaria-empreitada-incorporacao | data, alíquota de 5,25% em 2027 e regime especial de 2,08%. Serve ao post 28. Falta a leitura de um contador e a decisão do Plenário do STF, a partir de fevereiro | df7906d4 |
-| **no ar em 23/12** | quanto-custa-projeto-casa e entrada-financiamento-construcao | título e descrição com número; projeto vira edição 2027 (12 mil impressões, CTR de 0,3%) | 0fbdbc5d e 39c936e8 |
-| 11/01 | custo-steel-frame-m2-2026 | edição 2027, já aprovada. Conferir se saíram o índice Arquitecasa e o CUB de dezembro e rodar `pauta.mjs publicar` | 0197a729 |
-| 18/01 | fundacao-steel-frame e fundacao-steel-frame-vs-alvenaria | a primeira passa a responder "radier para steel frame" e "preço fundação"; as duas têm erro técnico no ar | f734a591; a segunda não tem card |
-| 25/01 | checklist-fiscalizar-obra-steel-frame | publicar o rascunho, serve ao post 17 | 3228a4d7 |
-| **no ar em 23/12** | anatomia-parede-steel-frame | espessura, camadas e o que muda por cômodo (ideia do Bertevas); responde "parede steel frame", com mais de 1.200 impressões | a53ddbe1 |
-| 08/02 | steel-frame-laje-de-concreto | responde "laje steel frame", com mais de 1.200 impressões, e entrega "laje seca" para a página própria | não tem card |
-| 15/02 | steel-frame-vantagens-desvantagens | abertura e tabela para "vantagens e desvantagens", posição 17 | 09e83ca8 |
-| 22/02 | ence-obrigatoria-etiqueta-eficiencia-casa | publicar o rascunho, serve ao post 22 | 181cfeae |
-| 08/03 | steel-frame-comercial-loja-escritorio | publicar o rascunho, com CUB e FipeZAP mais recentes | a66a5dba |
-| 29/03 | balanço do trimestre | relatório `/performance`, decide abril | |
-
-O telhado ganhou título novo em 11/12 e fica como está até ter um mês de dados. A pauta f52ed1a2 (parede por cômodo) foi atendida dentro da página da parede e pode ser arquivada. Correções pequenas em outros sete artigos foram aplicadas em 23/12, com o Aprovo do Bruno: peso da alvenaria, links que davam 404 e uma data da CBS. O texto de antes e de depois está em `dados/errata-2026-12-23.json`. O peso antigo ainda está no ar em três artigos, e sai quando os textos novos deles forem publicados: radier, comparativa de fundação e laje.
+Em 25/12 o Bruno pediu tudo no ar, e saíram os nove textos que estavam guardados: ENCE, checklist, loja, radier, comparativa de fundação, laje, vantagens, custo 2027 e a conta de 10 anos com alvenaria. As correções de fogo, vida útil e "construir em 2027" também foram aplicadas. Falta só o balanço de 29/03, com `/performance`.
 
 Seguem pedidos ao Search Console: `laje-seca-steel-frame`, `iptu-2027-sao-paulo-casa-nova` e `contrato-obra-art-rrt-cronograma` continuam fora do índice.
 

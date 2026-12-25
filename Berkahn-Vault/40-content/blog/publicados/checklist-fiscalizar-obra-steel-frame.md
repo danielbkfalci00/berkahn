@@ -1,16 +1,16 @@
 ---
 tipo: draft-content
 criado: 2026-12-11
-atualizado: 2026-12-22
+atualizado: 2026-12-25
 tags:
   - project/blog
   - status/draft
   - domain/steel-frame
 ai_summary: "Pauta 3228a4d7. Checklist de 20 pontos para o dono fiscalizar obra em Light Steel Frame sem ser engenheiro, em cinco etapas (documentação, fundação, estrutura, fechamento e instalações, acabamento), cada um comparado com um documento. Fontes: Lei 6.496/1977, NBR 16970 (2022), NBR 15253, DATecs SINAT (0,8 mm, Z275/Z350), NBR 15575. Berkahn só como proposta de plano de inspeção, sem obra própria."
-status: draft
+status: published
 projeto: blog
 slug: checklist-fiscalizar-obra-steel-frame
-data_publicacao: 2027-02-10
+data_publicacao: 2026-12-25
 title: "Checklist de 20 pontos para fiscalizar sua obra em steel frame"
 seo_title: "Checklist para fiscalizar obra em steel frame: 20 pontos"
 description: "Checklist para fiscalizar obra em Light Steel Frame sem ser engenheiro: 20 pontos em cinco etapas, da ART ao acabamento, antes que a parede seja fechada."
@@ -31,6 +31,7 @@ contextos_aplicados:
   - steel-frame-domain
   - article-pipeline
 material_visual_slug: cover.webp
+supabase_id: d07ec6e8-d029-439b-9630-e0be83a3cdfa
 ---
 
 Para fiscalizar uma obra em Light Steel Frame sem ser engenheiro, o dono precisa conferir 20 pontos distribuídos em cinco etapas, da documentação ao acabamento. Nenhum deles exige cálculo. Todos dependem de comparar o que está no canteiro com o que está no projeto, na ART e nas normas da ABNT antes que a etapa seguinte esconda o erro.
