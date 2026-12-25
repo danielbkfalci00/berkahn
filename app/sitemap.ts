@@ -6,6 +6,9 @@ import { isExcludedFromSitemap } from "@/lib/seo/thin-content";
 
 const BASE_URL = "https://www.berkahn.com.br";
 
+// Sem isto o sitemap só muda no deploy, e artigo publicado pelo admin fica de fora.
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 1. Dynamic articles from Supabase
   const supabase = createPublicClient();

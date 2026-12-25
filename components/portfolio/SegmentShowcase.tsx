@@ -46,39 +46,6 @@ export function SegmentShowcase({ onSegmentClick }: SegmentShowcaseProps) {
             />
           ))}
         </div>
-
-        {/* Bottom Stats Row */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.4, ease: [0.19, 1, 0.22, 1] }}
-          className="mt-lg flex flex-wrap justify-center gap-8 md:gap-16"
-        >
-          <div className="text-center">
-            <span className="block text-3xl md:text-4xl font-heading font-bold text-black">
-              155+
-            </span>
-            <span className="text-black-50 text-sm uppercase tracking-wider">
-              Projetos Totais
-            </span>
-          </div>
-          <div className="text-center">
-            <span className="block text-3xl md:text-4xl font-heading font-bold text-black">
-              25
-            </span>
-            <span className="text-black-50 text-sm uppercase tracking-wider">
-              Anos de Mercado
-            </span>
-          </div>
-          <div className="text-center">
-            <span className="block text-3xl md:text-4xl font-heading font-bold text-black">
-              50mil
-            </span>
-            <span className="text-black-50 text-sm uppercase tracking-wider">
-              m² Construídos
-            </span>
-          </div>
-        </motion.div>
       </div>
     </section>
   );

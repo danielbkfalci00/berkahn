@@ -3,11 +3,11 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Portfolio | Berkahn Construtora Steel Frame",
   description:
-    "Veja os projetos realizados pela Berkahn em Light Steel Frame: casas, galpões, escritórios e reformas em São Paulo e região.",
+    "Modelos de casas e usos do Light Steel Frame em projetos residenciais, comerciais e industriais. Fale com a Berkahn, construtora em São Paulo.",
   openGraph: {
     title: "Portfolio | Berkahn Construtora Steel Frame",
     description:
-      "Veja os projetos realizados pela Berkahn em Light Steel Frame: casas, galpões, escritórios e reformas em São Paulo e região.",
+      "Modelos de casas e usos do Light Steel Frame em projetos residenciais, comerciais e industriais. Fale com a Berkahn, construtora em São Paulo.",
     url: "https://www.berkahn.com.br/portfolio",
     siteName: "Construtora Berkahn",
     type: "website",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Portfolio | Berkahn Construtora Steel Frame",
     description:
-      "Veja os projetos realizados pela Berkahn em Light Steel Frame: casas, galpões, escritórios e reformas em São Paulo e região.",
+      "Modelos de casas e usos do Light Steel Frame em projetos residenciais, comerciais e industriais. Fale com a Berkahn, construtora em São Paulo.",
     images: ["/images/Compartilhamento/og-image.webp"],
   },
   alternates: {

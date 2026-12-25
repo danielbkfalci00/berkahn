@@ -41,13 +41,6 @@ export function SegmentCard({ segment, index, onClick }: SegmentCardProps) {
 
       {/* Content */}
       <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-end">
-        {/* Project Count */}
-        <motion.span
-          className="text-white/60 text-sm font-medium tracking-wider uppercase mb-2 transition-transform duration-500 group-hover:-translate-y-2"
-        >
-          {segment.projectCount}+ Projetos
-        </motion.span>
-
         {/* Segment Name */}
         <h3 className="text-white font-heading font-bold text-2xl md:text-3xl lg:text-4xl tracking-tight transition-transform duration-500 group-hover:-translate-y-2">
           {segment.name}
