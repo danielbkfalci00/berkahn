@@ -34,9 +34,9 @@ export const SEGMENT_SOLUTIONS: SegmentSolution[] = [
     tabLabel: "Industrial",
     title: "Galpões, centros de distribuição e áreas técnicas",
     description:
-      "Estrutura que pesa entre 60 e 100 kg/m², resultando em fundações mais simples e econômicas. Modularidade que permite expansão futura com intervenções mínimas. Sistemas híbridos com aço laminado para vãos amplos e cargas pesadas.",
+      "Estrutura mais leve, que reduz a carga na fundação, a confirmar no projeto. Modularidade que permite expansão futura com intervenções mínimas. Sistemas híbridos com aço laminado para vãos amplos e cargas pesadas.",
     paragraphs: [
-      "No contexto industrial, a equação é direta: quanto mais rápido o galpão fica pronto, mais cedo ele opera. O LSF entrega essa velocidade com um benefício adicional significativo. O peso reduzido da estrutura, entre 60 e 100 kg/m² contra 1.200 a 1.500 kg/m² da construção convencional, resulta em fundações mais simples e mais econômicas.",
+      "No contexto industrial, a equação é direta: quanto mais rápido o galpão fica pronto, mais cedo ele opera. O LSF entrega essa velocidade com um benefício adicional: a estrutura mais leve reduz a carga na fundação, a confirmar no projeto. Como referência, a parede externa pronta pesa cerca de 44 kg por m² em Steel Frame e cerca de 180 kg por m² em bloco cerâmico de 14 cm com reboco.",
       "Para centros de distribuição e áreas logísticas, a modularidade do sistema é outro fator relevante. A estrutura pode ser projetada para expansão futura, permitindo que o espaço cresça junto com a operação sem a necessidade de intervenções pesadas na estrutura original. A previsibilidade do processo industrializado também importa em projetos industriais, onde atrasos no cronograma se traduzem diretamente em prejuízo operacional.",
       "Para projetos de maior porte ou com exigências estruturais específicas, como vãos livres amplos ou cargas pesadas, a Berkahn trabalha com sistemas híbridos que combinam LSF com aço laminado e concreto armado, mantendo a eficiência do processo industrializado onde ele é mais vantajoso.",
     ],
@@ -62,10 +62,10 @@ export const SEGMENT_SOLUTIONS: SegmentSolution[] = [
     tabLabel: "Reformas",
     title: "Ampliação de fábricas e retrofit comercial",
     description:
-      "Leveza estrutural (60–100 kg/m²) que permite ampliações sem reforço de fundação. Construção a seco elimina poeira e entulho que paralisam operações. Cronograma integrado aos turnos e restrições operacionais do cliente.",
+      "Estrutura leve, que facilita ampliar o prédio existente, com avaliação de engenheiro sobre a laje e a fundação. Construção a seco elimina poeira e entulho que paralisam operações. Cronograma integrado aos turnos e restrições operacionais do cliente.",
     paragraphs: [
       "Reformar ou ampliar uma operação em funcionamento é um desafio que vai além da engenharia. Envolve manter a produção rodando, minimizar o impacto nos funcionários e nos clientes, e cumprir prazos que geralmente são definidos por necessidades operacionais.",
-      "O Steel Frame é particularmente vantajoso nesse cenário. A leveza da estrutura (60 a 100 kg/m²) permite ampliações sobre estruturas existentes sem reforço de fundação na maioria dos casos. A construção a seco elimina a poeira e o entulho que paralisam operações. E a velocidade de montagem reduz o período de transtorno ao mínimo.",
+      "O Steel Frame é particularmente vantajoso nesse cenário. A estrutura leve facilita ampliar sobre construções existentes, e um engenheiro avalia antes se a laje e a fundação precisam de reforço. A construção a seco elimina a poeira e o entulho que paralisam operações. E a velocidade de montagem reduz o período de transtorno ao mínimo.",
       "A Berkahn executa reformas e expansões corporativas com planejamento integrado à operação do cliente. O cronograma é construído levando em conta turnos, períodos de menor movimento e restrições operacionais, de modo que a obra cause o menor impacto possível no negócio.",
     ],
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",

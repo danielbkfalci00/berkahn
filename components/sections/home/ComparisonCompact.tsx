@@ -8,18 +8,18 @@ import { COMPARISON_DATA } from "@/lib/lsf-data";
 
 /**
  * As quatro medidas do comparativo, todas em que menor é melhor. `lsfMid` e
- * `traditionalMid` são o meio de cada faixa publicada em COMPARISON_DATA e só
- * servem para o comprimento das barras; na tela o texto continua mostrando a
- * faixa inteira, como está nos dados.
+ * `traditionalMid` são o meio de cada faixa publicada em COMPARISON_DATA (ou o
+ * valor único, no peso da parede) e só servem para o comprimento das barras; na
+ * tela o texto continua mostrando o que está nos dados.
  */
 const FEATURED = [
   { category: "Tempo de Obra", label: "Tempo de obra", lsfMid: 4.5, traditionalMid: 10 },
   { category: "Desperdício de Material", label: "Desperdício de material", lsfMid: 5, traditionalMid: 27.5 },
   { category: "Precisão Dimensional", label: "Erro dimensional", lsfMid: 1.5, traditionalMid: 15 },
-  { category: "Peso Estrutural", label: "Peso da estrutura", lsfMid: 80, traditionalMid: 1350 },
+  { category: "Peso da Parede Externa", label: "Peso da parede externa", lsfMid: 44, traditionalMid: 180 },
 ];
 
-// Barras abaixo disso somem na tela; o peso do LSF é ~6% do convencional.
+// Barras abaixo disso somem na tela.
 const MIN_BAR = 0.04;
 
 /**

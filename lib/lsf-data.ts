@@ -172,12 +172,12 @@ export const BENEFITS: Benefit[] = [
   },
   {
     icon: "weight",
-    title: "Estrutura Leve",
+    title: "Parede leve",
     stat: 4,
     suffix: "x",
     description: "Mais leve que alvenaria",
     details:
-      "Peso médio de 250kg/m² contra 1000kg/m² da alvenaria. Reduz custos com fundação e permite construção em terrenos com menor capacidade de carga.",
+      "A parede externa pronta pesa cerca de 44 kg/m², contra cerca de 180 kg/m² na de bloco cerâmico de 14 cm com reboco. Isso reduz a carga na fundação, a confirmar no projeto.",
   },
   {
     icon: "precision",
@@ -213,8 +213,8 @@ export const TECHNICAL_SPECS: SpecCategory[] = [
         value: "Até 60% vs. alvenaria convencional",
       },
       {
-        label: "Peso Próprio da Estrutura",
-        value: "60-100 kg/m² (vs. 1200 kg/m² alvenaria)",
+        label: "Peso da Parede Externa Pronta",
+        value: "≈ 44 kg/m² (vs. ≈ 180 kg/m² em bloco cerâmico de 14 cm com reboco)",
       },
       {
         label: "Tempo de Cura",
@@ -375,9 +375,11 @@ export const COMPARISON_DATA: ComparisonItem[] = [
     winner: "lsf",
   },
   {
-    category: "Peso Estrutural",
-    lsf: "60-100 kg/m\u00b2",
-    traditional: "1200-1500 kg/m\u00b2",
+    // Parede externa pronta nos dois sistemas. LSF: 44,3 kg/m² (UFSM, 2014, parede P3).
+    // Bloco cerâmico de 14 cm com reboco: 180 kg/m² (CBIC, guia da NBR 15575, 2013).
+    category: "Peso da Parede Externa",
+    lsf: "≈ 44 kg/m²",
+    traditional: "≈ 180 kg/m²",
     winner: "lsf",
   },
   {
@@ -593,7 +595,7 @@ export const LSF_FAQ: FAQItem[] = [
   {
     question: "É possível fazer reformas e ampliações em uma casa Steel Frame?",
     answer:
-      "Por ser um sistema construtivo a seco, ampliações e reformas são mais limpas e rápidas que na alvenaria. Uma placa de gesso pode ser aberta com estilete, sem necessidade de demolição. Paredes não estruturais podem ser removidas ou reposicionadas facilmente. Adicionar um segundo pavimento é especialmente vantajoso porque as paredes em Steel Frame pesam aproximadamente 40 kg/m², quatro vezes menos que alvenaria, o que significa que a fundação existente pode frequentemente suportar a ampliação sem reforço. Durante reformas, os moradores podem muitas vezes continuar habitando o imóvel.",
+      "Por ser um sistema construtivo a seco, ampliações e reformas são mais limpas e rápidas que na alvenaria. Uma placa de gesso pode ser aberta com estilete, sem necessidade de demolição. Paredes não estruturais podem ser removidas ou reposicionadas facilmente. Adicionar um segundo pavimento é especialmente vantajoso porque a parede externa pronta em Steel Frame pesa cerca de 44 kg/m², perto de um quarto da parede de bloco cerâmico de 14 cm com reboco. A carga extra sobre a construção existente é menor, e um engenheiro avalia antes se a laje e a fundação precisam de reforço. Durante reformas, os moradores podem muitas vezes continuar habitando o imóvel.",
   },
   {
     question: "O Steel Frame funciona em regiões litorâneas?",

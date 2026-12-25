@@ -103,7 +103,7 @@ export default function ComercialIndustrialPage() {
               {
                 "@type": "Offer",
                 itemOffered: { "@type": "Service", name: "Reformas Corporativas" },
-                description: "Ampliações de fábricas e retrofit: leveza permite ampliação sem reforço estrutural.",
+                description: "Ampliações de fábricas e retrofit: a estrutura leve facilita ampliar, com avaliação de engenheiro.",
               },
             ],
           },

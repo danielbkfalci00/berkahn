@@ -129,7 +129,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "É possível fazer reformas e ampliações depois?",
         answer:
-          "Por ser um sistema construtivo a seco, ampliações e reformas são **mais limpas e rápidas** que na alvenaria. Uma placa de gesso pode ser aberta com estilete, sem necessidade de demolição. Paredes não estruturais podem ser removidas ou reposicionadas facilmente. Adicionar um segundo pavimento é especialmente vantajoso porque as paredes em Steel Frame pesam aproximadamente **40 kg/m²**, quatro vezes menos que alvenaria, o que significa que a fundação existente pode frequentemente suportar a ampliação **sem reforço**. Durante reformas, os moradores podem muitas vezes continuar habitando o imóvel.",
+          "Por ser um sistema construtivo a seco, ampliações e reformas são **mais limpas e rápidas** que na alvenaria. Uma placa de gesso pode ser aberta com estilete, sem necessidade de demolição. Paredes não estruturais podem ser removidas ou reposicionadas facilmente. Adicionar um segundo pavimento é especialmente vantajoso porque a parede externa pronta em Steel Frame pesa cerca de **44 kg/m²**, perto de um quarto da parede de bloco cerâmico de 14 cm com reboco. A carga extra sobre a construção existente é menor, e um **engenheiro avalia antes** se a laje e a fundação precisam de reforço. Durante reformas, os moradores podem muitas vezes continuar habitando o imóvel.",
       },
       {
         question: "O Steel Frame funciona em regiões litorâneas?",
