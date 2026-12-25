@@ -201,7 +201,7 @@ export default function LSFPage() {
         <div className="container">
           <RevealOnScroll>
             <h2 className="headline-md text-center mb-12">
-              Projetos em Light Steel Frame
+              O que dá para construir
             </h2>
           </RevealOnScroll>
 
@@ -216,7 +216,7 @@ export default function LSFPage() {
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
               />
               <div className="absolute inset-0 bg-black-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                <p className="text-white font-heading text-xl">Residência Contemporânea 180m²</p>
+                <p className="text-white font-heading text-xl">Residência Contemporânea</p>
               </div>
             </div>
 
@@ -242,7 +242,7 @@ export default function LSFPage() {
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
               />
               <div className="absolute inset-0 bg-black-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                <p className="text-white font-heading text-xl">Sobrado Moderno 250m²</p>
+                <p className="text-white font-heading text-xl">Sobrado Moderno</p>
               </div>
             </div>
 
