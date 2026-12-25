@@ -2,7 +2,11 @@
 // Berkahn-Vault/30-prompts/linkedin-post.md (LOCKED) antes de gravar na pauta.
 //
 // Uso:
-//   node scripts/conteudo/check-linkedin.mjs <arquivo.txt>
+//   node scripts/conteudo/check-linkedin.mjs <arquivo.txt> [--institucional]
+//
+// --institucional: post de obra ou de empresa, sem artigo. Dispensa URL/UTM (mas
+// confere a UTM se houver URL) e a menção a Light Steel Frame, que não pode ser
+// forçada em obra que não é de LSF.
 //
 // O arquivo deve conter o post inteiro como vai para o LinkedIn: corpo, a URL
 // numa linha própria e as hashtags na última linha. A contagem de palavras
@@ -17,7 +21,8 @@
 
 import fs from 'node:fs';
 
-const arquivo = process.argv[2];
+const institucional = process.argv.includes('--institucional');
+const arquivo = process.argv.slice(2).find((a) => !a.startsWith('--'));
 if (!arquivo) {
   console.error('uso: node scripts/conteudo/check-linkedin.mjs <arquivo.txt>');
   process.exit(2);
@@ -50,7 +55,7 @@ L(!/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(corpo), 'sem emoji');
 L(!/:\s*$/m.test(corpo), 'sem dois pontos como recurso estilístico');
 
 // --- terminologia LSF ----------------------------------------------------
-L(corpo.includes('Light Steel Frame'), 'Light Steel Frame por extenso na primeira menção');
+L(institucional || corpo.includes('Light Steel Frame'), 'Light Steel Frame por extenso na primeira menção');
 const soltos = [...corpo.matchAll(/Steel Frame/g)]
   .filter((m) => corpo.slice(Math.max(0, m.index - 6), m.index) !== 'Light ');
 L(soltos.length === 0, `sem "Steel Frame" solto no corpo (${soltos.length})`);
@@ -68,6 +73,16 @@ L(!/Você sabia|Nos últimos anos|Vamos falar sobre|quase ninguém|genuinamente|
   'sem clichê de IA');
 L(!/E você[,?]/i.test(corpo), 'sem convite vazio de opinião');
 L(!/incrível|revolucionári|game changer|divisor de águas/i.test(corpo), 'sem superlativo vazio');
+
+// --- institucional é marca, não legenda de obra --------------------------
+// Reprovado pelo Bruno em 2026-12-21: o I1 narrava guia, laser e montante. O
+// post institucional fala de quem a Berkahn é; a foto só ilustra.
+if (institucional) {
+  const TERMOS_DE_CANTEIRO = /\b(guias?|montantes?|laser|trena|parafus\w+|argamassa|contrapiso|rodap[ée]|entulho|cavalete)\b/gi;
+  const tecnicos = [...new Set((corpo.match(TERMOS_DE_CANTEIRO) || []).map((t) => t.toLowerCase()))];
+  L(tecnicos.length <= 1, `institucional fala da marca, sem narrar serviço de obra (${tecnicos.join(', ') || 'nenhum termo de canteiro'})`);
+  L(!/n(?:a|esta) (?:primeira|segunda|terceira) foto|nesta foto/i.test(corpo), 'institucional não descreve a foto');
+}
 
 // --- ritmo ---------------------------------------------------------------
 // Duas curtas seguidas no mesmo parágrafo soam a manifesto.
@@ -97,13 +112,13 @@ L(impacto.length === 0,
 
 // --- hashtags e UTM ------------------------------------------------------
 const tags = (raw.match(/^#\S.*$/m) || [''])[0].split(/\s+/).filter(Boolean);
-L(tags.length >= 3 && tags.length <= 5 && tags.includes('#LightSteelFrame'),
+L(tags.length >= 3 && tags.length <= 5 && (institucional || tags.includes('#LightSteelFrame')),
   `hashtags (${tags.length}): ${tags.join(' ') || 'nenhuma'}`);
 
 const url = (raw.match(/^https?:\/\/\S+$/m) || [''])[0];
-L(Boolean(url), url ? 'URL do artigo em linha própria' : 'URL do artigo ausente');
-L(url.includes('utm_source=linkedin') && url.includes('utm_medium=social')
-  && url.includes('utm_campaign=post-organico'), 'UTM na convenção do vault');
+L(institucional || Boolean(url), url ? 'URL do artigo em linha própria' : 'URL do artigo ausente');
+L((institucional && !url) || (url.includes('utm_source=linkedin') && url.includes('utm_medium=social')
+  && url.includes('utm_campaign=post-organico')), 'UTM na convenção do vault');
 
 // Continuidade é semântica e não cabe num regex confiável. O gate deixa visível
 // o teste humano obrigatório para não transformar saída 0 em falsa aprovação.

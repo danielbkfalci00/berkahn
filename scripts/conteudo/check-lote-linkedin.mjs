@@ -94,7 +94,14 @@ L(hookRep.length === 0,
 const noBlog = posts.filter((p) => /\bno blog\b/i.test(p.cta));
 L(noBlog.length <= Math.ceil(n * 0.6), `"no blog" no CTA: ${noBlog.length}/${n} (e a formulacao natural, mas nao pode ser unanime)`);
 
-// --- 6. folga de extensao ------------------------------------------------
+// --- 6. hook no molde "quem X costuma Y" ---------------------------------
+// Apontado em 2026-12-21: 12 de 23 posts tinham "costuma", quase sempre para
+// atribuir um erro ao leitor e corrigir na frase seguinte. O Bruno le isso como
+// texto de ChatGPT.
+const costuma = posts.filter((p) => /\bcostumam?\b/i.test(p.hook));
+L(costuma.length <= Math.ceil(n * 0.1), `hooks com "costuma": ${costuma.length}/${n} (maximo ${Math.ceil(n * 0.1)})${costuma.length ? ' -> ' + costuma.map((p) => p.nome).join(', ') : ''}`);
+
+// --- 7. folga de extensao ------------------------------------------------
 // Post colado no teto de 180 nao aceita nenhuma edicao futura sem quebrar o
 // gate individual. Isso e divida, nao defeito, entao so informa.
 const palavras = arquivos.map((f, i) => {

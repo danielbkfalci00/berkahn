@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-14
-atualizado: 2026-12-14
+atualizado: 2026-12-21
 tags:
   - project/blog
   - project/linkedin
@@ -13,10 +13,16 @@ projeto: blog
 
 # Handoff 2026-12-14: conteúdo de dezembro a fevereiro
 
+> [!danger] Histórico desde 23/12/2026
+> O handoff que vale é [[handoff-2026-12-23-conteudo-site]]. Esta nota guarda só o que foi feito e decidido até 14/12.
+
+> [!warning] Datas substituídas em 21/12/2026
+> O calendário que vale é `40-content/linkedin/2026-12-a-2027-02/calendario.md`: 3 posts por semana, com institucionais. A tabela, o "Por onde começar" e as datas abaixo ficam como histórico. Pautas, bloqueios e revalidações continuam valendo.
+
 > [!tip] Por onde começar
-> 1. **23/12, post 19 (revenda):** falta a foto de casa pronta. O Bruno gera no Codex com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`. Quando sair, escolher a melhor, conferir o recorte 1080x1350 e entregar com o texto `19-2026-12-23.txt`. O banco foi revisto e não tem foto que sirva.
-> 2. **28/12 e 30/12, posts 05 e 06:** conferir os números antes (ver Revalidar).
-> 3. **04/01 e 07/01, posts 07 e 08:** conferir as fontes e publicar os dois artigos antes da data de cada post. Faltam também os artigos 17 e 22.
+> 1. **23/12, post 19 (revenda):** falta a foto de casa pronta. O Bruno gera no Codex com `prompts/casa-steel-frame-valoriza-revenda.prompt.txt`. Quando sair, escolher a melhor, conferir o recorte 1080x1350 e entregar com o texto `19-2027-03-08.txt`. O banco foi revisto e não tem foto que sirva.
+> 2. **28/12 e 30/12, posts 05 e 06:** em 14/12 o 05 passou para o CUB R1-A de novembro (R$ 3.270,32, cerca de R$ 981 mil para 300 m²) e o Focus do 06 seguia em 13%. Falta: R1-A no PDF oficial, patch do artigo 05 (`notas/05.md`), Focus de 21 e 28/12 e INCC-M de dezembro.
+> 3. **Feito em 14/12:** artigos 07 e 08 conferidos e publicados (ver Feito). Faltam os artigos 17 e 22, e o vídeo do gráfico 08 refeito precisa ser reenviado ao Bruno.
 > 4. **11/01, post 09:** fazer a arte do carrossel.
 
 ## Situação em 14/12/2026, fim do dia
@@ -28,7 +34,7 @@ projeto: blog
 | 04 telhado | 18/12 | **agendado pelo Bruno** |
 | 03 cronograma | 21/12 | carrossel aprovado e entregue, falta ele agendar |
 | 19 revenda | 23/12 | texto pronto, falta a foto |
-| 05 alto padrão | 28/12 | texto entregue, conferir o CUB antes |
+| 05 alto padrão | 28/12 | texto atualizado com o CUB de novembro em 14/12, **reenviar ao Bruno** |
 | 06 vale a pena em 2027 | 30/12 | texto e vídeo entregues, conferir Focus e INCC-M antes |
 
 Agendamento confirmado no chat, sem URL. Os cards só recebem data de publicação depois que o post sair.
@@ -67,6 +73,11 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 - Entregues ao Bruno no chat: textos 01 a 06, os 9 vídeos de gráfico e o PDF do carrossel 03. **Faltam entregar os textos 07 a 23 e as fotos.** O 19 vai antes, por causa de 23/12.
 - O Bruno agendou o vídeo do telhado sem apontar problema. Os outros vídeos e o PDF não foram testados por nós no LinkedIn. Subir o MP4: o GIF horizontal deixa um rastro leve.
 
+- Em 14/12, à tarde, os artigos 07 e 08 foram publicados depois de conferidos na fonte. Ambos respondem 200.
+  - **08:** o artigo chamava de INCC-M a série 192 do BC, que é o INCC-DI. Passou para a SGS 7456 (INCC-M): acumulado de 23,8% (era 23,7%), base 100 de 109,5, 116,2 e 123,8, e 12 meses de 6,8% (era 6,6%). A série do CUB bate com as notas oficiais do SindusCon-SP: 2024 +4,17%, 2025 +4,14%, 2026 até novembro +5,82%, junho/26 +2,24%. Post e gráfico 08 foram refeitos.
+  - **07:** a confiança da FGV estava errada. O ICST caiu 4,9 pontos para 85,8, e 84,9 é o componente de expectativas. "Menor desde junho de 2020" vale só para a tendência dos negócios. Também mudaram: o custo da jornada, de "até 7%" para "de 6% a 7%" (Folha); "médio padrão" para "classe média"; a CBIC, que citou a jornada entre os desafios sem chamar 2027 de desfavorável; e a FAQ da CBS, com a alíquota de referência de 10,5% aprovada pelo Senado em 09/12. Post 07 corrigido.
+  - O conteúdo publicado sai do campo `content` do JSON, que pode divergir do `.md`. Comparar os dois antes de produzir.
+
 ## Calendário
 
 | # | Data | Artigo | Pauta | Peça | Estado do blog |
@@ -77,8 +88,8 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 | 04 | 18/12, agendado pelo Bruno | telhado-steel-frame-tipos-custo-m2 | 3f612a4e-47d4-45a8-88cb-567a9a96a217 | gráfico | atualizado |
 | 05 | 28/12 | casa-alto-padrao-steel-frame | 543ac6b4-c2fe-48ea-8c98-0c92ed233153 | foto | no ar, patch de números pendente |
 | 06 | 30/12 | construir-em-2027-vale-a-pena | e5126d1a-5caf-46aa-9dc9-9cd5d7bb27a0 | gráfico | atualizado |
-| 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | novo, capa pronta |
-| 08 | 07/01 | preco-steel-frame-cub-incc-2023-2026 | 5965ee71-4cf0-4eac-95da-6aec8450a3c3 | gráfico | novo, capa pronta |
+| 07 | 04/01 | tendencias-construcao-2027 | b443ce0f-70cd-49fa-b182-438c16017270 | foto | publicado em 14/12 |
+| 08 | 07/01 | preco-steel-frame-cub-incc-2023-2026 | 5965ee71-4cf0-4eac-95da-6aec8450a3c3 | gráfico | publicado em 14/12 |
 | 09 | 11/01 | contrato-obra-art-rrt-cronograma | 0c6e6dc4-6339-4891-b328-317f2e0c58d2 | carrossel | publicado em 14/12 |
 | 10 | 14/01 | laje-seca-steel-frame | 51d15b78-68f3-4d80-b587-5dbad8a6c68e | foto | publicado em 14/12 |
 | 11 | 18/01 | steel-frame-vantagens-desvantagens | 09e83ca8-d1a5-4bfc-92fa-982d92633588 | foto | no ar, revisão em espera |
@@ -108,10 +119,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Decisões que só o Bruno toma
 
-- [ ] @bruno Post 12 (21/01): topa publicar conta em que o Light Steel Frame sai mais caro que a alvenaria em 10 anos (diferença cai de R$ 75 mil para R$ 55 mil)? As premissas R$ 5.000/m², LSF 6% acima e 30% menos climatização são nossas #pendencia
-- [ ] @bruno Post 11 (18/01): confirmar os 7 itens do que a Berkahn não resolve, que são política comercial #pendencia
-- [ ] @bruno Post 17 (10/02): o plano de inspeção da obra é serviço prestado de verdade? #pendencia
-- [ ] @bruno Post 14 (28/01): pedir a um técnico a zona bioclimática de São Paulo. O artigo no ar diz que passou da 3 para a 2 e isso não foi confirmado. O gráfico agora cita só "zonas 3 a 8 com fachada escura" e não depende dessa resposta; o artigo depende #pendencia
+Passaram para [[handoff-2026-12-23-conteudo-site]].
 
 ## Próximos passos, em ordem
 
@@ -134,8 +142,8 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 - 30/12: Focus de 21 e 28/12 e INCC-M de dezembro. Atualizar texto, artigo e gráfico 06 juntos.
 - Janeiro: quando sair o edital do IPTU 2027, atualizar datas e a FAQ "Quando chega o IPTU 2027?" no artigo 15.
 - 28/01: conferir no texto final da NBR 15575-4 o limite de 2,50 usado no gráfico 14, lido na minuta de 2021.
-- 04/01: lançamentos (36%), custo de até 7% e FGV vieram de reportagem secundária. Definição da CBS esperada do Senado até 15/12. Decidir o 301 de `tendencias-construcao-modular-2025` e a pauta `97c76168`.
-- 07/01: série do CUB veio de agregador; conferir no SindusCon-SP.
+- 04/01: fontes conferidas em 14/12 (ver Feito). Ainda falta decidir o 301 de `tendencias-construcao-modular-2025` e o destino da pauta `97c76168`.
+- 07/01: série do CUB conferida em 14/12. Se o CUB de dezembro sair antes de 07/01, atualizar artigo, post e gráfico 08.
 - 04/02: Selic, Focus e SGS 20774 depois do Copom de 27/01. Refazer o gráfico 16, que vai até 11/12, e atualizar o artigo 16, que já está no ar.
 - 25/02: título da pauta 22 no quadro diz 2028, e a escala da etiqueta precisa da INI-R vigente.
 - 28/02: o artigo de vida útil ainda cita 4 e 8 anos sem confirmação na NBR 15575. O post já saiu sem esses números.
@@ -155,7 +163,7 @@ Ler antes de continuar. Hubs: [[blog]] · [[linkedin]] · [[seo-aeo]]. Regras: [
 
 ## Regras que não mudam
 
-- Berkahn nunca executou obra: só linguagem de oferta. Não citar Residencial Bandeira nem Vila Juquehy.
+- Desde 21/12/2026 há uma obra em andamento com fotos: pode dizer "nesta obra", nunca volume nem histórico de entregas. Não citar Residencial Bandeira nem Vila Juquehy.
 - Público de 200 m² ou mais, ticket de R$ 500 mil a 2 milhões.
 - Sem travessão em copy. `30-prompts/` é travado.
 - O CLI exige UUID completo, e `read_time` no JSON tem de ser número.

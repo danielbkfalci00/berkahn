@@ -1,0 +1,16 @@
+{
+ "motivo": "A página dizia que a junta (4 anos) é o componente de vida mais curta, mas a própria tabela dela traz pintura interna com 3 anos. Os valores de 4 e 8 anos conferem com o Anexo C da NBR 15575-1 (reprodução do governo de Goiás). Aplicar só com o Aprovo do Bruno.",
+ "artigos": {
+  "vida-util-casa-steel-frame": [
+   [
+    "Quem define quando a casa pede intervenção é o componente de vida mais curta, e na mesma norma a junta tem 4 anos contra os 50 da estrutura.",
+    "Quem define quando a casa pede intervenção são os componentes de vida mais curta. Na mesma norma, a pintura interna tem 3 anos e a junta, 4, contra os 50 da estrutura."
+   ],
+   [
+    "O componente de vida mais curta define quando a casa pede intervenção, e a junta tem 4 anos contra os 50 da estrutura.",
+    "Os componentes de vida mais curta definem quando a casa pede intervenção. A pintura interna tem 3 anos e a junta, 4, contra os 50 da estrutura."
+   ]
+  ]
+ },
+ "valores": {}
+}

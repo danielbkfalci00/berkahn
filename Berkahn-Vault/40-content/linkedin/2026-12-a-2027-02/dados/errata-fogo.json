@@ -1,0 +1,26 @@
+{
+ "motivo": "O artigo usa a curva de resistência de perfil grosso (EN 1993-1-2:2005, Tabela 3.1). O Light Steel Frame é perfil fino formado a frio, classe 4, e a curva dele é a da Tabela E.1, p. 77: 0,89 a 200 °C, 0,78 a 300, 0,65 a 400, 0,53 a 500 e 0,30 a 600. A cláusula 4.2.3.6 recomenda 350 °C como limite. O valor de 550 °C (42%) é interpolação linear, como a norma permite. Também entra a ressalva de dispensa da NBR 14432 até 750 m². Aplicar só com o Aprovo do Bruno.",
+ "artigos": {
+  "steel-frame-fogo-incendio": [
+   ["Até **400°C**, o aço mantém **100% da sua resistência** ao escoamento. A rigidez começa a cair antes disso, mas a capacidade de suportar carga permanece intacta. A partir de **500°C**, a perda se torna relevante: o aço retém cerca de **78% da resistência** original. A chamada temperatura crítica, por volta de **550°C**, é o ponto em que a resistência cai para aproximadamente metade. E o ponto de fusão? Fica entre **1.425°C e 1.540°C** — uma temperatura que incêndios residenciais praticamente nunca atingem.", "O perfil do Light Steel Frame é fino e dobrado a frio, e por isso perde resistência antes das vigas e colunas grossas de uma estrutura metálica. Pela tabela do Eurocode para esse tipo de perfil, a **300°C** ele ainda tem **78% da resistência** original, a **400°C** tem **65%** e a **500°C**, pouco mais da metade. Para o cálculo, a norma europeia recomenda **350°C** como limite quando não se faz uma verificação mais detalhada. Já o ponto de fusão fica entre **1.425°C e 1.540°C**, temperatura que incêndios residenciais praticamente nunca atingem."],
+   ["O sistema LSF padrão já entrega o dobro ou o triplo disso.", "Casas com até 750 m² podem ser dispensadas da exigência. Com placas RF e lã mineral, a parede passa dos 30 minutos, e o tempo exato vem do ensaio da composição escolhida no projeto."],
+   ["O que pode ocorrer é perda de resistência mecânica a partir de 500°C, mas as camadas de proteção do LSF (gesso, lã de rocha, cimentícia) impedem que o calor chegue aos perfis nessa intensidade.", "O que ocorre é perda de resistência conforme o perfil esquenta: a 400°C ele tem cerca de 65% da resistência original. As camadas de proteção (gesso, lã de rocha, cimentícia) atrasam a chegada do calor ao aço pelo tempo definido no projeto."],
+   ["O sistema LSF padrão atinge facilmente 60 a 120 minutos — 2 a 4 vezes a exigência.", "Em Light Steel Frame, o tempo depende da parede: com placas RF e lã mineral, as composições vão de 60 a 120 minutos, conforme o ensaio de cada uma."],
+   ["Para residências ≤12m — LSF entrega 3 a 4x mais", "Para residências de até 12 m de altura; até 750 m² pode haver dispensa"],
+   ["Resistência do Aço por Temperatura (% da resistência original)", "Resistência do perfil fino de aço por temperatura (% da original, Eurocode 3, Tabela E.1)"],
+   ["Aço perde rigidez a 500°C, mas protegido pelas camadas", "Perfil fino perde resistência ao esquentar e precisa das camadas de proteção"],
+   ["O aço galvanizado só perde resistência estrutural acima de 550°C.", "O perfil de aço perde resistência conforme esquenta (a 400°C tem cerca de 65% da original), e por isso fica protegido por essas camadas."],
+   ["O aço não pega fogo. Entenda como o sistema LSF protege contra incêndio com TRRF de 90-120 min — 3x acima da exigência. Dados técnicos e normas.", "O aço não pega fogo, mas perde resistência ao esquentar. Veja quanto tempo a parede de steel frame segura, o que a norma exige e quando há dispensa."]
+  ]
+ },
+ "valores": {
+  "steel-frame-fogo-incendio": [
+   {"caminho": ["charts", 0, "data", 0, "Resistência"], "de": 100, "para": 89},
+   {"caminho": ["charts", 0, "data", 1, "Resistência"], "de": 100, "para": 78},
+   {"caminho": ["charts", 0, "data", 2, "Resistência"], "de": 100, "para": 65},
+   {"caminho": ["charts", 0, "data", 3, "Resistência"], "de": 78, "para": 53},
+   {"caminho": ["charts", 0, "data", 4, "Resistência"], "de": 50, "para": 42},
+   {"caminho": ["charts", 0, "data", 5, "Resistência"], "de": 31, "para": 30}
+  ]
+ }
+}

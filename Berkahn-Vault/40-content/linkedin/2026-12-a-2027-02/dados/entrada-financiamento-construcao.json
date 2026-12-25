@@ -1,0 +1,202 @@
+{
+  "title": "Quanto de entrada você precisa para começar a obra em terreno próprio",
+  "slug": "entrada-financiamento-construcao",
+  "excerpt": "Em terreno próprio não existe percentual de entrada. Veja os três bolsos de caixa, a antecipação de 20% do SBPE e quanto sai da sua conta antes da primeira medição.",
+  "category": "Mercado e Custos",
+  "tags": [
+    "financiamento de obra",
+    "terreno próprio",
+    "Caixa",
+    "crédito imobiliário",
+    "Light Steel Frame"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 7,
+  "featured": false,
+  "meta_title": "Entrada para construir em terreno próprio: quanto ter",
+  "meta_description": "Com o terreno quitado, a Caixa financia até 80% da obra, e você ainda precisa de cerca de 18% do custo em caixa. Veja a conta de uma casa de 250 m².",
+  "answer_summary": "Em terreno próprio a entrada não é um percentual do preço, porque não existe preço de compra. A Cartilha Habitação PF da Caixa, Versão 12, financia até 80% do valor total da obra, e o terreno quitado costuma cobrir os 20% de contrapartida. O caixa próprio é outra conta. Numa obra de 250 m² sobre o CUB paulista de julho de 2026, de R$ 2.231,37 por m², ficam em torno de R$ 101.700, cerca de 18% do custo, somando projeto legal, tarifas, cartório, a primeira etapa paga antes do reembolso e a retenção final de 5%. O SBPE antecipa até 20% do valor financiado, se pedido na contratação.",
+  "components": {
+    "ctas": [
+      {
+        "id": "entrada-obra",
+        "label": "PRÓXIMO PASSO",
+        "title": "Quer montar o cronograma de caixa da sua obra antes de assinar o crédito?",
+        "actionText": "Falar com a Berkahn",
+        "actionType": "dialog",
+        "description": "A equipe da Berkahn pode revisar o cronograma físico-financeiro de uma casa em Light Steel Frame, apontar quanto precisa estar em conta antes do primeiro reembolso e indicar o que pedir na contratação, incluindo a antecipação do SBPE.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "entrada-obra",
+        "title": "Perguntas frequentes",
+        "questions": [
+          {
+            "answer": "Não há percentual de entrada, porque não existe preço de compra. A Cartilha Habitação PF da Caixa financia até 80% do valor total da obra, e o terreno quitado costuma cobrir os 20% de contrapartida. O que trava a obra é o caixa próprio: numa obra de 250 m², cerca de R$ 101.700, ou 18% do custo.",
+            "question": "Preciso de entrada para financiar a construção em terreno próprio?"
+          },
+          {
+            "answer": "Não. O Manual da Moradia Própria veda o uso do fundo para taxas, impostos e despesas na aquisição do crédito. Projeto legal, avaliação da garantia, vistorias, registro e averbação saem do caixa próprio, de cerca de R$ 32.900 a R$ 91.100 na obra de 250 m².",
+            "question": "O FGTS pode pagar projeto, cartório e tarifas do financiamento?"
+          },
+          {
+            "answer": "Vale para Construção Individual com recursos do SBPE. O item 2.5.d da cartilha prevê antecipação de até 20% do valor financiado, limitada ao valor do terreno, entre a primeira e a segunda parcela. No caso de referência são até R$ 89.255. Com recursos do FGTS ela não existe.",
+            "question": "Como funciona a antecipação de 20% do valor financiado?"
+          },
+          {
+            "answer": "Não. O ITBI só existe para quem ainda vai comprar o terreno, e em São Paulo a alíquota geral é de 3%. Para quem já é dono, o imposto é custo afundado. A isenção da IN RFB 2.021/2021 exige área de até 70 m² e execução sem mão de obra remunerada, o que não vale para uma casa de 250 m².",
+            "question": "Quem já tem o terreno paga ITBI?"
+          },
+          {
+            "answer": "Porque o kit é comprado em lote e pago ao fornecedor antes de virar estrutura medível, o que abre um intervalo em que o dinheiro já saiu e a medição ainda não reconhece nada. É raciocínio sobre a regra de medição, não uma exigência da Caixa, e a antecipação do SBPE cobre boa parte desse intervalo.",
+            "question": "Por que uma obra em Light Steel Frame pede caixa mais cedo?"
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "id": "entrada-obra-2026",
+        "stats": [
+          {
+            "label": "Teto do financiamento sobre o valor total da obra",
+            "value": 80,
+            "suffix": " %",
+            "description": "Cartilha Habitação PF da Caixa, Versão 12 de dezembro de 2025. Os 20% restantes são contrapartida"
+          },
+          {
+            "label": "Antecipação máxima no SBPE, limitada ao valor do terreno",
+            "value": 20,
+            "suffix": " %",
+            "description": "Item 2.5.d da cartilha. Precisa ser comunicada à agência na contratação"
+          },
+          {
+            "label": "Mínimo da última parcela, retido até a averbação",
+            "value": 5,
+            "suffix": " %",
+            "description": "Itens 2.1 e 2.5.d da cartilha. Na obra de 250 m² são cerca de R$ 22.300 parados no cartório"
+          }
+        ],
+        "title": "O financiamento de obra em três números"
+      }
+    ],
+    "tables": [
+      {
+        "id": "tres-bolsos-250m2",
+        "rows": [
+          [
+            "1. Terreno quitado",
+            "Contrapartida de 20% e garantia real do contrato. Não paga nenhum boleto",
+            "Teste de mercado: valer ao menos R$ 139.461 (25% do custo da obra)",
+            "Já foi pago. Não vira caixa"
+          ],
+          [
+            "2. Despesas fora do crédito e do FGTS",
+            "Projeto legal, ART ou RRT, avaliação da garantia, vistorias, registro e averbação",
+            "De cerca de R$ 32.900 a R$ 91.100",
+            "Antes do contrato e na assinatura"
+          ],
+          [
+            "3. Giro até a primeira medição",
+            "Primeira etapa da obra e retenção final de 5% do financiamento",
+            "R$ 46.487 na primeira etapa e cerca de R$ 22.300 retidos",
+            "No primeiro mês e depois da averbação"
+          ]
+        ],
+        "caption": "Obra de 250 m² sobre o CUB R8-N de julho de 2026 (R$ 2.231,37/m²): custo de R$ 557.843 e financiamento de 80%, R$ 446.274. Faixa do bolso 2: de 5,9% a 16,3% do custo, conforme o projeto e o número de vistorias.",
+        "headers": [
+          "Bolso",
+          "O que cobre",
+          "Valor na obra de 250 m²",
+          "Quando sai"
+        ],
+        "highlightColumn": 3
+      },
+      {
+        "id": "cronograma-caixa-proprio",
+        "rows": [
+          [
+            "Antes do contrato",
+            "Projeto legal e ART ou RRT, no piso de 5% do custo da obra",
+            "R$ 27.892",
+            "Caixa próprio. FGTS não paga"
+          ],
+          [
+            "Na contratação",
+            "Avaliação da garantia na modalidade Construção em Terreno Próprio",
+            "R$ 1.676",
+            "Caixa próprio. FGTS não paga"
+          ],
+          [
+            "Na assinatura",
+            "Registro do contrato com alienação fiduciária (R$ 3.324) e averbação (R$ 40)",
+            "R$ 3.364",
+            "Caixa próprio. FGTS não paga"
+          ],
+          [
+            "Primeiro mês",
+            "Primeira etapa da obra, um doze avos do custo, antes de qualquer reembolso",
+            "R$ 46.487",
+            "Caixa próprio até o reembolso"
+          ],
+          [
+            "Até a averbação",
+            "Retenção de 5% do financiamento, liberada só com a obra averbada",
+            "R$ 22.300",
+            "O banco retém e a obra segue no seu caixa"
+          ],
+          [
+            "Total do cenário",
+            "Caixa próprio da obra de 250 m², cerca de 18% do custo",
+            "R$ 101.700",
+            "Você, antes dos reembolsos"
+          ]
+        ],
+        "caption": "Cenário mediano da obra de 250 m²: projeto no piso da faixa de 5%, avaliação da garantia no valor inferior, sem vistorias de reavaliação. A antecipação do SBPE, de até R$ 89.255, reduz esse total se for pedida na contratação.",
+        "headers": [
+          "Momento",
+          "O que sai do caixa",
+          "Valor",
+          "Quem paga"
+        ],
+        "highlightColumn": 3
+      }
+    ],
+    "checklist": {
+      "id": "entrada-obra-contratacao",
+      "items": [
+        {
+          "label": "Pedir a antecipação de até 20% na contratação",
+          "description": "Para Construção Individual com recursos do SBPE, a antecipação precisa ser comunicada à agência antes da assinatura. Depois do contrato a cartilha veda valor complementar."
+        },
+        {
+          "label": "Conferir o valor do terreno na avaliação",
+          "description": "A antecipação é limitada ao valor do terreno. No caso de referência, os R$ 89.255 só existem se o terreno valer ao menos isso."
+        },
+        {
+          "label": "Separar o caixa de projeto e ART ou RRT",
+          "description": "Projeto legal aprovado e anotação de responsabilidade técnica de seis disciplinas são exigidos já na análise da proposta, antes de existir contrato."
+        },
+        {
+          "label": "Somar tarifas, vistorias e cartório",
+          "description": "Avaliação da garantia, cada vistoria de reavaliação, registro do contrato e averbação saem do caixa próprio. O FGTS não cobre taxas e despesas do crédito."
+        },
+        {
+          "label": "Dimensionar a primeira etapa do cronograma",
+          "description": "O reembolso só vem depois da medição. Calcule quanto da obra precisa estar paga e executada antes do primeiro desembolso do banco."
+        },
+        {
+          "label": "Reservar os 5% finais até a averbação",
+          "description": "A última parcela fica retida enquanto o cartório trabalha, e a amortização só começa depois da averbação."
+        },
+        {
+          "label": "Traduzir o cronograma de Steel Frame para a grade de medição",
+          "description": "A tabela da cartilha usa macroitens de obra convencional. Declare quando o kit é pago ao fornecedor, para que a antecipação cubra o intervalo."
+        }
+      ],
+      "title": "O que fechar na mesa de contratação"
+    }
+  }
+}

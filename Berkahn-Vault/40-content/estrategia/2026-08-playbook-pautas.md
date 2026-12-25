@@ -171,7 +171,7 @@ Revisão de evidência 2025-2026 em [[2026-07-diagnostico-editorial]]. Muda o de
 
 **Componentes**: `[TABLE:]` preço por sistema, `[IMAGE:]` corte, `[FAQ:]`.
 
-**Links**: [[anatomia-parede-steel-frame]], [[steel-frame-laje-de-concreto]]
+**Links**: [[anatomia-parede-steel-frame]], [[40-content/blog/publicados/steel-frame-laje-de-concreto|steel-frame-laje-de-concreto]]
 
 ---
 
@@ -369,7 +369,7 @@ Logo, este artigo **não vai rankear para a query principal** e não deve ser co
 
 **Estrutura**: preço por tipo logo no início → os três sistemas → vão livres e limitações → acústica de entrepiso (conecta com a pauta de Expansão da S12) → quando cada uma compensa.
 
-**Links**: [[steel-frame-laje-de-concreto]], [[anatomia-parede-steel-frame]]
+**Links**: [[40-content/blog/publicados/steel-frame-laje-de-concreto|steel-frame-laje-de-concreto]], [[anatomia-parede-steel-frame]]
 
 ---
 

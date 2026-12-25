@@ -350,7 +350,13 @@ function resolveWikilink(source, target, index) {
     if (candidates.length) return candidates;
     for (const hit of index.markdownByBase.get(normalized.toLocaleLowerCase('pt-BR')) || []) addCandidate(hit);
   }
-  return candidates;
+  return semRevisaoGuardada(candidates);
+}
+
+// A revisao de um artigo no ar fica em blog/drafts ate ser aprovada, com o mesmo nome do publicado. O link vale para o publicado.
+function semRevisaoGuardada(candidates) {
+  const na = pasta => candidates.filter(hit => hit.replace(/\\/g, '/').includes(`/blog/${pasta}/`));
+  return candidates.length === 2 && na('drafts').length === 1 && na('publicados').length === 1 ? na('publicados') : candidates;
 }
 
 async function validateWikilinks(files, allFiles, parsedByFile) {

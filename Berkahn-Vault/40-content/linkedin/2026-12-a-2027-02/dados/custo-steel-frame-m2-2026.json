@@ -1,0 +1,201 @@
+{
+  "title": "Custo do Steel Frame por m² em 2027: preços com fonte",
+  "slug": "custo-steel-frame-m2-2026",
+  "excerpt": "Preços do Steel Frame por m² em 2027 com fonte e mês declarados, e por que a comparação com alvenaria varia de 18% a 49% conforme o escopo orçado.",
+  "category": "Mercado e Custos",
+  "tags": [
+    "steel frame custo",
+    "preço m2",
+    "orçamento",
+    "construção industrializada",
+    "steel frame vs alvenaria"
+  ],
+  "author": "Bruno Ribeiro",
+  "read_time": 10,
+  "featured": false,
+  "meta_title": "Custo do Steel Frame por m² em 2027: Preços Reais por Padrão",
+  "meta_description": "Custo do Steel Frame por m² em 2027: R$ 3.240 a R$ 6.290 no Sudeste. Tabelas por padrão, casas de 150 e 300 m² simuladas e o comparativo com a alvenaria.",
+  "answer_summary": "O Steel Frame no Sudeste custa de R$ 3.240,73 a R$ 6.290,00 por m² segundo o Índice Arquitecasa de novembro de 2026, a edição mais recente na virada para 2027. É uma estimativa de mercado publicada por uma empresa, não um índice setorial, que soma kit, frete, montagem e a parte da obra feita como na alvenaria, sem projeto, gerenciamento de obra e terreno. Não existe comparação oficial com alvenaria porque o SINAPI de referência 07/2026 não traz composição para estrutura em Light Steel Frame. Os três estudos brasileiros disponíveis, recalculados sobre a base alvenaria, medem o Steel Frame entre 18,1% e 49,5% mais caro, e a posição dentro desse intervalo depende de onde cada autor cortou o orçamento.",
+  "components": {
+    "ctas": [
+      {
+        "id": "cta-custo-sf-orcamento",
+        "label": "ORÇAMENTO PERSONALIZADO",
+        "title": "Quer saber o custo exato para o seu projeto?",
+        "actionText": "Solicitar Orçamento Gratuito",
+        "actionType": "dialog",
+        "description": "Cada projeto é único. Solicite um orçamento detalhado com base nas suas especificações, terreno e padrão de acabamento desejado.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-custo-sf-2026",
+        "title": "Perguntas frequentes sobre custo do Steel Frame",
+        "questions": [
+          {
+            "question": "Quanto custa o Steel Frame por m² em 2027?",
+            "answer": "No Sudeste, a edição de novembro de 2026 do Índice Arquitecasa, a mais recente na virada do ano, traz R$ 3.240,73 por m² no padrão popular, R$ 4.587,70 no médio e R$ 6.290,00 no alto. É uma estimativa de mercado de uma empresa, não um índice oficial, e não inclui projeto, gerenciamento de obra nem terreno."
+          },
+          {
+            "answer": "Nos três estudos brasileiros comparáveis, o Steel Frame ficou de 18,1% a 49,5% mais caro sobre a base alvenaria. O índice Arquitecasa de novembro de 2026 dá 22,6% no padrão médio do Sudeste, mas compara casas de referência diferentes. Prazo, fundação e escopo completo precisam entrar na decisão; comparar apenas a parede distorce a conta.",
+            "question": "Steel Frame é mais barato que alvenaria?"
+          },
+          {
+            "answer": "O SINAPI de referência 07/2026 não contém composição para painel estrutural em perfil leve de aço. Sem essa referência oficial, estudos e fornecedores montam cotações próprias e usam fronteiras de orçamento diferentes.",
+            "question": "Por que não existe um preço oficial para Steel Frame?"
+          },
+          {
+            "answer": "No índice Arquitecasa entram o kit de Steel Frame, o frete até a região, a montagem e a parte da obra feita como na alvenaria. Projeto, gerenciamento, terreno, taxas, ligações, muro, piscina e paisagismo ficam fora. Em qualquer proposta, confirme por escrito quais etapas e acabamentos estão incluídos.",
+            "question": "O que está incluído no preço por m²?"
+          },
+          {
+            "answer": "No padrão médio do índice de novembro de 2026, a produção de uma casa de 150 m² soma R$ 688.155,00. Projeto, gerenciamento de obra, terreno, muro, piscina e paisagismo ficam fora dessa conta e entram com orçamento próprio.",
+            "question": "Quanto custa uma casa de 150 m² em Steel Frame?"
+          }
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "id": "custo-sf-2026",
+        "stats": [
+          {
+            "label": "Steel Frame padrão médio",
+            "value": 4587,
+            "prefix": "R$ ",
+            "suffix": "/m²",
+            "description": "Faixa de mercado do Sudeste, Arquitecasa, novembro de 2026"
+          },
+          {
+            "label": "CUB paulista R8-N",
+            "value": 2247,
+            "prefix": "R$ ",
+            "suffix": "/m²",
+            "description": "Referência da construção convencional, novembro de 2026"
+          },
+          {
+            "label": "Composições SINAPI para estrutura LSF",
+            "value": 0,
+            "description": "O catálogo 07/2026 não traz referência para o sistema estrutural"
+          }
+        ],
+        "title": "Três referências que explicam a conta"
+      }
+    ],
+    "tables": [
+      {
+        "id": "faixa-por-padrao-2026",
+        "rows": [
+          [
+            "Popular",
+            "R$ 3.240,73",
+            "Base"
+          ],
+          [
+            "Médio",
+            "R$ 4.587,70",
+            "+41,6%"
+          ],
+          [
+            "Alto",
+            "R$ 6.290,00",
+            "+37,1%"
+          ]
+        ],
+        "caption": "Índice Arquitecasa Steel Frame para o Sudeste, novembro de 2026, publicado em 14/12/2026. Estimativa de mercado que soma kit, frete, montagem e a parte feita como na alvenaria, a partir de um projeto de referência de 177 m²; projeto, gerenciamento de obra e terreno ficam fora.",
+        "headers": [
+          "Padrão",
+          "Preço por m²",
+          "Diferença para o padrão anterior"
+        ],
+        "highlightColumn": 1
+      },
+      {
+        "id": "estudos-escopo",
+        "rows": [
+          [
+            "Teófilo Otoni/MG (2019): estrutura e fechamento",
+            "R$ 28.991,79",
+            "R$ 34.238,19",
+            "+18,1%"
+          ],
+          [
+            "Guarapuava/PR (2021): fundação, estrutura, vedação, cobertura e forro",
+            "R$ 167.270,95",
+            "R$ 236.713,36",
+            "+41,5%"
+          ],
+          [
+            "Araucária/PR (2024): somente vedação",
+            "R$ 21.805,53",
+            "R$ 32.605,25",
+            "+49,5%"
+          ]
+        ],
+        "caption": "Estudos brasileiros recalculados sobre a mesma base: o orçamento em alvenaria. Os escopos são diferentes e não devem ser tratados como três medições equivalentes.",
+        "headers": [
+          "Estudo e escopo",
+          "Alvenaria",
+          "Steel Frame",
+          "Diferença sobre a alvenaria"
+        ],
+        "highlightColumn": 3
+      },
+      {
+        "id": "onde-vai-o-dinheiro",
+        "rows": [
+          [
+            "Materiais",
+            "72,42%",
+            "70,64%"
+          ],
+          [
+            "Mão de obra",
+            "27,25%",
+            "28,88%"
+          ],
+          [
+            "Fechamento como fatia da mão de obra",
+            "48,91%",
+            "49,96%"
+          ]
+        ],
+        "caption": "Composição encontrada no estudo de Guarapuava/PR (CONTECC/Confea, 2021).",
+        "headers": [
+          "Composição do orçamento",
+          "Steel Frame",
+          "Alvenaria"
+        ],
+        "highlightColumn": 1
+      },
+      {
+        "id": "simulacao-150m2",
+        "rows": [
+          [
+            "Casa de 150 m², padrão médio",
+            "150 m² × R$ 4.587,70",
+            "R$ 688.155,00"
+          ],
+          [
+            "Casa de 300 m², padrão alto",
+            "300 m² × R$ 6.290,00",
+            "R$ 1.887.000,00"
+          ],
+          [
+            "Projeto e gerenciamento de obra",
+            "fora do índice, sem percentual publicado",
+            "orçamento próprio"
+          ]
+        ],
+        "caption": "Simulação com o Índice Arquitecasa Steel Frame de novembro de 2026, Sudeste. Terreno, taxas, ligações, muro, piscina e paisagismo também ficam fora da conta.",
+        "headers": [
+          "Parcela",
+          "Cálculo",
+          "Valor"
+        ],
+        "highlightColumn": 2
+      }
+    ]
+  }
+}

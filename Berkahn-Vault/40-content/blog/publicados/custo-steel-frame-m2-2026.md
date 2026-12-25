@@ -1,31 +1,30 @@
 ---
 tipo: draft-content
-criado: 2026-09-05
-atualizado: 2026-10-20
+criado: 2026-12-22
+atualizado: 2026-12-25
 tags:
   - project/blog
   - status/draft
   - domain/steel-frame
   - domain/lsf
-ai_summary: "Revisão staged de custo-steel-frame-m2-2026 (pauta 0197a729, veredito reposicionamento). Consolida os dois H2 comparativos num bloco único em formato de pergunta e sem ano, troca a faixa de 15% a 30% sem fonte pelo intervalo de 18,1% a 49,5% dos três estudos brasileiros normalizados sobre a base alvenaria, atualiza a faixa Arquitecasa para abril de 2026 e o CUB para agosto de 2026. A tese é que a internet se contradiz porque o SINAPI 07/2026 não tem composição para estrutura em Light Steel Frame."
+ai_summary: "Edição 2027 de custo-steel-frame-m2-2026 (mesma URL), pronta para aprovação. Troca o Arquitecasa de abril pelo de novembro de 2026 e o CUB de agosto pelo de novembro, corrige o que a fonte deixou de sustentar (popular de abril refeito em 01/12, percentuais de projeto e gerenciamento, sobrado) e simula 150 e 300 m². Aprovado em 22/12 para publicar em 11/01."
 status: published
 projeto: blog
 slug: custo-steel-frame-m2-2026
-data_publicacao: 2026-03-16
-title: "Custo do Steel Frame por m² em 2026: preços com fonte"
-seo_title: "Custo do Steel Frame por m² em 2026: Preços Reais por Padrão"
-description: "Preços do Steel Frame por m² em 2026 com fonte e mês declarados, e por que a comparação com alvenaria varia de 18% a 49% conforme o escopo orçado."
-seo_description: "Custo do Steel Frame por m² em 2026: R$ 3.042 a R$ 6.200 no Sudeste. Tabelas por padrão, casa de 150 m² simulada e comparativo com alvenaria, com fontes."
+title: "Custo do Steel Frame por m² em 2027: preços com fonte"
+seo_title: "Custo do Steel Frame por m² em 2027: Preços Reais por Padrão"
+description: "Preços do Steel Frame por m² em 2027 com fonte e mês declarados, e por que a comparação com alvenaria varia de 18% a 49% conforme o escopo orçado."
+seo_description: "Custo do Steel Frame por m² em 2027: R$ 3.240 a R$ 6.290 no Sudeste. Tabelas por padrão, casas de 150 e 300 m² simuladas e o comparativo com a alvenaria."
 palavras_chave:
   - custo steel frame m2
+  - custo steel frame m2 2027
   - steel frame é mais barato que alvenaria
-  - preço steel frame 2026
+  - preço steel frame 2027
   - quanto custa steel frame por metro quadrado
-  - steel frame vs alvenaria custo
 category: Mercado e Custos
 read_time: 10 min
 author: Bruno Ribeiro
-answer_summary: "O Steel Frame no Sudeste custa de R$ 3.042,24 a R$ 6.200,34 por m² segundo o índice Arquitecasa de abril de 2026, uma faixa de mercado publicada por uma empresa, não um índice setorial, que cobre material e mão de obra e exclui projetos, gerenciamento de obra, muro, piscina e paisagismo. Não existe comparação oficial com alvenaria porque o SINAPI de referência 07/2026 não traz composição para estrutura em Light Steel Frame. Os três estudos brasileiros disponíveis, recalculados sobre a base alvenaria, medem o Steel Frame entre 18,1% e 49,5% mais caro, e a posição dentro desse intervalo depende de onde cada autor cortou o orçamento."
+answer_summary: "O Steel Frame no Sudeste custa de R$ 3.240,73 a R$ 6.290,00 por m² segundo o Índice Arquitecasa de novembro de 2026, a edição mais recente na virada para 2027. É uma estimativa de mercado publicada por uma empresa, não um índice setorial, que soma kit, frete, montagem e a parte da obra feita como na alvenaria, sem projeto, gerenciamento de obra e terreno. Não existe comparação oficial com alvenaria porque o SINAPI de referência 07/2026 não traz composição para estrutura em Light Steel Frame. Os três estudos brasileiros disponíveis, recalculados sobre a base alvenaria, medem o Steel Frame entre 18,1% e 49,5% mais caro, e a posição dentro desse intervalo depende de onde cada autor cortou o orçamento."
 supabase_id: e0e48f69-218c-4275-940c-bb339f0f077d
 url_final: "https://www.berkahn.com.br/atualidades/custo-steel-frame-m2-2026"
 contextos_aplicados:
@@ -33,6 +32,7 @@ contextos_aplicados:
   - seo-aeo-strategy
   - steel-frame-domain
 material_visual_slug: cover.webp
+data_publicacao: 2026-03-16
 ---
 
 Perguntar se o Steel Frame é mais barato que a alvenaria devolve, resultado após resultado, o mesmo par de números: quinze a trinta por cento. Ora como acréscimo, ora como economia. Rastrear esse par até um estudo, um índice ou uma planilha não leva a lugar nenhum, porque a origem não existe.
@@ -41,23 +41,23 @@ Existe, em compensação, uma explicação técnica para a bagunça. Na referên
 
 [STATS:custo-sf-2026]
 
-## Quanto custa o Steel Frame por m² em 2026?
+## Quanto custa o Steel Frame por m² em 2027?
 
-A referência de mercado mais usada no Brasil é o Índice Arquitecasa Steel Frame. Na [edição de abril de 2026](https://arquitecasa.com.br/construir/indice-arquitecasa-steel-frame-abril-de-2026/), para o Sudeste, ele publica R$ 3.042,24 por m² no padrão popular, R$ 4.543,63 no médio e R$ 6.200,34 no alto. Antes de usar esses valores vale registrar o que eles são, porque isso muda a leitura: índice proprietário de uma empresa, não índice setorial como o CUB ou o SINAPI.
+A referência de mercado mais usada no Brasil é o Índice Arquitecasa Steel Frame. Na [edição de novembro de 2026](https://arquitecasa.com.br/blog/mercado/indice-arquitecasa-steel-frame-novembro-de-2026), publicada em 14 de dezembro e a mais recente na virada do ano, ele traz para o Sudeste R$ 3.240,73 por m² no padrão popular, R$ 4.587,70 no médio e R$ 6.290,00 no alto. Antes de usar esses valores vale registrar o que eles são, porque isso muda a leitura: índice proprietário de uma empresa, não índice setorial como o CUB ou o SINAPI, e a própria página avisa que o valor é estimativa de referência e não substitui projeto nem orçamento.
 
-O escopo declarado pesa tanto quanto o valor. Na [metodologia publicada pelo próprio índice](https://arquitecasa.com.br/indice-arquitecasa-steel-frame-quanto-custa-construir-em-cada-regiao/), a referência é um sobrado de 177 m², a faixa cobre material e mão de obra, e ficam de fora os projetos, que a própria Arquitecasa estima em 5 a 12% do custo de produção, e o gerenciamento de obra, estimado em 10 a 20%, além de muro, piscina e paisagismo. Quem multiplica a faixa pela metragem e para por aí ainda tem pela frente um acréscimo de 15 a 32% sobre o valor que acabou de calcular.
+O escopo declarado pesa tanto quanto o valor. Pela [metodologia do índice](https://arquitecasa.com.br/indice/metodologia), o número sai de um projeto de referência de 177 m² e soma o kit de Steel Frame, o frete da fábrica em São Paulo até cada capital, a montagem com mão de obra local e a parte da casa feita como na alvenaria. A página de Steel Frame não lista o que fica de fora. A do índice de alvenaria, da mesma empresa, deixa fora terreno, projeto, taxas, ligações de água e energia e itens externos, e o gerenciamento de obra não aparece em nenhuma das duas. Quem multiplica a faixa pela metragem e para por aí ainda não chegou ao custo da casa.
+
+Uma mudança de método entre as edições também pede atenção. Em 1º de dezembro de 2026 a Arquitecasa refez o padrão popular, cujo kit passou a incluir portas internas e esquadrias de alumínio, como já acontecia no médio e no alto. O popular de abril, que esta página citava como R$ 3.042,24 por m², foi recalculado para R$ 3.229,71, e só depois dessa correção a série se compara com a de novembro.
 
 [TABLE:faixa-por-padrao-2026]
 
-Do outro lado da comparação, a referência oficial da construção convencional em São Paulo é o CUB. O projeto-padrão R8-N fechou agosto de 2026 em R$ 2.235,58 por m² sem desoneração, [segundo o Sinduscon-SP](https://sindusconsp.com.br/custo-da-construcao-em-sp-desacelera-e-registra-alta-de-019-em-agosto/), com alta de 6,21% em doze meses. Colocar esse número ao lado dos R$ 4.543,63 do Arquitecasa e concluir que o Steel Frame custa o dobro seria repetir exatamente o erro que esta página existe para desfazer. O CUB mede um projeto-padrão residencial de oito pavimentos, com escopo fixado em norma. A faixa de mercado mede um sobrado unifamiliar acabado. São réguas diferentes.
+Do outro lado da comparação, a referência oficial da construção convencional em São Paulo é o CUB. O projeto-padrão R8-N fechou novembro de 2026 em R$ 2.247,41 por m² sem desoneração, [segundo o SindusCon-SP](https://sindusconsp.com.br/cub-da-construcao-paulista-sobe-008-em-novembro/), com alta de 6,14% em doze meses. Colocar esse número ao lado dos R$ 4.587,70 do Arquitecasa e concluir que o Steel Frame custa o dobro seria repetir exatamente o erro que esta página existe para desfazer. O CUB mede um projeto-padrão residencial de oito pavimentos, com escopo fixado em norma. A faixa de mercado mede uma casa unifamiliar de referência, com 177 m². São réguas diferentes.
 
 ## Qual o preço por padrão de acabamento?
 
-O padrão popular, a partir de R$ 3.042,24 por m², trabalha com cerâmica em piso e áreas molhadas, pintura acrílica, esquadrias de alumínio de linha e bancadas em granito nacional. É o território das casas compactas e dos projetos que priorizam custo por metro.
+Os três padrões do índice são a mesma casa com acabamentos diferentes. Pela metodologia da Arquitecasa, o que muda de um para outro são revestimentos, esquadrias, louças e metais, e a estrutura fica igual. Por isso a distância entre eles fala de acabamento, e não do sistema construtivo.
 
-O padrão médio, na casa dos R$ 4.543,63, troca cerâmica por porcelanato nas áreas sociais, adota esquadrias com ruptura térmica, bancadas em quartzo e iluminação projetada. É o mais procurado em residência unifamiliar e o que a maioria dos leitores desta página tem em mente ao pesquisar preço.
-
-O alto padrão chega a R$ 6.200,34 por m² com porcelanato de grande formato, pedras premium, esquadrias com persiana integrada, automação e áreas externas tratadas. A distância entre popular e alto dentro do mesmo índice é de R$ 3.158,10 por metro quadrado, mais do que o preço inteiro do padrão popular. Acabamento, e não estrutura, é o que domina essa variação.
+O padrão médio, de R$ 4.587,70 por m², fica 41,6% acima do popular. O alto, de R$ 6.290,00, fica 37,1% acima do médio. Entre o popular e o alto são R$ 3.049,27 por metro quadrado, quase o preço inteiro do padrão popular. Numa casa de 300 m², escolher o alto em vez do médio soma R$ 510.690 à conta sem trocar um perfil da estrutura.
 
 ## O Steel Frame é mais caro que alvenaria?
 
@@ -66,6 +66,8 @@ Na etapa de parede, sim. Os três estudos brasileiros que orçaram os dois siste
 [TABLE:estudos-escopo]
 
 Antes de usar qualquer um desses números, uma checagem que quase nunca aparece: sobre qual sistema o percentual foi calculado. O estudo de Araucária publica "cerca de 33%", tomando o próprio Steel Frame como base. Refeito sobre a base alvenaria, que é o denominador natural de quem pergunta quanto mais caro fica, o mesmo estudo dá 49,5%. Dezesseis pontos de diferença saem apenas da escolha do divisor.
+
+A Arquitecasa também publica um índice de alvenaria. Em novembro de 2026, o padrão médio do Sudeste ficou em R$ 3.740,74 por m² na alvenaria, o que põe o Steel Frame 22,6% acima. É o primeiro par de números da mesma fonte, mas não da mesma casa: o projeto de referência da alvenaria é uma casa térrea de 100 m², e o do Steel Frame tem 177 m². O percentual cai dentro do intervalo dos estudos e carrega a mesma ressalva de escopo.
 
 ### Por que a parede é a fatia errada para julgar o sistema
 
@@ -87,7 +89,7 @@ A comparação de desempenho, que envolve prazo, conforto térmico, acústica, c
 
 ## O que está incluído no preço por m²?
 
-A resposta curta é que depende da referência, e por isso a pergunta a fazer a qualquer fornecedor é qual escopo está dentro do valor apresentado. A faixa de mercado citada aqui cobre material e mão de obra da edificação e deixa projeto e gerenciamento de fora. Um contrato de obra costuma trazer também fundação, cobertura, instalações e acabamentos, e é por isso que dois orçamentos com o mesmo número por metro quadrado podem estar oferecendo coisas bem distintas.
+A resposta curta é que depende da referência, e por isso a pergunta a fazer a qualquer fornecedor é qual escopo está dentro do valor apresentado. A faixa de mercado citada aqui soma kit, frete, montagem e a parte da obra feita como na alvenaria, e deixa projeto e gerenciamento de fora. Um contrato de obra costuma trazer também fundação, cobertura, instalações e acabamentos, e é por isso que dois orçamentos com o mesmo número por metro quadrado podem estar oferecendo coisas bem distintas.
 
 Onde o dinheiro se acomoda dentro desse escopo já é mensurável. O estudo de Guarapuava decompôs os dois orçamentos e encontrou o Steel Frame mais dependente de material e menos de mão de obra que a alvenaria.
 
@@ -97,13 +99,13 @@ Essa é a assinatura financeira de um sistema industrializado. Ele antecipa deci
 
 ## Quanto custa uma casa de 150 m² em Steel Frame?
 
-Aplicando a faixa de abril de 2026 do padrão médio a uma casa de 150 m², o custo de produção fica em R$ 681.544,50. Somadas as duas exclusões que o próprio índice declara, projeto e gerenciamento de obra, a conta vai para algo entre R$ 783.776 e R$ 899.639, ainda sem terreno, muro, piscina e paisagismo.
+Aplicando a faixa de novembro de 2026 do padrão médio a uma casa de 150 m², o custo de produção fica em R$ 688.155,00. Na mesma conta, uma casa de 300 m² no padrão alto chega a R$ 1.887.000,00. Nenhum dos dois valores inclui projeto, gerenciamento de obra, terreno, taxas, ligações, muro, piscina e paisagismo, e o índice não publica percentual para essas parcelas, então cada uma entra com orçamento próprio.
 
 [TABLE:simulacao-150m2]
 
-Não existe nesta página um equivalente honesto dessa casa em alvenaria montado a partir de índice, porque nenhum dos dois índices disponíveis mede o mesmo escopo. O que existe é o intervalo dos estudos, que continua sendo a melhor resposta pública ao alcance de quem decide. Para o dimensionamento etapa por etapa do lado Steel Frame, o caminho é a [tabela de preços por metro quadrado de uma casa em Light Steel Frame](/atualidades/quanto-custa-construir-steel-frame-precos-m2-2026), e a parte bancária, com elegibilidade e liberação por medição, está em [como financiar uma construção em Light Steel Frame](/atualidades/financiar-construcao-light-steel-frame).
+Não existe nesta página um equivalente honesto dessa casa em alvenaria montado a partir de índice, porque os índices disponíveis não medem a mesma casa. O que existe é o intervalo dos estudos, que continua sendo a melhor resposta pública ao alcance de quem decide. Para o dimensionamento etapa por etapa do lado Steel Frame, o caminho é a [tabela de preços por metro quadrado de uma casa em Light Steel Frame](/atualidades/quanto-custa-construir-steel-frame-precos-m2-2026), e a parte bancária, com elegibilidade e liberação por medição, está em [como financiar uma construção em Light Steel Frame](/atualidades/financiar-construcao-light-steel-frame).
 
-Vale registrar uma mudança que ajuda a explicar por que o sistema deixou de ser exótico para os bancos. A NBR 16970, aprovada em 2022 e dividida em três partes que tratam de desempenho, projeto estrutural e interfaces entre sistemas, reclassificou o Light Steel Frame de sistema inovador para sistema construtivo convencional. Isso resolveu boa parte da desconfiança de crédito e de seguro, mas não criou índice de custo, que é exatamente a lacuna descrita no começo deste texto.
+Vale registrar uma mudança que ajuda a explicar por que o sistema deixou de ser exótico para os bancos. A NBR 16970, publicada em 2022 e dividida em três partes que tratam de desempenho, projeto estrutural e interfaces entre sistemas, deu base para a Caixa passar a classificar o Light Steel Frame como sistema convencional, e não mais como inovador. Isso resolveu boa parte da desconfiança de crédito e de seguro, mas não criou índice de custo, que é exatamente a lacuna descrita no começo deste texto.
 
 ## Perguntas frequentes
 
@@ -115,69 +117,225 @@ Quem sai desta página com um número redondo na cabeça vai ser desmentido pelo
 
 ---
 
-<!-- vault-rodape-v1 -->
-
-**Relacionado**: [[blog]] · [[steel-frame-vs-alvenaria]] · [[custos-ocultos-construcao-2026]]
-
-**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]]
-
----
-
 ## ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO:
 
-**Natureza desta entrega:** revisão staged do slug publicado `custo-steel-frame-m2-2026`, não artigo novo. O veredito do árbitro para a pauta 0197a729 é reposicionamento, o slug `steel-frame-e-mais-barato-que-alvenaria` não foi criado e nenhuma URL nova entra no ar. O caminho técnico é `produzir --usar-existente`, que grava `post_draft_payload` e mantém o artigo live publicado até a aprovação humana. O `produzir` não roda neste lote, porque exige capa staging.
+**Natureza desta entrega:** edição 2027 do slug publicado `custo-steel-frame-m2-2026`, mesma URL, mesma capa e mesma byline. O calendário marca 11/01/2027 porque a busca troca de ano e esta página concentra a maior parte dos cliques do blog. Aprovado pelo Bruno em 22/12/2026 para publicar em 11/01/2027, depois de conferir se já saíram a edição de dezembro do índice e o CUB de dezembro. A revisão passa pela pauta 0197a729, a vinculada a este post desde a revisão de setembro. O bloqueio do handoff de 14/12 vale para publicar steel-frame-vs-alvenaria por essa pauta, não para esta página.
 
-**Elementos visuais/interativos sugeridos:**
+**O que mudou em relação à versão no ar, e por quê:**
 
-1. `[STATS:custo-sf-2026]` logo após a abertura. Três StatHighlight com valores inteiros, porque o CountUp usa `Math.floor`: `3042` com prefixo `R$ ` e sufixo `/m²`, `2235` com o mesmo par, e `0` sem sufixo, para as composições SINAPI de estrutura em LSF. O zero é o dado mais forte da página e por isso ocupa o terceiro card.
-2. `[TABLE:faixa-por-padrao-2026]` fecha o bloco de preço. A terceira coluna traz o degrau percentual entre padrões, calculado sobre os próprios valores do índice, e a origem e as exclusões ficam na caption.
-3. `[TABLE:estudos-escopo]` é a espinha do artigo. Quatro colunas, com o escopo orçado colado ao nome do estudo, para que nenhum número apareça sem a fronteira do orçamento ao lado.
-4. `[TABLE:onde-vai-o-dinheiro]` sustenta o H2 de escopo com dado auditável no lugar da lista de etapas sem fonte que estava publicada.
-5. `[TABLE:simulacao-150m2]` preserva a consulta de cauda longa da casa de 150 m² e mostra a aritmética linha a linha, em vez de entregar um total fechado.
-6. `[FAQ:faq-custo-sf-2026]` com cinco perguntas de PAA, cobrindo a pergunta comparativa que a pauta trouxe.
-7. `[CTA:cta-custo-sf-orcamento]` mantém o id do CTA já publicado. `ctaLocation` é derivado do slug e não vai no JSON.
+1. Índice Arquitecasa de abril para novembro de 2026 (Sudeste: popular R$ 3.240,73, médio R$ 4.587,70, alto R$ 6.290,00), publicado em 14/12/2026.
+2. Em 01/12/2026 a Arquitecasa refez o popular de abril (o kit passou a incluir portas internas e esquadrias): R$ 3.042,24 virou R$ 3.229,71. O número da versão no ar deixou de bater com a fonte. O corpo registra a correção.
+3. Os percentuais de projeto (5 a 12%) e de gerenciamento (10 a 20%) atribuídos à Arquitecasa não aparecem mais em nenhuma página dela. Em 22/12 foram lidas a metodologia, a edição de abril, a de novembro e a antiga página "quanto custa construir em cada região". Saíram do texto, da tabela de simulação e da FAQ. A simulação mostra só a produção e declara o resto como orçamento próprio.
+4. "Sobrado de 177 m²" virou "projeto de referência de 177 m²": a fonte dá a metragem, não o tipo.
+5. Lista de exclusões: a página de Steel Frame não lista nenhuma. O texto usa a do índice de alvenaria da mesma empresa (terreno, projeto, taxas, ligações e itens externos) e diz isso.
+6. Novo parágrafo com o índice de alvenaria da Arquitecasa (médio Sudeste, novembro: R$ 3.740,74, Steel Frame 22,6% acima), com a ressalva de que as casas de referência são diferentes (térrea de 100 m² contra 177 m²).
+7. CUB R8-N de agosto para novembro de 2026 (R$ 2.247,41, 6,14% em 12 meses). A decomposição do R8-N com desoneração no trecho de prazo continua sendo a de agosto, com o mês declarado, porque a notícia de novembro não traz os valores por parcela.
+8. Seção de padrões reescrita só com o que a metodologia sustenta (revestimentos, esquadrias, louças e metais). Saíram descrições de acabamento sem fonte e a menção a casas compactas. Entrou a conta da casa de 300 m² (alto contra médio: R$ 510.690).
+9. NBR 16970: a reclassificação para "convencional" é da Caixa, com base na norma, como já está no post 27.
+10. A tabela de estudos usava travessão entre a cidade e o escopo nas três linhas. Virou dois-pontos.
 
-**Componentes removidos da versão publicada, com motivo:**
+**Antes de publicar (véspera):**
 
-`[CHART:comparativo-custo-sf-alvenaria]` e `[CHART:custo-total-comparativo]` saem porque nenhuma linha deles tem origem declarada, e a tabela de custo total em vinte anos é justamente o tipo de número que este artigo passa a cobrar dos outros. `[TABLE:tabela-custo-por-padrao]`, `[TABLE:tabela-fatores-preco]` e `[TABLE:simulacao-casa-150m2]` são substituídos pelos ids novos. `[SERVICELINK:residencial]` sai porque `SERVICELINK` não está em `COMPONENTE_DO_PLACEHOLDER` no `scripts/conteudo/pauta.mjs` e faria o `produzir` abortar com "tipo desconhecido". O bloco "Leia também" em bullets no fim do corpo sai porque bullets no corpo violam o prompt calibrado e os links viraram contextuais.
+- Conferir se saiu a edição de dezembro de 2026 do Índice Arquitecasa Steel Frame (a de novembro saiu em 14/12). Se saiu, trocar valores, percentuais, simulação, FAQ, answer_summary e seo_description.
+- Conferir o CUB de dezembro do SindusCon-SP (sai no começo de janeiro) e trocar o R8-N se for o caso.
+- O R8-N com desoneração de novembro aparece como R$ 2.172,32 na página do CUB e R$ 2.171,32 na notícia. Não é usado no corpo; não citar sem conferir.
 
-**Internal links sugeridos:**
-- o custo que não aparece na planilha de compras → `/atualidades/custos-ocultos-construcao-2026`
-- o radier é a razão técnica disso → `/atualidades/fundacao-steel-frame-vs-alvenaria`
-- comparativo entre os dois sistemas → `/atualidades/steel-frame-vs-alvenaria`
-- tabela de preços por metro quadrado de uma casa em Light Steel Frame → `/atualidades/quanto-custa-construir-steel-frame-precos-m2-2026`
-- como financiar uma construção em Light Steel Frame → `/atualidades/financiar-construcao-light-steel-frame`
+**Componentes:** os ids não mudam. Substituir `components` do post inteiro pelo JSON abaixo. Mudaram os stats, a tabela de faixa, a simulação e a FAQ; estudos-escopo perdeu o travessão; onde-vai-o-dinheiro e o CTA seguem iguais.
 
-`construir-ou-comprar-pronto-numeros-grande-sp` estava na lista do contrato e ficou de fora do corpo por causa do teto de cinco links internos. Ele continua alcançável pelo módulo de relacionados do site e, de todo modo, entra na fila de reconciliação abaixo, porque publica "custo direto por m² do LSF cerca de 17% superior".
+```json
+{
+  "ctas": [
+    {
+      "id": "cta-custo-sf-orcamento",
+      "label": "ORÇAMENTO PERSONALIZADO",
+      "title": "Quer saber o custo exato para o seu projeto?",
+      "actionText": "Solicitar Orçamento Gratuito",
+      "actionType": "dialog",
+      "description": "Cada projeto é único. Solicite um orçamento detalhado com base nas suas especificações, terreno e padrão de acabamento desejado.",
+      "defaultSegment": "residencial"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-custo-sf-2026",
+      "title": "Perguntas frequentes sobre custo do Steel Frame",
+      "questions": [
+        {
+          "question": "Quanto custa o Steel Frame por m² em 2027?",
+          "answer": "No Sudeste, a edição de novembro de 2026 do Índice Arquitecasa, a mais recente na virada do ano, traz R$ 3.240,73 por m² no padrão popular, R$ 4.587,70 no médio e R$ 6.290,00 no alto. É uma estimativa de mercado de uma empresa, não um índice oficial, e não inclui projeto, gerenciamento de obra nem terreno."
+        },
+        {
+          "answer": "Nos três estudos brasileiros comparáveis, o Steel Frame ficou de 18,1% a 49,5% mais caro sobre a base alvenaria. O índice Arquitecasa de novembro de 2026 dá 22,6% no padrão médio do Sudeste, mas compara casas de referência diferentes. Prazo, fundação e escopo completo precisam entrar na decisão; comparar apenas a parede distorce a conta.",
+          "question": "Steel Frame é mais barato que alvenaria?"
+        },
+        {
+          "answer": "O SINAPI de referência 07/2026 não contém composição para painel estrutural em perfil leve de aço. Sem essa referência oficial, estudos e fornecedores montam cotações próprias e usam fronteiras de orçamento diferentes.",
+          "question": "Por que não existe um preço oficial para Steel Frame?"
+        },
+        {
+          "answer": "No índice Arquitecasa entram o kit de Steel Frame, o frete até a região, a montagem e a parte da obra feita como na alvenaria. Projeto, gerenciamento, terreno, taxas, ligações, muro, piscina e paisagismo ficam fora. Em qualquer proposta, confirme por escrito quais etapas e acabamentos estão incluídos.",
+          "question": "O que está incluído no preço por m²?"
+        },
+        {
+          "answer": "No padrão médio do índice de novembro de 2026, a produção de uma casa de 150 m² soma R$ 688.155,00. Projeto, gerenciamento de obra, terreno, muro, piscina e paisagismo ficam fora dessa conta e entram com orçamento próprio.",
+          "question": "Quanto custa uma casa de 150 m² em Steel Frame?"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "id": "custo-sf-2026",
+      "stats": [
+        {
+          "label": "Steel Frame padrão médio",
+          "value": 4587,
+          "prefix": "R$ ",
+          "suffix": "/m²",
+          "description": "Faixa de mercado do Sudeste, Arquitecasa, novembro de 2026"
+        },
+        {
+          "label": "CUB paulista R8-N",
+          "value": 2247,
+          "prefix": "R$ ",
+          "suffix": "/m²",
+          "description": "Referência da construção convencional, novembro de 2026"
+        },
+        {
+          "label": "Composições SINAPI para estrutura LSF",
+          "value": 0,
+          "description": "O catálogo 07/2026 não traz referência para o sistema estrutural"
+        }
+      ],
+      "title": "Três referências que explicam a conta"
+    }
+  ],
+  "tables": [
+    {
+      "id": "faixa-por-padrao-2026",
+      "rows": [
+        [
+          "Popular",
+          "R$ 3.240,73",
+          "Base"
+        ],
+        [
+          "Médio",
+          "R$ 4.587,70",
+          "+41,6%"
+        ],
+        [
+          "Alto",
+          "R$ 6.290,00",
+          "+37,1%"
+        ]
+      ],
+      "caption": "Índice Arquitecasa Steel Frame para o Sudeste, novembro de 2026, publicado em 14/12/2026. Estimativa de mercado que soma kit, frete, montagem e a parte feita como na alvenaria, a partir de um projeto de referência de 177 m²; projeto, gerenciamento de obra e terreno ficam fora.",
+      "headers": [
+        "Padrão",
+        "Preço por m²",
+        "Diferença para o padrão anterior"
+      ],
+      "highlightColumn": 1
+    },
+    {
+      "id": "estudos-escopo",
+      "rows": [
+        [
+          "Teófilo Otoni/MG (2019): estrutura e fechamento",
+          "R$ 28.991,79",
+          "R$ 34.238,19",
+          "+18,1%"
+        ],
+        [
+          "Guarapuava/PR (2021): fundação, estrutura, vedação, cobertura e forro",
+          "R$ 167.270,95",
+          "R$ 236.713,36",
+          "+41,5%"
+        ],
+        [
+          "Araucária/PR (2024): somente vedação",
+          "R$ 21.805,53",
+          "R$ 32.605,25",
+          "+49,5%"
+        ]
+      ],
+      "caption": "Estudos brasileiros recalculados sobre a mesma base: o orçamento em alvenaria. Os escopos são diferentes e não devem ser tratados como três medições equivalentes.",
+      "headers": [
+        "Estudo e escopo",
+        "Alvenaria",
+        "Steel Frame",
+        "Diferença sobre a alvenaria"
+      ],
+      "highlightColumn": 3
+    },
+    {
+      "id": "onde-vai-o-dinheiro",
+      "rows": [
+        [
+          "Materiais",
+          "72,42%",
+          "70,64%"
+        ],
+        [
+          "Mão de obra",
+          "27,25%",
+          "28,88%"
+        ],
+        [
+          "Fechamento como fatia da mão de obra",
+          "48,91%",
+          "49,96%"
+        ]
+      ],
+      "caption": "Composição encontrada no estudo de Guarapuava/PR (CONTECC/Confea, 2021).",
+      "headers": [
+        "Composição do orçamento",
+        "Steel Frame",
+        "Alvenaria"
+      ],
+      "highlightColumn": 1
+    },
+    {
+      "id": "simulacao-150m2",
+      "rows": [
+        [
+          "Casa de 150 m², padrão médio",
+          "150 m² × R$ 4.587,70",
+          "R$ 688.155,00"
+        ],
+        [
+          "Casa de 300 m², padrão alto",
+          "300 m² × R$ 6.290,00",
+          "R$ 1.887.000,00"
+        ],
+        [
+          "Projeto e gerenciamento de obra",
+          "fora do índice, sem percentual publicado",
+          "orçamento próprio"
+        ]
+      ],
+      "caption": "Simulação com o Índice Arquitecasa Steel Frame de novembro de 2026, Sudeste. Terreno, taxas, ligações, muro, piscina e paisagismo também ficam fora da conta.",
+      "headers": [
+        "Parcela",
+        "Cálculo",
+        "Valor"
+      ],
+      "highlightColumn": 2
+    }
+  ]
+}
+```
 
-**External links incluídos:**
-- SINAPI, sistema de referência de custos da Caixa: https://www.caixa.gov.br/poder-publico/modernizacao-gestao/sinapi/Paginas/default.aspx
-- Índice Arquitecasa Steel Frame, abril de 2026: https://arquitecasa.com.br/construir/indice-arquitecasa-steel-frame-abril-de-2026/
-- Índice Arquitecasa Steel Frame, metodologia "Como calculamos": https://arquitecasa.com.br/indice-arquitecasa-steel-frame-quanto-custa-construir-em-cada-regiao/ . A edição mensal publica os três valores por região, mas o escopo (sobrado de 177 m², exclusão de projetos em 5 a 12%, gerenciamento em 10 a 20%, muro, piscina e paisagismo) só está nesta página. Conferido em 05/09/2026.
-- Sinduscon-SP, CUB de agosto de 2026: https://sindusconsp.com.br/custo-da-construcao-em-sp-desacelera-e-registra-alta-de-019-em-agosto/
+**Fontes lidas em 22/12/2026:**
 
-Fontes citadas no corpo sem link, porque a caption da tabela já carrega a referência completa: Revista Técnico-Científica do CREA-PR, artigo 904 (Araucária/PR); CONTECC/Confea 2021 (Guarapuava/PR); Research, Society and Development v. 8 n. 9 (Teófilo Otoni/MG).
+- Índice Arquitecasa Steel Frame, novembro de 2026: https://arquitecasa.com.br/blog/mercado/indice-arquitecasa-steel-frame-novembro-de-2026
+- Índice Arquitecasa de alvenaria, novembro de 2026: https://arquitecasa.com.br/blog/mercado/indice-arquitecasa-novembro-de-2026
+- Metodologia do índice: https://arquitecasa.com.br/indice/metodologia
+- Edição de abril de 2026, com a nota de revisão de 01/12/2026: https://arquitecasa.com.br/construir/indice-arquitecasa-steel-frame-abril-de-2026/
+- SindusCon-SP, CUB de novembro de 2026: https://sindusconsp.com.br/cub-da-construcao-paulista-sobe-008-em-novembro/
 
-**Imagens necessárias:**
-A capa publicada em `public/images/img_blog/custo-steel-frame-m2-2026/cover.webp` continua servindo. O fluxo de revisão staged regenera a capa a partir do Storage no `publicar`, então a capa staging precisa ser definida antes do `produzir`.
-
-**Schema markup recomendado:** Article + FAQPage
-
-**Observações para implementação:**
-
-Corpo com 1.674 palavras, bem abaixo do teto de 2.500, contra 12 min de leitura declarados na versão publicada. `read_time` cai para 10 min, na mesma proporção de palavras por minuto que a versão publicada mais recente do blog usa.
-
-Público priorizado: residencial de padrão médio e alto na Grande São Paulo, que é quem chega por consulta de preço por metro quadrado. A leitura secundária é de quem já recebeu duas propostas e não consegue compará-las, e é para essa pessoa que o fechamento entrega as duas perguntas de triagem.
-
-Byline preservada em `Bruno Ribeiro`, divergindo do padrão "Equipe Berkahn" do prompt calibrado. O motivo é que esta é a revisão de uma página no ar em posição 3,5 e trocar a assinatura de um autor nomeado por uma coletiva não foi pedido pelo árbitro e não ajuda em E-E-A-T. Decisão a confirmar com o Bruno antes do `produzir`.
-
-Escopo proibido respeitado. Não há seção de telhado nem valor por m² de cobertura, e a assimetria de cobertura do estudo de Guarapuava aparece em uma frase, sem tabela e sem preço. Não há juros de obra, CET, taxa nem comparação de linha de crédito, e o prazo entra só como preço do mês de canteiro via CUB, em uma linha, com link. Não há conta de luz nem desempenho térmico como argumento de custo de propriedade. Não há manutenção por corrosão. Não há entrada, LTV nem caixa próprio.
-
-Dados descartados de propósito: o ganho de prazo do estudo de Araucária, que a trava de fonte reprovou e que não fecha dentro do próprio PDF (17% no resumo em inglês, 23% na conclusão em português e 11,2% na aritmética dos quadros); os valores R$ 22.343,49 e R$ 32.152,73, que só existem nos resumos e não batem com os quadros do corpo; a faixa de 15% a 30% em qualquer forma; e a comparação entre as composições SINAPI 96359 e 103329 como se fossem LSF contra alvenaria, que compara drywall interno com parede bruta.
-
-O CUB de agosto de 2026 inverteu a formulação de `custos-ocultos-construcao-2026`, publicada com dados de junho. Naquele mês a mão de obra subia 7,05% em doze meses contra 5,65% do material; em agosto os dois fecharam praticamente empatados, em 6,18% e 6,26%. Por isso o argumento aqui se apoia no peso da mão de obra dentro do índice, que é mais da metade dele, e não na velocidade relativa de alta, que virou.
-
----
+**Como publicar em 11/01:** dados do post em `40-content/linkedin/2026-12-a-2027-02/dados/custo-steel-frame-m2-2026.json`. Se os números mudarem, editar este draft e o JSON, rodar de novo `produzir` e `aprovar`. Depois, `node scripts/conteudo/pauta.mjs publicar 0197a729-6339-40f8-a80d-106ab287c08b --expected-updated-at=<atualizado_em> --dry-run` e, sem `--dry-run`, a publicação. O comando troca o arquivo de `publicados/` por este e mantém o `published_at` original. A tabela abaixo veio do arquivo publicado e continua valendo.
 
 ## TRABALHO PENDENTE EM PÁGINAS PUBLICADAS
 
@@ -202,3 +360,13 @@ Esta pauta é reposicionamento, então o entregável não termina neste arquivo.
 | `quanto-custa-construir-steel-frame-precos-m2-2026` | faixa de preço a conferir contra a edição de abril de 2026 | atualizar vintage |
 
 **3. Inconsistência de dado no vault, fora do escopo de SERP.** A nota `Berkahn-Vault/40-content/blog/publicados/orcamento-steel-frame.md` está com `status: published` e `url_final` para `/atualidades/orcamento-steel-frame`, mas a URL responde 404, o slug não está entre os 43 publicados e não aparece no GA4 nem no GSC. É rascunho interno marcado como publicado, e o `vault-validate.mjs` deveria pegar isso. Também é a melhor matéria-prima existente para a reconciliação do item 2, porque já compila oito estudos e já explica a incomparabilidade entre CUB e Arquitecasa, com a ressalva de que os números dela são de 2025.
+
+---
+
+<!-- vault-rodape-v1 -->
+
+**Relacionado**: [[blog]] · [[steel-frame-vs-alvenaria]] · [[custos-ocultos-construcao-2026]]
+
+**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]]
+
+---

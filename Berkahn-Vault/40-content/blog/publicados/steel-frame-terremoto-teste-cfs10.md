@@ -60,7 +60,7 @@ O teste é a culminação de 8 anos de pesquisa colaborativa entre as duas unive
 
 ## A física por trás da resistência sísmica do aço leve
 
-A força que um terremoto exerce sobre um edifício é calculada pela Segunda Lei de Newton: força é igual a massa multiplicada pela aceleração (F = m × a). Em um terremoto, a aceleração do solo é a mesma para todos os edifícios em determinada localidade. O que muda é a massa. Um edifício em Steel Frame pesa entre 60 e 100 kg/m², enquanto um edifício equivalente em alvenaria convencional pesa entre 1.200 e 1.500 kg/m². Um edifício mais leve simplesmente experimenta forças sísmicas proporcionalmente menores.
+A força que um terremoto exerce sobre um edifício é calculada pela Segunda Lei de Newton: força é igual a massa multiplicada pela aceleração (F = m × a). Em um terremoto, a aceleração do solo é a mesma para todos os edifícios em determinada localidade. O que muda é a massa. Um edifício em Steel Frame pesa bem menos que um equivalente em concreto e alvenaria. Só na parede externa são cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico com reboco. Um edifício mais leve simplesmente experimenta forças sísmicas proporcionalmente menores.
 
 Além do peso, o comportamento do material faz diferença. O aço é dúctil, o que significa que ele se deforma antes de romper, absorvendo energia no processo. O aço pode se alongar até 22% antes de falhar, dando aviso visual de que algo está errado. Concreto e alvenaria são frágeis: resistem bem à compressão, mas quando submetidos a forças que excedem sua capacidade, colapsam de forma súbita. Em um terremoto, onde as forças mudam de direção centenas de vezes por segundo, a ductilidade é a diferença entre uma estrutura que se adapta e uma que se parte.
 
@@ -108,7 +108,7 @@ Sim. Cold-Formed Steel (CFS), usado no teste, e Light Steel Frame (LSF) são o m
 A NBR 15421:2006 (revisada em 2023) regulamenta o projeto de estruturas resistentes a sismos no Brasil. A NBR 16970:2022, que normatiza o Light Steel Frame, contempla carregamentos sísmicos e eólicos em sua Parte 2 (Projeto Estrutural).
 
 **Por que estruturas leves sofrem menos em terremotos?**
-A força sísmica é proporcional à massa do edifício (F = m × a). O Steel Frame pesa entre 60 e 100 kg/m², contra 1.200 a 1.500 kg/m² da alvenaria. Menos massa significa menos força atuando sobre a estrutura. Além disso, o aço é dúctil (se deforma antes de romper), enquanto concreto e alvenaria são frágeis (colapsam de forma súbita).
+A força sísmica é proporcional à massa do edifício (F = m × a). A parede externa de Steel Frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico com reboco. Menos massa significa menos força atuando sobre a estrutura. Além disso, o aço é dúctil (se deforma antes de romper), enquanto concreto e alvenaria são frágeis (colapsam de forma súbita).
 
 **Onde posso assistir ao teste?**
 A UC San Diego publicou vídeos completos dos testes, incluindo explicações da Profa. Hutchinson e sobrevoos por drone. Os vídeos estão disponíveis no canal da universidade no YouTube. O site oficial do projeto é cfs10.ucsd.edu.

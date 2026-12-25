@@ -1,0 +1,291 @@
+{
+  "title": "Parede de steel frame: espessura, camadas e o que muda em cada cômodo",
+  "slug": "anatomia-parede-steel-frame",
+  "excerpt": "Quantos centímetros tem a parede de steel frame, o que vai dentro dela e o que pedir no quarto, no banheiro, na cozinha e na sala de TV antes de fechar.",
+  "category": "Guias e Tutoriais",
+  "tags": [
+    "parede steel frame",
+    "camadas steel frame",
+    "isolamento acústico",
+    "drywall"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 8,
+  "featured": false,
+  "meta_title": "Parede de steel frame: espessura, camadas e cada cômodo",
+  "meta_description": "A parede externa de steel frame tem de 12 a 20 cm e a interna, de 7 a 12. Veja as camadas e o que pedir no quarto, no banheiro, na cozinha e na sala de TV.",
+  "answer_summary": "A parede externa de steel frame pronta costuma ter de 12 a 20 cm, e a divisória interna, de 7 a 12 cm. Ela é formada por acabamento externo, membrana contra água, placa de OSB, estrutura de aço galvanizado com lã no miolo e placas de gesso por dentro. O que muda de um cômodo para outro é o que entra em volta da estrutura: duas placas e janela bem vedada no quarto virado para a rua, placa para umidade e impermeabilização no banheiro, reforço na cozinha e na sala de TV, parede dupla no home theater. Uma divisória com duas placas de cada lado e lã mede de 50 a 54 dB em laboratório. Por m², a parede externa pesa cerca de 44 kg, contra 180 da parede de bloco cerâmico com reboco.",
+  "components": {
+    "ctas": [
+      {
+        "id": "cta-parede",
+        "label": "PRÓXIMO PASSO",
+        "title": "Quer definir as paredes da sua casa cômodo por cômodo?",
+        "actionText": "Solicitar Orçamento",
+        "actionType": "dialog",
+        "description": "Mande a planta. A equipe da Berkahn indica placas, lã, reforços e impermeabilização de cada parede e coloca isso no projeto executivo.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "images": [
+      {
+        "id": "diagrama-camadas",
+        "alt": "Corte da parede externa de steel frame mostrando as seis camadas, do acabamento em placa cimentícia à estrutura de aço com lã e ao drywall interno",
+        "src": "/images/img_blog/anatomia-parede-steel-frame/diagrama-camadas.webp",
+        "layout": "center",
+        "caption": "As seis camadas da parede externa, da face que enfrenta sol e chuva ao acabamento interno. Esquema ilustrativo, fora de escala.",
+        "aspectRatio": "auto",
+        "enableLightbox": true
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-parede",
+        "title": "Perguntas frequentes sobre a parede de steel frame",
+        "questions": [
+          {
+            "question": "Qual a espessura da parede de steel frame?",
+            "answer": "A externa pronta costuma ter de 12 a 20 cm, conforme o perfil e o acabamento de fora. A divisória interna fica entre 7 e 12 cm, e a parede dupla de home theater, em torno de 19 cm."
+          },
+          {
+            "question": "A parede de steel frame é oca?",
+            "answer": "O miolo entre os perfis recebe lã e as instalações. Ela soa diferente da alvenaria quando se bate, e isso não diz nada sobre a resistência, que vem dos perfis e das placas."
+          },
+          {
+            "question": "A parede de steel frame isola o som?",
+            "answer": "Depende da composição. Com uma placa de cada lado e lã, mede de 40 a 49 dB em laboratório. Com duas placas de cada lado, de 50 a 54 dB. A parede dupla chega a 60 a 64 dB. Na casa pronta, conte com cerca de 5 dB a menos."
+          },
+          {
+            "question": "Dá para pendurar TV e armário na parede de steel frame?",
+            "answer": "Dá. Peso leve vai na placa com bucha própria. Prateleira e TV com suporte fixo vão no perfil de aço, cerca de 40 kg por ponto. TV com braço articulado, armário suspenso e bancada pedem reforço previsto no projeto."
+          },
+          {
+            "question": "Parede de steel frame pode ir no banheiro?",
+            "answer": "Pode, com placa resistente à umidade ou cimentícia, impermeabilização na base e no box e montantes a no máximo 40 cm onde houver revestimento cerâmico."
+          },
+          {
+            "question": "A parede de steel frame é mais leve que a de alvenaria?",
+            "answer": "Sim. A parede externa pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco."
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": "peso-fixacao",
+        "rows": [
+          [
+            "Até 10 a 20 kgf por ponto",
+            "Bucha própria para drywall",
+            "Quadro, luminária, prateleira leve"
+          ],
+          [
+            "Até 40 kgf por ponto",
+            "Parafuso direto no montante de aço",
+            "TV, prateleira, suporte médio"
+          ],
+          [
+            "Até 65 kgf por peça (ensaio do IPT, OSB estrutural)",
+            "Reforço previsto em projeto (OSB ou tábua no miolo)",
+            "Armário de cozinha suspenso, bancada, TV com braço articulado"
+          ]
+        ],
+        "caption": "Quanto peso a parede aguenta e como fixar em cada faixa. Fontes: ensaios do IPT nos DATec nº 14 e nº 15 e regra de fixação de cargas da Abragesso.",
+        "headers": [
+          "Carga",
+          "Como fixar",
+          "Exemplos"
+        ],
+        "highlightColumn": 0
+      },
+      {
+        "id": "parede-por-comodo",
+        "caption": "O que pedir em cada ambiente, para levar ao projetista.",
+        "headers": [
+          "Cômodo",
+          "O que pedir",
+          "Por quê"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Quarto virado para a rua",
+            "Duas placas por dentro, lã na largura do perfil e janela bem vedada",
+            "O barulho entra primeiro pela janela"
+          ],
+          [
+            "Suíte ao lado da sala",
+            "Divisória com duas placas de cada lado e lã",
+            "De 50 a 54 dB em laboratório, com 10 a 12 cm"
+          ],
+          [
+            "Banheiro e lavanderia",
+            "Placa para umidade, impermeabilização e montantes a 40 cm",
+            "Água na base, no box e em volta da cuba"
+          ],
+          [
+            "Cozinha",
+            "Reforço para armário e bancada",
+            "Placa sozinha segura pouco peso"
+          ],
+          [
+            "Sala de TV",
+            "Reforço atrás da TV e caminho para os cabos",
+            "Braço articulado puxa a fixação"
+          ],
+          [
+            "Escritório e home theater",
+            "Parede dupla com lã, porta com vedação",
+            "De 60 a 64 dB em laboratório, com 19 cm"
+          ],
+          [
+            "Fachada no sol e na chuva",
+            "Membrana contínua, juntas tratadas e isolamento por fora quando fizer falta",
+            "Calor e água chegam por fora"
+          ]
+        ]
+      },
+      {
+        "id": "camadas-parede",
+        "caption": "As seis camadas da parede externa, de fora para dentro.",
+        "headers": [
+          "Camada",
+          "O que faz",
+          "O que conferir"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Acabamento externo",
+            "Protege e dá a aparência da fachada",
+            "Junta tratada e placa indicada para área externa"
+          ],
+          [
+            "Membrana",
+            "Barra a água e deixa o vapor sair",
+            "Emendas sobrepostas, sem rasgo"
+          ],
+          [
+            "Placa de OSB",
+            "Trava a estrutura contra o vento",
+            "Parafusos na distância do projeto"
+          ],
+          [
+            "Perfis de aço galvanizado",
+            "Sustentam a casa",
+            "Zinco Z275 gravado ou no certificado"
+          ],
+          [
+            "Lã mineral, de vidro ou de PET",
+            "Segura calor e som",
+            "Preenche o vão inteiro, sem falha"
+          ],
+          [
+            "Placa de gesso",
+            "Fecha por dentro e recebe a pintura",
+            "Tipo certo para o cômodo"
+          ]
+        ]
+      },
+      {
+        "id": "espessura-parede",
+        "caption": "Espessura e isolamento de som em laboratório (Rw). Externas: fichas do PBQP-H e ensaio da UFSM. Internas: Associação Brasileira do Drywall, 2018.",
+        "headers": [
+          "Parede",
+          "Espessura",
+          "Som em laboratório"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Externa: cimentícia, OSB, perfil de 90 mm, lã, OSB e gesso",
+            "13,5 a 14,3 cm",
+            "47 a 53 dB"
+          ],
+          [
+            "Externa: cimentícia, perfil de 89 mm, lã e gesso",
+            "cerca de 11,5 cm",
+            "50 dB"
+          ],
+          [
+            "Interna: uma placa de cada lado, sem lã",
+            "7,3 cm",
+            "35 a 39 dB"
+          ],
+          [
+            "Interna: uma placa de cada lado, com lã",
+            "7,3 a 9,5 cm",
+            "40 a 49 dB"
+          ],
+          [
+            "Interna: duas placas de cada lado, com lã",
+            "9,8 a 12 cm",
+            "50 a 54 dB"
+          ],
+          [
+            "Interna dupla: duas estruturas, duas placas de cada lado, com lã",
+            "19,3 cm",
+            "60 a 64 dB"
+          ]
+        ]
+      },
+      {
+        "id": "o-que-se-ouve",
+        "caption": "O que se ouve de uma conversa em voz alta no cômodo ao lado, medido na casa pronta. Referência da NBR 15575-4, reproduzida no guia da CBIC.",
+        "headers": [
+          "Isolamento na casa pronta",
+          "O que chega do outro lado"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "35 dB",
+            "Ouve e entende"
+          ],
+          [
+            "40 dB",
+            "Ouve e entende com dificuldade"
+          ],
+          [
+            "45 dB",
+            "Ouve e não entende"
+          ],
+          [
+            "50 dB ou mais",
+            "Não ouve"
+          ]
+        ]
+      }
+    ],
+    "checklist": {
+      "id": "antes-de-fechar",
+      "title": "Seis decisões antes de fechar a parede",
+      "items": [
+        {
+          "label": "Onde vão TV, armários, prateleiras e quadros pesados",
+          "description": "O reforço é marcado na planta, com altura e largura."
+        },
+        {
+          "label": "Quais paredes precisam de silêncio",
+          "description": "Quarto com sala, quarto com banheiro e escritório. Escreva a meta em decibéis."
+        },
+        {
+          "label": "Onde vai revestimento cerâmico",
+          "description": "Muda a distância entre os montantes e o tipo de placa."
+        },
+        {
+          "label": "Pontos de água, luz, rede e som",
+          "description": "Passam por dentro da parede antes do fechamento."
+        },
+        {
+          "label": "Que janela vai no quarto",
+          "description": "Vidro, vedação e instalação pesam mais que a parede no som da rua."
+        },
+        {
+          "label": "Fotos de cada parede aberta",
+          "description": "Com trena no quadro, servem para qualquer furo no futuro."
+        }
+      ]
+    }
+  }
+}

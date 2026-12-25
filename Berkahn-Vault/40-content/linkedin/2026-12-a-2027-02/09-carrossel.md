@@ -1,7 +1,7 @@
 ---
 tipo: documentacao
 criado: 2026-12-11
-atualizado: 2026-12-14
+atualizado: 2026-12-22
 tags: [project/linkedin, status/active]
 ai_summary: "Roteiro de slides do carrossel do post 09 do LinkedIn (dezembro/2026 a fevereiro/2027)."
 status: active
@@ -22,5 +22,12 @@ Formato 1080x1350, fundo #F4F2EC, texto preto, Manrope, "BERKAHN" e "berkahn.com
 8. "No Light Steel Frame, projeto executivo fechado facilita marcos objetivos no cronograma"
 9. CTA: "Guia completo com a tabela das cláusulas em berkahn.com.br/atualidades"
 
+
+> [!note] Refeito em 22/12/2026
+> A primeira montagem saiu no molde horizontal do 03 e foi reprovada pelo Bruno por ser igual às outras. O roteiro acima vale como conteúdo, não como desenho.
+>
+> Agora são 10 slides em 1080x1350. O carrossel é o contrato fotografado de perto, com a lacuna que precisa estar preenchida circulada a caneta azul: capa, seis cláusulas, o caso do Light Steel Frame, lista para levar na reunião e assinatura. A composição alterna entre papel em cima e mesa preta em cima.
+>
+> Subir no LinkedIn: `graficos/09-contrato-obra-art-rrt-cronograma.pdf`. Os PNGs da pasta de mesmo nome são só para consulta. Fontes: `graficos/fontes/09.mjs` e `09-cena.mjs`. Regra em [[2026-12-regra-de-conteudo]].
 
 Handoff: [[handoff-2026-12-14-conteudo-dez-fev]]

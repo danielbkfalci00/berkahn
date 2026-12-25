@@ -1,38 +1,38 @@
 ---
 tipo: draft-content
-criado: 2026-12-11
-atualizado: 2026-12-11
+criado: 2026-12-23
+atualizado: 2026-12-23
 tags:
   - project/blog
   - status/draft
-  - domain/custos
   - domain/financiamento
-ai_summary: "Atualização de construir-em-2027-vale-a-pena (pauta e5126d1a) para republicar em 30/12/2026. Troca os dados de outubro pelos de dezembro: Selic mantida em 13,75% pelo Copom de 09/12, Focus de 04/12 elevou a Selic de fim de 2027 de 11,75% para 13%, INCC-M acumulado em 12 meses de 6,77% até novembro, CUB R8-N de novembro em R$ 2.247,41 e taxa regulada do crédito imobiliário em 10,26% em outubro. A conta da espera vira R$ 8,5 mil por mês numa obra de R$ 1,5 milhão."
+ai_summary: "Correção de 23/12/2026 em construir-em-2027-vale-a-pena: a CBS começa em 1º de março de 2027, e não em 1º de janeiro, por acordo homologado no STF em 21/12/2026. Dois trechos mudam; o resto é igual ao que está no ar. Precisa sair antes do post 06, de 30/12."
 status: published
 projeto: blog
 slug: construir-em-2027-vale-a-pena
-data_publicacao: 2026-11-02
 title: "Vale a pena começar a obra em 2027? O que dizem os números"
 seo_title: "Construir em 2027 vale a pena? Esperar custa R$ 8,5 mil/mês"
-description: "Construir em 2027 vale a pena? Com Selic em 13,75%, Focus de 13% para o fim de 2027 e INCC-M de 6,77%, esperar juro menor custa caro. Veja a conta."
+description: "Selic mantida em 13,75%, Focus de 13% para o fim de 2027 e INCC-M de 6,77% em 12 meses. A conta de quanto custa esperar para começar a obra e o que o contrato precisa prever com a CBS."
 seo_description: "Selic parada em 13,75%, Focus de 13% para o fim de 2027 e INCC-M de 6,77% em 12 meses. Veja quanto custa esperar para começar a obra em 2027."
 palavras_chave:
   - construir em 2027 vale a pena
-  - projeção incc 2027
-  - selic 2027 construção
-  - custo de construção 2027
-  - reforma tributária construção 2027
+  - incc 2027
+  - previsão incc 2027
+  - esperar para construir
 category: Mercado e Custos
 read_time: 7 min
 author: Equipe Berkahn
+answer_summary: "Pelos números de dezembro de 2026, esperar juro menor para começar a obra em 2027 tende a custar mais do que economiza. O Copom manteve a Selic em 13,75% em 9 de dezembro, e o Boletim Focus de 4 de dezembro projeta 13% para o fim de 2027, uma queda de apenas 0,75 ponto no ano. No mesmo período, o INCC-M da FGV acumulou 6,77% em 12 meses até novembro, o que numa obra de R$ 1,5 milhão equivale a cerca de R$ 8,5 mil por mês de espera. O que está sob controle é o tempo de obra e um contrato que separe tributo de preço na transição da CBS."
+supabase_id: 25b7857f-e602-444d-b4d8-b423a1766241
 url_final: "https://www.berkahn.com.br/atualidades/construir-em-2027-vale-a-pena"
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
-  - copy-sem-travessao
   - steel-frame-domain
+  - article-pipeline
+  - copy-sem-travessao
 material_visual_slug: cover.webp
-supabase_id: 25b7857f-e602-444d-b4d8-b423a1766241
+data_publicacao: 2026-11-02
 ---
 
 Para quem já tem terreno e projeto encaminhado, esperar 2027 em busca de juro menor ficou mais caro do que parecia em outubro. O custo de construir subiu 6,77% em 12 meses até novembro, segundo o INCC-M da FGV, enquanto o mercado adiou a queda da Selic. Numa obra de R$ 1,5 milhão, cada mês de espera custa perto de R$ 8,5 mil em reajuste.
@@ -73,7 +73,7 @@ O tempo de obra é a outra variável sob controle. No Light Steel Frame, sistema
 
 ## O contrato diante da CBS
 
-A partir de 1º de janeiro de 2027, PIS e Cofins deixam de existir e a CBS passa a ser cobrada, conforme a Lei Complementar 214/2025. O IBS segue em alíquota de teste até 2028, e a transição completa vai até 2033. Os detalhes estão no artigo sobre [empreitada e incorporação na reforma tributária](/atualidades/reforma-tributaria-empreitada-incorporacao) e no texto sobre [construção industrializada na reforma](/atualidades/reforma-tributaria-construcao-industrializada).
+A CBS passa a ser cobrada em 1º de março de 2027, no lugar de PIS e Cofins. A Lei Complementar 214/2025 previa 1º de janeiro, e o STF homologou o adiamento em 21 de dezembro de 2026, em decisão que já vale e ainda passa pelo Plenário. Na obra contratada, CBS e IBS somam 5,25% da nota em 2027. O IBS segue em alíquota de teste até 2028, e a transição completa vai até 2033. Os detalhes estão no artigo sobre [empreitada e incorporação na reforma tributária](/atualidades/reforma-tributaria-empreitada-incorporacao) e no texto sobre [construção industrializada na reforma](/atualidades/reforma-tributaria-construcao-industrializada).
 
 Para quem assina contrato em 2027, o ponto prático é pedir que a proposta separe tributo de preço e preveja reequilíbrio se a carga mudar. O crédito de CBS na cadeia de insumos, como aço e chapas, pode mexer no preço de fornecedores ao longo da obra.
 
@@ -101,7 +101,7 @@ Não de imediato. A taxa média do crédito regulado estava em 10,26% ao ano em 
 
 ### O que muda na reforma tributária para quem constrói em 2027?
 
-A CBS substitui PIS e Cofins a partir de janeiro de 2027. O contrato deve separar tributo de preço e prever ajuste se a carga mudar.
+A CBS substitui PIS e Cofins a partir de 1º de março de 2027, data definida em acordo homologado no STF. O contrato deve separar tributo de preço e prever ajuste se a carga mudar.
 
 ### Obra mais curta reduz o custo?
 
@@ -115,11 +115,16 @@ O cenário da virada de 2026 para 2027 combina custo de construção subindo per
 
 ---
 
-ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO
+<!-- vault-rodape-v1 -->
 
-Visual: gráfico de degraus da Selic (SGS 432, jan/2024 a dez/2026) com linha do INCC-M de 12 meses (SGS 7456 acumulado), mesmos dados do post do LinkedIn (ver dados/construir-em-2027-vale-a-pena.json, campo grafico_dados nas notas 06).
-Links internos (6): reforma-tributaria-empreitada-incorporacao, reforma-tributaria-construcao-industrializada, isencao-icms-energia-solar-sp, financiar-construcao-light-steel-frame, custo-steel-frame-m2-2026 (substitui quanto-custa-construir-steel-frame-precos-m2-2026, página antiga do cluster de preço; a página-mãe é custo-steel-frame-m2-2026), FAQ.
-Links externos: BCB SGS e Focus (Olinda), SindusCon-SP CUB, Planalto LC 214/2025.
-Schema: Article + FAQPage. Preservar slug e published_at; atualizar updated_at.
-Contextos: [[berkahn-brand]], [[seo-aeo-strategy]].
-Observações: cerca de 1.250 palavras; público de casa de 300 m² e obra de R$ 1,5 milhão.
+**Relacionado**: [[blog]] · [[reforma-tributaria-empreitada-incorporacao]] · [[selic-2027-financiamento-construcao]]
+
+**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]] · [[article-pipeline]] · [[copy-sem-travessao]]
+
+---
+
+## ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO:
+
+**O que mudou em relação à versão no ar:** só a data de início da CBS, em dois trechos, e a alíquota de 5,25% para obra contratada. Fontes em [[reforma-tributaria-empreitada-incorporacao]].
+
+**Urgente:** o post 06 leva a esta página em 30/12.

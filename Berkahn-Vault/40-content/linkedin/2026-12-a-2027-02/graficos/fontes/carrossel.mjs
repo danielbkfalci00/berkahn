@@ -1,5 +1,6 @@
+// Molde antigo, usado só pelo carrossel 03 (21/12/2026). O Bruno reprovou o molde repetido em 22/12: peça nova usa paginas.mjs.
 // Carrossel do LinkedIn em PDF, na mesma linguagem dos gráficos (1920x1080). Rodar da raiz do repositório.
-// slides: [{ titulo: [linhas], sub, direita: html, fonte? }]. Saída: <nome>.pdf e um PNG por slide em <nome>/.
+// slides: [{ titulo: [linhas], sub, direita: html, fonte?, classe? }]. classe vai na <section>, para ajuste de um slide só. Saída: <nome>.pdf e um PNG por slide em <nome>/.
 import puppeteer from 'puppeteer-core';
 import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -7,7 +8,7 @@ import { CHROME, fonte, W, H } from './base.mjs';
 
 const ALTURA_LINHA = 119, TOPO_SUB = 154;
 
-const slide = s => `<section><h2 class="esq">${s.titulo.join('<br>')}</h2>
+const slide = s => `<section class="${s.classe ?? ''}"><h2 class="esq">${s.titulo.join('<br>')}</h2>
 <p class="esq sub" style="top:${TOPO_SUB + s.titulo.length * ALTURA_LINHA}px">${s.sub}</p>${s.direita}
 ${s.fonte ? `<p class="dir fonte">${s.fonte}</p>` : ''}<p class="esq marca">berkahn.com.br</p></section>`;
 

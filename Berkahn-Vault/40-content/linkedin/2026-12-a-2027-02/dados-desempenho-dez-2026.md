@@ -1,9 +1,9 @@
 ---
 tipo: documentacao
 criado: 2026-12-14
-atualizado: 2026-12-14
+atualizado: 2026-12-21
 tags: [project/linkedin, project/blog, status/active]
-ai_summary: "Digest GSC e GA4 de 10/11 a 07/12/2026 usado para montar o calendário de dezembro a fevereiro."
+ai_summary: "Dados usados no calendário de dez/2026 a mar/2027: GSC e GA4 de nov/dez, LinkedIn nativo de 12 meses (47 posts, tabela em dados/linkedin-posts-2026.csv) e o que o /admin guarda: relatórios mensais, profundidade de leitura, buscas e 76 leads."
 status: active
 projeto: linkedin
 ---
@@ -293,3 +293,140 @@ steel-frame-vs-wood-frame 75% 3
 aprovar-projeto-prefeitura-sp 25% 2
 aprovar-projeto-prefeitura-sp 50% 2
 aprovar-projeto-prefeitura-sp 75% 2
+
+# Atualização de 21/12/2026
+
+## LinkedIn nativo, 12 meses (painel da página, lido em 21/12/2026)
+
+463 seguidores, 9 novos em 30 dias. De 20/11 a 19/12: 376 impressões, 41 reações, 4 comentários, 0 compartilhamentos. Seguidores: 53% na Grande São Paulo; funções mais comuns são operações 14%, desenvolvimento de negócios 12% e engenharia 10%; setores construção 10% e infraestrutura 10%.
+
+| Mês | Posts | Mediana de impressões |
+|---|---|---|
+| jan | 1 | 1.020 |
+| fev | 1 | 320 |
+| mar | 5 | 385 |
+| abr | 5 | 213 |
+| mai | 4 | 146 |
+| jun | 4 | 165 |
+| jul | 5 | 118 |
+| ago | 4 | 101 |
+| set | 5 | 91 |
+| out | 1 | 118 |
+| nov | 9 | 57 |
+| dez | 3 | 21 (dois com menos de uma semana) |
+
+São 47 posts com métrica, 46 em imagem e 1 em vídeo. Um 48º, de 05/06, aparece sem número.
+
+| Destaque | Data | Impressões | Cliques | Reações | Comentários | Engajamento |
+|---|---|---|---|---|---|---|
+| Apresentação aos corretores de Limeira | 16/04 | 710 | 184 | 22 | 8 | 30,6% |
+| Por que LSF ainda é exceção (fundação da empresa) | 22/01 | 1.020 | 35 | 13 | 4 | 5,4% |
+| Resistência ao fogo | 19/03 | 713 | 30 | 29 | 12 | 10,1% |
+| Custo contra alvenaria | 31/03 | 508 | 12 | 16 | 3 | 6,3% |
+| Terremoto, teste de 10 andares | 11/03 | 385 | 23 | 12 | 3 | 10,4% |
+| Reforma tributária | 29/04 | 195 | 20 | 10 | 2 | 17,4% |
+
+**Cuidados na leitura:** só dois posts do ano foram de marca, os de 16/04 e 22/01. A taxa de engajamento de novembro (8% a 23%) parece alta porque o alcance caiu e o denominador ficou pequeno. O painel não explica a queda de alcance.
+
+## Site e busca (GA4 até 20/12, GSC até 18/12)
+
+- GSC de 21/11 a 18/12: 1.051 cliques e 69.532 impressões. Nas quatro semanas anteriores foram 969 e 51.565. O CTR caiu de 1,88% para 1,51%.
+- `custo-steel-frame-m2-2026`: 441 cliques, 42% do total.
+- De julho a 20/12: 33 `generate_lead`. Google orgânico 21, ChatGPT 5, direto 5, Bing 1, Gemini 1, LinkedIn 0. WhatsApp: Google 86 cliques, ChatGPT 24, LinkedIn 1.
+- LinkedIn no mesmo período: 47 sessões. Trinta são da home e da apresentação executiva, vindas de 3 usuários no máximo, provável uso interno. Quatorze caíram em artigos. O GA4 só conta quem aceitou cookies e perde parte do tráfego do aplicativo.
+
+| Página com muita impressão e pouco clique | Impressões | CTR | Posição |
+|---|---|---|---|
+| telhado-steel-frame-tipos-custo-m2 | 5.642 | 0,9% | 5,1 |
+| quanto-custa-construir-steel-frame-precos-m2-2026 | 5.529 | 0,9% | 9,2 |
+| quanto-custa-projeto-casa | 5.526 | 0,3% | 6,7 |
+| entrada-financiamento-construcao | 3.481 | 0,2% | 5,5 |
+| steel-frame-vs-alvenaria | 3.009 | 0,7% | 5,2 |
+| steel-frame-vantagens-desvantagens | 892 | 0,6% | 17,2 |
+
+
+# Dados do admin, lidos em 21/12/2026
+
+Fonte: tabelas `analytics_snapshots` (11 relatórios mensais, fev a dez), `conteudo_performance_snapshots` (193 janelas por pauta), `leads` (76, lidos sem nome, e-mail ou telefone) e `conteudo_pautas`. O GA4 só conta quem aceita cookies a partir de agosto, então usuários e sessões de agosto em diante não se comparam com julho. O GSC não muda de regra e serve para comparar o ano.
+
+## Busca: o que as pessoas procuram
+
+| Mês | Cliques GSC | Impressões | CTR | Posição |
+|---|---|---|---|---|
+| jul | 1.370 | 42.011 | 3,3% | 4,5 |
+| ago | 1.409 | 51.422 | 2,7% | 4,9 |
+| set | 1.261 | 49.248 | 2,6% | 4,8 |
+| out | 859 | 39.980 | 2,2% | 4,7 |
+| nov | 1.172 | 67.287 | 1,7% | 5,1 |
+
+Consultas de setembro a dezembro agrupadas por assunto:
+
+| Assunto | Impressões | Cliques | CTR | Posição |
+|---|---|---|---|---|
+| Custo e preço (m², 100 m², "mais barato que alvenaria") | 21.038 | 569 | 2,7% | 5,3 |
+| "Steel frame" sem complemento | 4.805 | 74 | 1,5% | 12,0 |
+| Parede (espessura, perfil, drywall) | 2.135 | 17 | 0,8% | 7,9 |
+| Laje e piso | 1.536 | 5 | 0,3% | 6,1 |
+| Comparação com alvenaria | 1.156 | 12 | 1,0% | 11,3 |
+| Vantagens, desvantagens, problemas | 999 | 4 | 0,4% | 26,4 |
+| Telhado | 879 | 6 | 0,7% | 3,8 |
+| Construtora, empresa, cidade | 867 | 69 | 8,0% | 8,7 |
+| Normas e aprovação (NBR 16970) | 539 | 7 | 1,3% | 10,7 |
+| Financiamento | 479 | 2 | 0,4% | 12,7 |
+| Térmico, acústico, fogo, durabilidade | 150 | 0 | 0% | 23 a 40 |
+
+Leitura: a dúvida de quem pesquisa é preço, e depende do artigo de custo. Parede e laje têm procura e quase nenhum clique, com a página na primeira ou segunda tela. Conforto, fogo e durabilidade quase não aparecem em busca, mas foram os assuntos que deram conversa no LinkedIn. Quem procura "construtora" clica 8% das vezes.
+
+Consultas com mais impressão: "steel frame valor m2" (2.212, posição 2,1), "steel frame é mais barato que alvenaria" (1.893, posição 3,1), "casas steel frame preço m2" (1.746), "steel frame preço" (1.504), "casa steel frame 100m2 preço" (924). Consultas com o ano antigo ("valor m2 2023", "preço m2 2023") somam 596 impressões sem clique: quem busca preço procura o ano corrente.
+
+## Artigos: quem lê até o fim
+
+Abril a dezembro, artigos do blog. Profundidade é a parte dos leitores que passou de 25% e chegou a 75% do texto (eventos de agosto a dezembro).
+
+| Categoria | Artigos | Cliques GSC | Cliques por artigo | Tempo médio | Chegam a 75% | Leads |
+|---|---|---|---|---|---|---|
+| Mercado e Custos | 19 | 6.047 | 318 | 93 s | 48% | 8 |
+| Guias e Tutoriais | 25 | 976 | 39 | 128 s | 54% | 2 |
+| Tecnologia e Inovação | 10 | 117 | 12 | 142 s | 71% | 1 |
+| Segurança e Normas | 7 | 114 | 16 | 120 s | 34% | 0 |
+| Sustentabilidade | 4 | 21 | 5 | 125 s | 57% | 0 |
+
+Cinco artigos somam 85% dos cliques de busca. O de custo por m² tem 4.808 cliques, 2,8% de CTR e 96 s de leitura; o leitor pega o número e sai. Os técnicos atraem pouca gente e são lidos com mais calma: fogo 200 s e 70%, patologias 148 s e 59%, anatomia da parede 131 s e 56%.
+
+O admin ainda aponta três artigos fora do índice do Google: `laje-seca-steel-frame` e `iptu-2027-sao-paulo-casa-nova` ("descoberto, não indexado") e `contrato-obra-art-rrt-cronograma` (desconhecido). Os três aparecem em posts deste calendário.
+
+## Site e conversão
+
+- 61% dos usuários estão no celular.
+- Fontes, em sessões de novembro: Google 537, direto 70, IA 38, LinkedIn 21, Bing 13. O LinkedIn passou de 30 sessões em abril para entre 0 e 21 por mês desde maio.
+- Eventos, setembro a novembro: 102 cliques em CTA, 87 em WhatsApp, 27 `generate_lead`. O WhatsApp é clicado na home, em `/empresa`, `/servicos` e `/residencial`; nos artigos, quase só no de custo.
+- `/apresentacao-executiva` prende 204 s em média e é a página que os acessos do LinkedIn mais abrem fora a home.
+
+## Leads (76, sendo 29 importados da planilha antiga)
+
+| Mês | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez até 21 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Leads | 1 | 2 | 4 | 6 | 6 | 8 | 3 | 15 | 13 | 10 | 8 |
+
+- Página de origem: home 16, `/residencial` 7, `/servicos` 5, `/empresa` 3, artigos 11 (6 nos dois artigos de custo), sem registro 30, quase todos importados. Nenhum com origem no LinkedIn. Quatro vieram do ChatGPT e um do Gemini.
+- Segmento: residencial 39, comercial 8, sem definição 29.
+- Situação: 23 novos, 16 em contato, 10 qualificados, 5 com proposta, 5 com projeto em espera, 1 convertido, 16 desqualificados.
+- Motivos de desqualificação: alvenaria em 3 (passou, perdeu ou optou por alvenaria), sem resposta em 4, obra pequena em 2 (uma de 7 m²), fora do perfil em 3.
+- A área da obra só começou a ser registrada em novembro e quase nenhum lead tem esse campo preenchido.
+
+## LinkedIn por período (tabela completa em `dados/linkedin-posts-2026.csv`)
+
+| Período | Posts | Mediana de impressões | Mediana de reações | Comentários | Compartilhamentos | Cliques |
+|---|---|---|---|---|---|---|
+| jan a abr | 12 | 327 | 12 | 43 | 17 | 353 |
+| mai a jul | 13 | 130 | 9 | 5 | 7 | 42 |
+| ago a out | 10 | 103 | 7 | 2 | 4 | 28 |
+| nov a dez | 12 | 56 | 7 | 4 | 2 | 22 |
+
+- Posts com ao menos um compartilhamento tiveram mediana de 187 impressões; sem compartilhamento, 89. Com dois ou mais comentários, 206; com menos, 99.
+- De agosto a dezembro, posts de sistema e de conta ficaram parecidos (mediana 61 e 83). O assunto mudou pouco o alcance; a conversa e o compartilhamento mudaram.
+- As reações ficaram entre 5 e 10 por post o ano inteiro, o que indica um grupo fixo de cerca de dez pessoas reagindo.
+- 46 dos 47 posts usaram a mesma forma, imagem gerada com título. O único vídeo, de 18/12, teve 21 impressões em três dias.
+- O painel mostra os posts 01, 02 e 04 deste lote publicados em 14, 16 e 18/12 pelo perfil de Bruno Falci. O post de calor da parede foi publicado duas vezes, em 24 e 28/11.
+
+Regra derivada: [[2026-12-regra-de-conteudo]]

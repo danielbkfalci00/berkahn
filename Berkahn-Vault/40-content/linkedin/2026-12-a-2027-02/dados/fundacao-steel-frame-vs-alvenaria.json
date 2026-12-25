@@ -1,0 +1,121 @@
+{
+  "title": "Fundação em steel frame e em alvenaria: custo, peso e prazo",
+  "slug": "fundacao-steel-frame-vs-alvenaria",
+  "excerpt": "Quanto a fundação custa em cada sistema na mesma casa, por que o peso muda o projeto e o que a alvenaria perdoa e o steel frame não.",
+  "category": "Guias e Tutoriais",
+  "tags": [
+    "fundação steel frame",
+    "fundação alvenaria",
+    "radier",
+    "comparativo"
+  ],
+  "author": "Equipe Berkahn",
+  "read_time": 5,
+  "featured": false,
+  "meta_title": "Fundação em steel frame x alvenaria: custo, peso e prazo",
+  "meta_description": "Na mesma casa, a fundação saiu 26% mais barata em steel frame que em alvenaria num estudo, e igual em outro. Veja o que muda no custo, no peso e no prazo.",
+  "answer_summary": "A fundação de uma casa em steel frame pode custar menos que a de alvenaria, porque a casa pesa menos e a carga chega distribuída pelas paredes. Num estudo da Unipar, de 2021, que orçou a mesma casa térrea de 136 m² nos dois sistemas, sem mão de obra nem equipamentos, a fundação saiu R$ 33.961 em steel frame e R$ 45.653 em alvenaria, 26% a menos. Em outro, de Guarapuava, o mesmo radier de 15 cm serviu aos dois projetos e não houve economia. Uma parede externa de steel frame pesa cerca de 44 kg por m², contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco. Em troca, o steel frame exige base nivelada com precisão, porque a estrutura chega cortada na medida.",
+  "components": {
+    "ctas": [
+      {
+        "id": "cta-fundacao",
+        "label": "PRÓXIMO PASSO",
+        "title": "Qual fundação faz sentido para o seu terreno?",
+        "actionText": "Falar com a Berkahn",
+        "actionType": "dialog",
+        "description": "Mande a sondagem ou o endereço do terreno. A equipe avalia solo, desnível e cargas da casa e indica a fundação para o seu projeto.",
+        "defaultSegment": "residencial"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-fundacao",
+        "title": "Perguntas frequentes",
+        "questions": [
+          {
+            "question": "Steel frame precisa de fundação?",
+            "answer": "Precisa. A casa pesa menos, e isso permite uma fundação mais simples em muitos terrenos, em geral um radier. Ela continua dependendo de sondagem e de projeto."
+          },
+          {
+            "question": "Qual fundação é mais barata, a de steel frame ou a de alvenaria?",
+            "answer": "Num estudo que orçou a mesma casa nos dois sistemas, sem mão de obra, a de steel frame saiu 26% mais barata. Em outro, o radier foi igual nos dois. A economia aparece quando o projeto aproveita o peso menor."
+          },
+          {
+            "question": "O que é fundação rápida?",
+            "answer": "É como o mercado chama as soluções com pouca escavação e execução curta, como o radier. A fundação tradicional costuma ser a de sapatas ou estacas com vigas baldrame, que tem mais etapas."
+          },
+          {
+            "question": "Posso aproveitar a fundação de uma casa antiga?",
+            "answer": "Às vezes. Um engenheiro precisa avaliar a fundação existente e o solo antes de projetar a obra nova sobre ela, mesmo que a estrutura seja leve."
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": "comparativo-tecnico",
+        "caption": "Custos: Unipar, 2021, casa térrea de 136 m² em Guaíra (PR), sem mão de obra nem equipamentos. Peso: ensaio da UFSM e guia da CBIC para a NBR 15575.",
+        "headers": [
+          "Critério",
+          "Steel frame",
+          "Alvenaria"
+        ],
+        "highlightColumn": 1,
+        "rows": [
+          [
+            "Peso da parede externa pronta",
+            "cerca de 44 kg por m²",
+            "cerca de 180 kg por m²"
+          ],
+          [
+            "Como a carga chega ao solo",
+            "Distribuída ao longo das paredes",
+            "Concentrada nos pilares, na estrutura comum"
+          ],
+          [
+            "Fundação mais comum em terreno plano",
+            "Radier",
+            "Sapata, estaca ou radier"
+          ],
+          [
+            "Custo da fundação na mesma casa",
+            "R$ 33.961",
+            "R$ 45.653"
+          ],
+          [
+            "Parte da fundação no custo da obra",
+            "6,8%",
+            "12,1%"
+          ],
+          [
+            "Desnível aceito na base",
+            "1 mm por metro, pelo projeto da NBR 16970-3",
+            "Corrigido na massa de assentamento"
+          ]
+        ]
+      }
+    ],
+    "checklist": {
+      "id": "fundacao-bem-executada",
+      "title": "O que pedir em qualquer sistema",
+      "items": [
+        {
+          "label": "Sondagem antes do projeto",
+          "description": "No mínimo dois furos até 200 m² de projeção da casa, pela NBR 8036."
+        },
+        {
+          "label": "Projeto feito para o sistema escolhido",
+          "description": "O mapa de cargas da estrutura precisa chegar ao projetista da fundação."
+        },
+        {
+          "label": "Tubulações testadas antes do concreto",
+          "description": "Água, esgoto e elétrica, com foto de cada trecho."
+        },
+        {
+          "label": "Nível e medidas conferidos",
+          "description": "Com registro, antes de liberar a etapa seguinte."
+        }
+      ]
+    }
+  }
+}

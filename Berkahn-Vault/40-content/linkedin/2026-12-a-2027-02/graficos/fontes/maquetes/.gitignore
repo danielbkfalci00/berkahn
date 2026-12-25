@@ -1,0 +1,8 @@
+# Renders de teste, para acertar luz e câmera
+*-teste.jpg
+# Quadros dos vídeos, refeitos por node NN.mjs
+.quadros/
+# Texturas que acervo3d.mjs refaz quando faltam
+textura-*.png
+!textura-osb.png
+!textura-marmore.png

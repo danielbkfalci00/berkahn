@@ -1,130 +1,117 @@
 ---
-
 tipo: draft-content
-criado: 2026-07-20
-atualizado: 2026-10-20
+criado: 2026-12-23
+atualizado: 2026-12-23
 tags:
   - project/blog
-  - status/published
-  - domain/steel-frame
+  - status/draft
   - domain/lsf
-ai_summary: "REVISÃO PENDENTE do artigo publicado (correção de carga suspensa pelos DATec 14 e 15 e pela regra da Abragesso, no lugar de 100 kg ou mais sem fonte). Dados completos em Docs/revisoes-blog/2026-10-anatomia-parede-dados.json. Não há pauta de blog vinculada ao post (só a de LinkedIn), então a revisão staged precisa de vínculo antes. Guia técnico da parede de steel frame camada por camada: estrutura de aço Z275, OSB, membrana, lã e acabamento. Desempenho real de som (45–66 dB), calor (0,70 W/m²K) e fogo, com normas. Público residencial alto padrão + técnico."
+  - domain/steel-frame
+  - domain/drywall
+ai_summary: "Revisão de 23/12/2026 da URL publicada, pela pauta f52ed1a2 (parede por cômodo, sugestão do Bertevas). Responde a \"parede steel frame\" (mais de 1.200 impressões em 90 dias, posição 7 a 12) com espessura, camadas e o que pedir em cada cômodo. Corrige o que estava errado no ar: a parede de alvenaria não pesa 1.200 kg por m² (são cerca de 180), a parede dupla dá de 60 a 64 dB em laboratório e não 66 em campo, e a NBR 15575 não exige isolamento entre cômodos da mesma casa."
 status: published
 projeto: blog
 slug: anatomia-parede-steel-frame
-data_publicacao: 2026-07-20
-title: "Anatomia da Parede de Steel Frame: Camada por Camada"
-seo_title: "Parede de Steel Frame: Anatomia Camada por Camada | Berkahn"
-description: "Da fachada ao acabamento interno, entenda cada camada da parede de steel frame, sua função, espessura e desempenho real. Tire suas dúvidas com a Berkahn."
-seo_description: "Entenda a parede de steel frame camada por camada: estrutura de aço, OSB, membrana, lã e acabamento. Desempenho real de som, calor e fogo, com normas."
+title: "Parede de steel frame: espessura, camadas e o que muda em cada cômodo"
+seo_title: "Parede de steel frame: espessura, camadas e cada cômodo"
+description: "Quantos centímetros tem a parede de steel frame, o que vai dentro dela e o que pedir no quarto, no banheiro, na cozinha e na sala de TV antes de fechar."
+seo_description: "A parede externa de steel frame tem de 12 a 20 cm e a interna, de 7 a 12. Veja as camadas e o que pedir no quarto, no banheiro, na cozinha e na sala de TV."
 palavras_chave:
+  - parede steel frame
   - parede de steel frame
-  - camadas do steel frame
-  - drywall steel frame
-  - isolamento termoacústico
-  - desempenho steel frame
-category: Guias
-read_time: 11 min
+  - espessura parede steel frame
+  - camadas parede steel frame
+  - parede interna steel frame
+  - isolamento acústico parede steel frame
+category: Guias e Tutoriais
+read_time: 8 min
 author: Equipe Berkahn
-answer_summary: "A parede de steel frame é composta por seis camadas especializadas: estrutura de aço galvanizado Z275, isolamento de lã no miolo, placa estrutural de OSB, membrana hidrófuga, acabamento externo em placa cimentícia ou EIFS e fechamento interno em drywall. Cada camada cumpre uma função — estrutura, rigidez, vedação de água, isolamento e acabamento. Esse arranjo pesa de 60 a 100 kg/m², contra 1.200 a 1.500 kg/m² da alvenaria, isola de 45 a 66 decibéis conforme a configuração e deixa passar cerca de quatro vezes menos calor, com transmitância de 0,70 W/m²K segundo medição do ENCAC. O desempenho depende da ordem correta das camadas e da execução precisa."
+answer_summary: "A parede externa de steel frame pronta costuma ter de 12 a 20 cm, e a divisória interna, de 7 a 12 cm. Ela é formada por acabamento externo, membrana contra água, placa de OSB, estrutura de aço galvanizado com lã no miolo e placas de gesso por dentro. O que muda de um cômodo para outro é o que entra em volta da estrutura: duas placas e janela bem vedada no quarto virado para a rua, placa para umidade e impermeabilização no banheiro, reforço na cozinha e na sala de TV, parede dupla no home theater. Uma divisória com duas placas de cada lado e lã mede de 50 a 54 dB em laboratório. Por m², a parede externa pesa cerca de 44 kg, contra 180 da parede de bloco cerâmico com reboco."
 supabase_id: ef3f8039-0a2b-4246-bcc9-cc95f54d5577
 url_final: "https://www.berkahn.com.br/atualidades/anatomia-parede-steel-frame"
 contextos_aplicados:
   - berkahn-brand
   - seo-aeo-strategy
+  - steel-frame-domain
   - article-pipeline
   - copy-sem-travessao
-  - steel-frame-domain
-linkedin_slug: null
 material_visual_slug: cover.webp
+data_publicacao: 2026-07-20
 ---
-Abra uma parede de alvenaria e você encontra a mesma coisa do começo ao fim, tijolo e argamassa. Abra uma parede de steel frame e encontra seis camadas diferentes, cada uma fazendo um trabalho específico. Essa é a diferença que confunde quem está conhecendo o sistema pela primeira vez, e também a que explica por que uma parede que pesa quinze vezes menos que a de alvenaria pode isolar mais som, deixar passar menos calor e durar mais de um século.
 
-A Berkahn é uma construtora de [Light Steel Frame (LSF)](/atualidades/guia-definitivo-steel-frame-brasil), um sistema construtivo industrializado que usa perfis de aço galvanizado como estrutura, fechados por placas e preenchidos com isolante. A partir daqui vamos chamá-lo de steel frame, como já se diz no mercado. A ideia deste guia é simples, abrir a parede e mostrar o que tem dentro, da face que enfrenta o sol e a chuva até a superfície que recebe a pintura na sala. Quem vai construir entende o que está comprando. Quem projeta encontra as normas e os números na ponta dos dedos.
+A parede externa de steel frame pronta costuma ter de 12 a 20 cm, e a divisória interna, de 7 a 12 cm. Por dentro vão o perfil de aço, a lã e as placas que fecham os dois lados. O que muda de um cômodo para outro é o que entra em volta dessa estrutura.
 
-[STATS:numeros-parede]
+Quarto virado para a rua pede duas placas e janela bem vedada. Banheiro pede placa para umidade e impermeabilização. Sala de TV e cozinha pedem reforço antes de fechar a parede. Essas escolhas são feitas no projeto, porque depois da pintura significam abrir a parede.
 
-## A lógica do sistema: cada camada faz uma coisa bem feita
+[TABLE:parede-por-comodo]
 
-A alvenaria resolve tudo por massa. Uma parede pesada resiste, segura o som e demora a transferir calor porque é grossa e densa, então um único material tenta dar conta de estrutura, isolamento e acabamento ao mesmo tempo, e costuma fazer cada coisa de forma apenas razoável.
+## As camadas da parede externa
 
-O steel frame trabalha por especialização. O aço dá a estrutura, a placa de madeira dá a rigidez, a membrana cuida da água, a lã cuida do som e do calor, o gesso dá o acabamento. É a lógica de uma boa roupa de montanha, onde uma camada corta o vento, outra isola o frio e outra deixa o corpo respirar, em vez de um casacão único que pesa e incomoda. Esse arranjo é o que permite ao sistema pesar de 60 a 100 kg por metro quadrado, contra 1.200 a 1.500 kg da [alvenaria equivalente](/atualidades/steel-frame-vs-alvenaria). Menos carga descendo para o solo significa fundação mais simples e mais barata. E como os perfis são fabricados em escala industrial, a precisão de montagem fica na faixa de 1 a 2 milímetros, contra os 10 a 20 milímetros que se aceita como normal na obra tradicional.
+O Light Steel Frame é o sistema construtivo de perfis leves de aço galvanizado, montados a seco. Na alvenaria, um material só faz estrutura, vedação e isolamento. No steel frame, cada camada tem uma função, e é isso que permite montar uma parede diferente para cada ambiente.
 
-[CHART:peso-comparativo]
-
-## A estrutura de aço, o esqueleto que sustenta tudo
-
-No centro de cada parede está o quadro de aço. Os perfis são moldados a frio a partir de bobinas de aço galvanizado e seguem a ABNT NBR 15253, que define os requisitos para os perfis usados em painéis estruturais do steel frame. Os dois tipos básicos são a guia, que corre na base e no topo do painel, e o montante, a peça vertical instalada de 40 em 40 ou de 60 em 60 centímetros, que recebe o peso e leva para a fundação.
-
-A norma exige um detalhe que define a durabilidade do sistema, o revestimento de zinco mínimo Z275, ou seja, 275 gramas de zinco por metro quadrado de chapa. O zinco protege o aço por sacrifício, e como a estrutura fica selada dentro da parede, longe da água, a corrosão praticamente não avança. O Portal Steel Frame cita investigações feitas no Canadá e na França segundo as quais esse revestimento garante vida útil acima de cem anos, mesmo em regiões próximas ao mar. O cálculo desses perfis segue a ABNT NBR 14762, e desde 2022 o país conta com a ABNT NBR 16970, primeira norma brasileira dedicada só ao Light Steel Framing, dividida em desempenho, projeto estrutural e interface entre sistemas, conforme registra a ABCEM.
-
-Quem bate na parede acha que ela é oca, mas o miolo não fica vazio. Ele é preenchido com lã, abriga as instalações e é travado pelas placas parafusadas nas duas faces. Por isso a parede resiste a vento forte e a impacto melhor do que a impressão tátil sugere.
-
-[NORMS:normas-parede]
-
-## A parede externa, da face interna para fora
-
-A fachada é a parede mais complexa porque leva sol, chuva e variação de temperatura o dia inteiro. Vale percorrê-la de dentro para fora, na ordem em que as camadas aparecem.
-
-Encostado nos montantes pelo lado de dentro vem o fechamento interno em gesso acartonado, o drywall, que recebe a pintura do ambiente. Atrás dele, quando o projeto pede, entra uma barreira de vapor, normalmente uma folha fina de alumínio, que impede o vapor gerado no banho e na cozinha de migrar para dentro da parede e condensar ao tocar o aço mais frio.
-
-No miolo, entre os montantes, fica o isolamento termoacústico. Aqui entram a lã de vidro, a lã de rocha ou a lã de PET, em espessuras que acompanham a largura do perfil, em geral de 90 a 140 milímetros. Essa é a camada que mais trabalha. Ela segura o calor e absorve o som, e é também por ela que correm os eletrodutos e a tubulação, sem quebrar nada.
-
-Pela face externa dos montantes vem a placa estrutural, quase sempre o OSB, aquele painel de tiras de madeira reflorestada prensadas e cruzadas. A função principal dele é dar rigidez ao painel e travar a estrutura contra esforços laterais. Boa parte da resistência do steel frame a ventania e movimentação vem dessa placa.
-
-Sobre o OSB vai a camada mais subestimada do conjunto, a membrana de barreira de água e vento, ou membrana hidrófuga. Ela funciona como um tecido técnico respirável, barra a água líquida que vem de fora e ao mesmo tempo deixa o vapor de dentro escapar, o que evita condensação no interior da parede. Quando ela é mal instalada, com sobreposição errada entre as faixas, toda a engenharia do sistema fica comprometida, porque água que entra e não sai é o que de fato ameaça qualquer construção a seco.
-
-Por último, o acabamento externo. No Brasil a escolha mais comum é a placa cimentícia, regida pela ABNT NBR 15498, parafusada nos perfis e tratada nas juntas, recebendo uma massa de base que deixa a fachada com aspecto contínuo, sem juntas aparentes, pronta para pintura ou revestimento. A alternativa de maior desempenho térmico é o EIFS, sigla para o sistema de isolamento e acabamento externo, em que placas de EPS vão por fora da estrutura, cobertas por argamassa com malha de fibra de vidro e textura final. Como o isolante fica do lado de fora dos montantes, o EIFS ataca o problema das [pontes térmicas](/atualidades/isolamento-termico-acustico-steel-frame), aquelas regiões onde o aço, bom condutor, criaria um atalho para o calor atravessar a parede.
+[TABLE:camadas-parede]
 
 [IMAGE:diagrama-camadas]
 
-## A parede interna, mais simples e mais flexível
+A ordem importa tanto quanto o material. A membrana mal emendada ou a junta sem tratamento deixa a água entrar, e água parada dentro da parede é o que mais estraga uma construção a seco.
 
-As divisórias que não sustentam carga seguem outra lógica. São paredes de drywall regidas pela ABNT NBR 15758, montadas com perfis de 48, 70 ou 90 milímetros e fechadas com chapa de gesso nas duas faces, com ou sem lã no miolo, conforme o conforto acústico desejado.
+## Qual a espessura da parede de steel frame
 
-A chapa de gesso segue a ABNT NBR 14715 e vem em [três tipos que o projeto precisa especificar certo](/atualidades/drywall-st-ru-rf). A standard, branca, é para áreas secas como quartos e salas. A resistente à umidade, verde, recebe aditivos que, pela norma, derrubam a absorção de água para no máximo 5%, contra mais de 30% da chapa comum, e por isso vai em banheiros e cozinhas. A resistente ao fogo, rosa, leva fibra de vidro no núcleo e é usada onde a legislação de incêndio exige. A vantagem prática das divisórias internas é que elas são mais finas que a alvenaria, devolvem área útil ao imóvel, e quando precisa de manutenção numa tubulação basta abrir e refechar uma placa.
+A espessura vem do perfil, do número de placas e do acabamento de fora. As composições externas com placa cimentícia avaliadas no PBQP-H, o programa federal de qualidade da construção, ficam entre 11 e 14 cm. Com isolamento por fora ou perfil mais largo, a parede se aproxima dos 20 cm.
 
-[TABLE:drywall-tipos]
+[TABLE:espessura-parede]
 
-## Quanto a parede isola de som, com números
+O isolamento de som nessa tabela é o de laboratório. Na casa pronta, a Associação Brasileira do Drywall estima cerca de 5 dB a menos, porque o som também passa por porta, piso e forro. Quando alguém prometer um número, pergunte se ele foi medido na obra ou no laboratório.
 
-Acústica é o assunto onde mais circula informação errada sobre o steel frame, e onde os dados mais ajudam o sistema quando o projeto é bom. A alvenaria isola por massa pura. O steel frame isola por um princípio mais eficiente, o massa-mola-massa, duas placas rígidas separadas por uma cavidade com lã que transforma a energia sonora em calor por fricção.
+## O que muda em cada cômodo
 
-Os números mostram o tamanho da diferença. Uma parede de alvenaria convencional isola por volta de 38 decibéis, segundo dados técnicos do setor de construção a seco. Uma parede simples de steel frame com uma camada de 50 milímetros de lã de vidro já chega perto de 45 decibéis, valor que a NBR 15575 aceita para paredes entre ambientes. E nas configurações de alto padrão a vantagem aumenta, a Associação Brasileira do Drywall indica que paredes de 200 milímetros, com duas chapas de cada lado e lã no interior, isolam de 64 a 66 decibéis. Cada placa extra acrescenta de 3 a 5 decibéis ao conjunto.
+### Quarto virado para a rua
 
-[TABLE:acustica]
+A janela decide o resultado. Num ensaio da Universidade Federal de Santa Maria, a parede externa de steel frame com 47 dB caiu para 41 com janela de vidro duplo fechada e para 20 com a janela entreaberta. O dinheiro do silêncio rende mais na esquadria que em mais uma placa.
 
-Vale um esclarecimento que poucos textos fazem. O que a NBR 15575 exige é medido na obra pronta, em campo, e não deve ser confundido com o índice de catálogo medido em laboratório, que é sempre mais otimista. Quando alguém promete um número de isolamento, a pergunta certa é se ele foi medido no imóvel ou só na ficha do fabricante.
+A NBR 15575-4 cobra isolamento da fachada do dormitório, com mínimo de 20 a 30 dB conforme o barulho da rua. Entre cômodos da mesma casa ela não exige nada, então a meta precisa estar escrita no projeto.
 
-## Por que a casa fica mais fresca
+### Suíte, escritório e home theater
 
-No quesito térmico a vantagem é mensurável. A transmitância térmica, que mede quanto calor a parede deixa passar, é muito menor no steel frame. Um estudo comparativo apresentado no ENCAC, encontro técnico da ANTAC, mediu 0,70 W/m²K para a parede em LSF, contra 2,75 do tijolo cerâmico e 3,28 do bloco de concreto, e concluiu que a alvenaria deixa passar cerca de quatro vezes mais calor que o steel frame na mesma situação. Na prática isso significa temperatura mais estável dentro de casa e economia que pode chegar a 40% em climatização ao longo da vida do imóvel.
+Para paredes internas, o som que passa define o conforto. A tabela traduz os decibéis em situação de uso, com a referência da própria NBR 15575-4.
 
-[CHART:transmitancia-termica]
+[TABLE:o-que-se-ouve]
 
-Existe um ponto que exige projeto honesto, a inércia térmica. A alvenaria, por ser pesada, acumula calor e solta devagar, o que ajuda em climas de grande variação entre dia e noite. O steel frame, leve, tem baixa inércia, e isso se resolve com a escolha certa de isolamento e, quando faz sentido, com o EIFS na fachada. A boa notícia é que a norma evoluiu junto, a atualização da NBR 15575 passou a exigir cálculo mais rigoroso de capacidade térmica para sistemas leves, o que profissionaliza a especificação.
+Uma divisória com uma placa de cada lado e lã serve ao corredor e ao closet. Entre suítes, ou entre o quarto e a sala, duas placas de cada lado com lã chegam a 50 a 54 dB em laboratório, com 10 a 12 cm. O home theater pede parede dupla, com duas estruturas separadas e cerca de 19 cm.
 
-## Fogo, espessura e o peso que a parede aguenta
+### Banheiro e lavanderia
 
-Aço não queima e gesso não pega fogo, então o sistema atende com folga o tempo de resistência ao fogo exigido pelos bombeiros. Uma parede com duas chapas de drywall de cada lado e lã no miolo alcança 60 minutos de resistência, exigência típica entre unidades em São Paulo, e com chapas resistentes ao fogo de 15 milímetros chega a 90 ou 120 minutos. O gesso ajuda porque tem água na composição, que vira vapor ao aquecer e atrasa a propagação da chama.
+A placa resistente à umidade, a verde, fecha as paredes desses ambientes, e no box ela leva impermeabilização por baixo do revestimento. A base da parede também é impermeabilizada, porque é ali que a água do piso encosta. Qual placa vai em cada lugar está em [drywall ST, RU e RF](/atualidades/drywall-st-ru-rf), e o passo a passo do box, em [impermeabilização de banheiro](/atualidades/impermeabilizacao-banheiro-steel-frame).
 
-Sobre espessura, uma parede externa acabada fica em torno de 12 a 20 centímetros, e uma divisória interna entre 7 e 15, mais fina que a alvenaria de desempenho equivalente. E sobre a dúvida que mais aparece, sim, dá para pendurar peso. O limite não é a parede, é o ponto de fixação. Só na chapa de gesso, sem reforço, os ensaios do IPT registrados nos DATec nº 14 e nº 15 admitiram de 10 a 11,5 kgf por ponto, e a regra de fixação de cargas da Abragesso indica de 10 a 20 kgf conforme a bucha e a chapa. Fixando direto no montante de aço, a mesma regra indica 40 kgf por ponto. Para armário de cozinha suspenso, TV com braço articulado ou bancada, a solução é o reforço previsto em projeto, uma chapa de OSB ou uma tábua dentro da parede na hora da montagem, e no DATec nº 15 a parede com OSB estrutural chegou a 65 kgf por peça. Uma TV de 75 polegadas pesa por volta de 31 kg, e o que arranca a fixação não é só o peso, é o peso multiplicado pela distância da parede, por isso o braço articulado estendido pede reforço. A expressão importante aqui é "previsto em projeto", e é nela que aparece a diferença entre quem domina o sistema e quem apenas o executa.
+Onde entra revestimento cerâmico, os montantes ficam a no máximo 40 cm um do outro. Avise o projetista antes de decidir revestir uma parede que estava prevista só com pintura.
+
+### Cozinha e sala de TV
+
+A placa de gesso sozinha segura pouco peso. Parafuso direto no perfil de aço chega a cerca de 40 kg por ponto. Armário suspenso, bancada e TV com braço articulado pedem reforço de madeira tratada, compensado ou chapa metálica dentro da parede, na altura certa.
+
+O reforço custa pouco durante a montagem e muito depois, quando exige abrir, refazer e pintar.
 
 [TABLE:peso-fixacao]
 
-[MYTHS:mitos-parede]
+### Fachada que recebe sol e chuva
 
-## Onde o steel frame faz a diferença
+A parede de steel frame com lã tem transmitância de 0,70 W/m²K, contra 2,48 da parede de tijolo cerâmico de 14 cm com reboco. Passa menos calor, e a casa ainda depende de cobertura isolada, sombra e ventilação, porque a parede leve guarda pouco calor. O tema tem [artigo próprio](/atualidades/steel-frame-esquenta-conforto-termico).
 
-Tudo que foi descrito até aqui só funciona se a sequência das camadas for respeitada e a execução for precisa. Uma membrana mal sobreposta, uma junta de placa cimentícia mal tratada ou um reforço esquecido transformam um sistema de alto desempenho em fonte de problema. O steel frame é tão bom quanto o projeto e a montagem por trás dele.
+Na chuva, quem trabalha é a membrana, com emendas sobrepostas de baixo para cima, e o tratamento das juntas da placa cimentícia. Peça para ver essa etapa antes de o acabamento cobrir tudo.
 
-É por isso que cada parede deve ser tratada como uma decisão de engenharia, e não como um produto de catálogo. A Berkahn projeta tanto em LSF puro quanto em [sistemas híbridos que combinam steel frame, concreto armado e aço laminado](/atualidades/steel-frame-laje-de-concreto), com a composição das camadas ajustada a cada ambiente do projeto. A parede do home theater não precisa ser igual à do closet, e essa diferença planejada é o que separa uma casa que apenas fica pronta de uma casa que funciona bem por décadas.
+## Peso, fogo e custo
 
-## Conclusão
+Um metro quadrado de parede externa pesa cerca de 44 kg, contra perto de 180 kg da parede de bloco cerâmico de 14 cm com reboco. São quatro vezes menos peso, e isso chega até a [fundação](/atualidades/fundacao-steel-frame).
 
-A parede de steel frame é a soma de seis decisões técnicas empilhadas na ordem certa, estrutura no aço, rigidez no OSB, água na membrana, conforto na lã, acabamento no gesso e na placa cimentícia ou no EIFS. Entender essa anatomia ajuda a enxergar por que o sistema entrega mais com menos peso, e por que o resultado depende tanto de quem projeta quanto dos materiais.
+No fogo, as paredes estruturais ensaiadas pelo IPT para o PBQP-H resistiram 30 minutos com carga. Divisórias com duas placas de cada lado chegam a 60 minutos, pela tabela da Associação Brasileira do Drywall.
 
-Se você está avaliando construir em steel frame e quer uma leitura técnica do seu projeto, fale com a equipe da Berkahn e solicite um orçamento. Para acompanhar os próximos guias sobre construção de alto padrão, assine nossa newsletter.
+O custo da segunda placa dá para medir. No SINAPI de novembro de 2026, em São Paulo, a divisória com uma placa de cada lado sai a R$ 98,14 por m², e com duas, a R$ 155,10, sem a lã. Numa parede de 12 m² entre duas suítes, são cerca de R$ 680 a mais.
+
+## O que decidir antes de fechar a parede
+
+[CHECKLIST:antes-de-fechar]
+
+A Berkahn define essas camadas parede por parede no projeto executivo, com o uso de cada ambiente ao lado. Se você já tem a planta, a conversa pode começar por ela.
 
 [FAQ:faq-parede]
 
@@ -133,7 +120,30 @@ Se você está avaliando construir em steel frame e quer uma leitura técnica do
 ---
 
 <!-- vault-rodape-v1 -->
-**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[article-pipeline]] · [[copy-sem-travessao]] · [[steel-frame-domain]]
-**Atomic knowledge usado**: [[lsf-normas-nbr]] · [[lsf-acustica]]
-**Hub**: [[blog]]
-**Workflow**: [[workflow-conteudo]]
+
+**Relacionado**: [[blog]] · [[drywall-st-ru-rf]] · [[impermeabilizacao-banheiro-steel-frame]] · [[steel-frame-esquenta-conforto-termico]]
+
+**Contexto aplicado**: [[berkahn-brand]] · [[seo-aeo-strategy]] · [[steel-frame-domain]] · [[article-pipeline]] · [[copy-sem-travessao]]
+
+---
+
+## ESPECIFICAÇÕES TÉCNICAS PARA IMPLEMENTAÇÃO:
+
+**Por que juntar com a pauta f52ed1a2:** ninguém busca parede por cômodo, e "parede steel frame" com variações soma mais de 1.200 impressões em 90 dias nesta página, entre a 7ª e a 12ª posição. A pauta já pedia para conferir isso antes de abrir página nova.
+
+**Fontes lidas em 23/12/2026:**
+- [Associação Brasileira do Drywall, manual acústico, 2018](https://normadedesempenho.com.br/wp-content/uploads/2022/10/Manual-de-Desempenho-Acustico-em-Sistemas-Drywall.pdf): tabela das páginas 13 e 14 e a diferença de 5 dB entre laboratório e campo.
+- Fichas de desempenho do PBQP-H: [FAD 070](https://pbqp-h.mdr.gov.br/wp-content/uploads/2024/08/FAD_070_SteelFrame-final_rev2-limpa.pdf), [FAD 072](https://pbqp-h.cidades.gov.br/wp-content/uploads/2025/11/FAD-072_SaintGobain_vf.pdf) e [FAD 073](https://pbqp-h.cidades.gov.br/wp-content/uploads/2026/06/FAD_073_Light_Steel_Framing_KATA_vf.pdf), com ensaios do IPT.
+- [Dissertação da UFSM, 2014](https://repositorio.ufsm.br/handle/1/7873): parede P3 com 44,3 kg/m² e 47 dB, janela fechada 41 dB e semiaberta 20 dB.
+- [Guia da CBIC para a NBR 15575](https://cbic.org.br/wp-content/uploads/2017/11/Guia_da_Norma_de_Desempenho_2013.pdf): sem exigência entre cômodos da mesma unidade, régua de inteligibilidade e 180 kg/m² para bloco cerâmico de 14 cm revestido.
+- [ProAcústica, 2022](https://normadedesempenho.com.br/wp-content/uploads/2022/10/ProAcustica-ManualNormaDesempenho-Responsivo-Mar2022.pdf): fachada de dormitório, mínimo de 20, 25 e 30 dB.
+- SINAPI São Paulo, novembro de 2026, sem desoneração: [96358](https://buscadorsinapi.com.br/sp/composicao/96358-parede-com-sistema-em-chapas-de-gesso-para-drywall-uso-inter) e [96366](https://buscadorsinapi.com.br/sp/composicao/96366-parede-com-sistema-em-chapas-de-gesso-para-drywall-uso-inter). R$ 155,10 menos R$ 98,14 = R$ 56,96 por m², ou R$ 683,52 em 12 m².
+
+**O que estava errado na versão no ar e foi corrigido:**
+1. Parede de alvenaria com 1.200 a 1.500 kg/m² e "15 vezes mais leve". São cerca de 180 kg/m² e quatro vezes.
+2. "64 a 66 dB, valores de campo". O manual dá de 60 a 64 dB em laboratório.
+3. "45 dB, valor que a NBR 15575 aceita para paredes entre ambientes". A exigência é entre unidades diferentes.
+4. Economia de 40% em climatização e vida útil acima de cem anos perto do mar, sem fonte que sustentasse.
+5. Fogo de 90 a 120 minutos, sem composição que comprovasse.
+
+**Schema:** Article + FAQPage.

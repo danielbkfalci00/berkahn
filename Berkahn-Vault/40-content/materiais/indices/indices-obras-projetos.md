@@ -1,7 +1,7 @@
 ---
 tipo: indice
 criado: 2026-07-01
-atualizado: 2026-09-22
+atualizado: 2026-12-21
 tags:
   - project/materiais
   - status/active
@@ -14,8 +14,8 @@ projetos_relacionados:
   - site
   - apresentacoes
 path_externo: "../../../../Docs/banco-imagens/obras-projetos/"
-arquivos_total: 98
-arquivos_mapeados: 57
+arquivos_total: 111
+arquivos_mapeados: 70
 arquivos_orfaos: 0
 arquivos_duplicados: 0
 ---
@@ -40,6 +40,26 @@ arquivos_duplicados: 0
 | `chale-nordica-frame-01-1.webp` | [[site]], propostas | Chalé nórdico A-frame |
 | `loft-urbano.png` | [[site]], [[apresentacoes]] | Render loft urbano |
 | `casa-campo-pagina-inicial-parte-1-26.png`, `casa-campo-pagina-inicial-parte-1-27.png` | [[apresentacoes]] | Casa de campo (páginas de deck) |
+
+## Obra real em andamento, dezembro de 2026 (13)
+
+Pasta `2026-12-obra-interior-comercial/`. Fotos enviadas pelo Bruno em 21/12/2026 como obra da Berkahn, recebidas por WhatsApp em 16 e 17/12. Originais sem retoque. Mostram divisórias com montantes de aço galvanizado dentro de um prédio de concreto, com a equipe de colete Berkahn. **Cliente, endereço, metragem e sistema não foram informados.**
+
+> [!warning] Direito de imagem
+> Rosto visível em 02 a 08. Em 02 a 05 aparecem pessoas sem colete da Berkahn. Só publicar com autorização. Nas 09 a 11 há trabalho em escada: conferir com o responsável pela segurança antes de usar como capa.
+
+| Arquivo | Mostra | Uso |
+|---|---|---|
+| `01-guia-no-piso-laser.jpeg` | Dois montadores alinham a guia no piso, linha de laser | livre, capa do I1 |
+| `02-medicao-trena-a.jpeg`, `03-medicao-trena-b.jpeg` | Medição com trena entre o rebaixo e a divisa | pede autorização |
+| `04-conferencia-projeto-a.jpeg`, `05-conferencia-projeto-b.jpeg` | Três pessoas diante da planta no cavalete | pede autorização, I4 |
+| `06` a `08-equipe-perfis-*.jpeg` | Equipe com os perfis, plano aberto | pede autorização |
+| `09-montantes-frente.jpeg` | Parede com montantes em pé, vista de frente | segunda foto do I1 |
+| `10-montantes-canto-a.jpeg` | Canto da parede, montador de costas | I3 |
+| `11-montantes-canto-b.jpeg` | Mesmo canto, um rosto visível | pede autorização |
+| `12` e `13-piso-protegido-carrinho-*.jpeg` | Carrinho Berkahn sobre piso protegido | livre, I2 |
+
+Recortes 1080x1350 em `40-content/linkedin/2026-12-a-2027-02/capas/I*-linkedin.jpg`.
 
 ## Bloco de volume — carrossel de projetos (41)
 
