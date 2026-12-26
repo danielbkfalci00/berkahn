@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-23
-atualizado: 2026-12-25
+atualizado: 2026-12-26
 tags:
   - project/blog
   - project/linkedin
@@ -26,7 +26,7 @@ projeto: blog
 |---|---|---|
 | LinkedIn até 26/02 | 27 posts prontos em `entrega-linkedin/` (fora do git, refeita por `scripts/.cache/pacote.cjs`), com página privada para copiar os textos | Bruno agenda |
 | Blog | tudo no ar em 25/12, conferido no site público | Bruno pede indexação |
-| Errata pequena | `dados/errata-dias-uteis-ence.json`, preparada e não aplicada: dias úteis no cronograma e municípios de 2040 na eficiência energética | aplicar com o ok |
+| Errata pequena | `dados/errata-custo-2026-dias-uteis.json`, preparada e não aplicada: o artigo de custo de 2026 diz que a casa ficou pronta em 58 dias; o prazo é calculado, em dias úteis e sem acabamento | aplicar com o ok |
 
 ## Com data
 
@@ -42,12 +42,11 @@ projeto: blog
 ## Espera o Bruno
 
 - [ ] @bruno Agendar os 27 posts e pedir indexação dos 15 links #pendencia
-- [ ] @bruno Merge dos PRs 170, 171, 172 e 173. O 173 também faz o sitemap se atualizar sozinho: hoje ele só muda no deploy, e os três artigos novos estão fora dele #pendencia
 - [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
-- [ ] @bruno Aplicar a errata dos dias úteis e da ENCE #pendencia
+- [ ] @bruno Aplicar a errata dos dias úteis no artigo de custo de 2026 #pendencia
 - [ ] @bruno Terceiro sócio: o site mostra um nome e os textos do LinkedIn, outro. Dizer qual vale #pendencia
-- [ ] @bruno Foto real de Limeira para o post de 03/02; gravar V1 até 04/01 e V3 quando der #pendencia
-- [ ] @bruno Rodar o lote 1 no Codex para trocar as fotos repetidas e o lote 4 para os três carrosséis novos #pendencia
+- [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
+- [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
 - [ ] @bruno Resto do site: garantia de "150+ anos" contra 5 anos, números da empresa e outras frases que se contradizem. Limpar num PR? #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
@@ -73,17 +72,19 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
 5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
 6. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
-7. `custo-steel-frame-m2-2026` e `cronograma-obra-steel-frame` citam 58 e 96 dias sem dizer que são dias úteis. Juntar numa errata.
-8. `eficiencia-energetica-reforma-tributaria` diz que a ENCE chega ao restante do país em 2040; a tabela limita a municípios acima de 50 mil habitantes.
+7. Fotos do lote 1 para março: `li-19-a-casa-habitada` no post 19 (08/03) e `li-31-a-tripe-de-sondagem` no post 31 (25/03).
 
 ## Feito
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 26/12 | Lote 1: 20 imagens olhadas, oito trocadas nos posts de 04/01, 18/01, 01/02, 03/02, 05/02, 17/02, 19/02 e 22/02 | `capas/li-*-linkedin.jpg` |
+| 26/12 | Errata no ar: dias úteis no cronograma e ENCE de 2040 em municípios acima de 50 mil habitantes | `dados/errata-dias-uteis-ence.json` |
+| 25/12 | PRs 170, 171, 172 e 173 na `main`, site publicado e sitemap com os três artigos novos | `main` |
 | 25/12 | Nove artigos publicados e três corrigidos, com cópia do texto anterior em `scripts/.cache/backup/` | blog, no ar |
 | 25/12 | Post 12, vídeo e artigo com 23% de economia (ENCAC) no lugar de 30%; a diferença em dez anos vai a R$ 61 mil | `12-2027-01-22.txt` |
 | 25/12 | Calendário refeito e pacote de 27 posts | [[calendario]] |
-| 24/12 | Portfólio sem números de obra, anos e satisfação, e sem os projetos fictícios no código. Visto no navegador, revisado por outro agente | PR 173, espera merge |
+| 24/12 | Portfólio sem números de obra, anos e satisfação, e sem os projetos fictícios no código. Visto no navegador, revisado por outro agente | PR 173 |
 | 24/12 | Post 06 com INCC-M de dezembro e Focus de 18/12, texto e vídeo | `06-2026-12-30.txt`, `graficos/06-construir-em-2027-vale-a-pena.mp4` |
 | 24/12 | ENCE, checklist, vantagens e loja conferidos com a fonte. Loja: 38 dias úteis eram tratados como corridos e a conta de aluguel mudou | `dados/` e `blog/drafts/` |
 | 24/12 | Editor dos vídeos institucionais: corte 4:5, legenda, tarja, marca no fim e volume de rede social | `graficos/fontes/institucional.mjs` |
@@ -100,7 +101,7 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 
 ## Como o trabalho funciona
 
-- **Pasta:** `.worktrees/conteudo-dez`, branch `conteudo/revalidar-05-06`, PR 170. Commit e push nele estão liberados; o merge é do Bruno. Mudança de código do site vai em branch própria a partir de `origin/main`.
+- **Pasta:** `.worktrees/conteudo-dez`, branch `conteudo/lote-1-fotos`. Commit e push nele estão liberados; o merge é do Bruno. Mudança de código do site vai em branch própria a partir de `origin/main`.
 - **Não tocar:** o checkout principal está em `codex/admin-performance-mobile`, com mais de 260 arquivos não commitados. `secrets/` (GA4 e GSC) só existe lá. O `node_modules` daqui é um atalho para `.worktrees/feedback-triage`, então aquela pasta não pode ser apagada.
 - **Publicar artigo:** só com "Aprovo" do Bruno para aquele texto. `node --env-file=.env.local scripts/conteudo/pauta.mjs aprovar <id> --canais=blog --confirmar-aprovacao-humana --expected-updated-at=<iso>` e depois `publicar <id> --expected-updated-at=<iso>`. O comando regrava a capa local: desfazer com `git checkout`. O site leva 60 s para mostrar. O CLI pede o UUID completo.
 - **Não publicar** a comparação com alvenaria pela pauta `0197a729`, que é do artigo de custo.

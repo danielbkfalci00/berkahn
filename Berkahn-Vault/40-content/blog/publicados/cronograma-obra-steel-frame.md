@@ -6,7 +6,7 @@ tags:
   - project/blog
   - status/draft
   - domain/steel-frame
-ai_summary: "Pauta d13686e3. Cronograma de referência de obra em Light Steel Frame para casa de alto padrão de 250 m² ou mais, montado só com faixas publicadas e fontes datadas, sem obra própria. Tese em três blocos, o que não acelera (radier e liberação por resistência, NBR 12655 e NBR 14931:2023), o que acelera (fabricação em paralelo com a cura, montagem, fechamento) e o que é igual à alvenaria (acabamento). Mostra que a soma publicada pela líder da SERP vai de 127 a 253 dias contra 'cerca de 150' declarados, e lê o CONTECC 2021 (58 contra 96 dias) com as exclusões. Canteiro começa após o alvará. Sem preço."
+ai_summary: "Pauta d13686e3. Cronograma de referência de obra em Light Steel Frame para casa de alto padrão de 250 m² ou mais, montado só com faixas publicadas e fontes datadas, sem obra própria. Tese em três blocos, o que não acelera (radier e liberação por resistência, NBR 12655 e NBR 14931:2023), o que acelera (fabricação em paralelo com a cura, montagem, fechamento) e o que é igual à alvenaria (acabamento). Mostra que a soma publicada pela líder da SERP vai de 127 a 253 dias contra 'cerca de 150' declarados, e lê o CONTECC 2021 (58 contra 96 dias úteis) com as exclusões. Canteiro começa após o alvará. Sem preço."
 status: published
 projeto: blog
 slug: cronograma-obra-steel-frame
@@ -77,9 +77,9 @@ A faixa de montagem, de 15 a 60 dias, depende do método. Painéis que chegam pr
 
 Revestimento, louça, metais, marcenaria, pintura e esquadrias levam o tempo do acabamento, e o acabamento não sabe qual estrutura está atrás da parede. Na faixa da Espaço Smart, ele vai de 30 a 90 dias, o maior bloco isolado da obra.
 
-Um estudo acadêmico confirma isso por outro caminho. Frare e coautores apresentaram no CONTECC 2021, de 15 a 17 de setembro de 2021, um comparativo para uma casa em Guarapuava, no Paraná. O cronograma deu 58 dias para o LSF e 96 dias para a alvenaria.
+Um estudo acadêmico confirma isso por outro caminho. Frare e coautores apresentaram no CONTECC 2021, de 15 a 17 de setembro de 2021, um comparativo para uma casa em Guarapuava, no Paraná. O cronograma deu 58 dias úteis para o LSF e 96 dias úteis para a alvenaria.
 
-Três ressalvas acompanham esses números. O cronograma foi calculado por homem-hora sobre composições SINAPI-PR de abril de 2021, e não medido em obra. Ele excluiu acabamento, esquadrias, elétrica e hidráulica, porque esses itens são iguais nos dois sistemas. E o LSF saiu mais caro no mesmo estudo. Os 58 dias não são a casa pronta. São a casa sem o bloco que não acelera.
+Três ressalvas acompanham esses números. O cronograma foi calculado por homem-hora sobre composições SINAPI-PR de abril de 2021, e não medido em obra. Ele excluiu acabamento, esquadrias, elétrica e hidráulica, porque esses itens são iguais nos dois sistemas. E o LSF saiu mais caro no mesmo estudo. Os 58 dias úteis não são a casa pronta. São a casa sem o bloco que não acelera.
 
 ## O que muda numa casa de 250 m² ou mais
 
