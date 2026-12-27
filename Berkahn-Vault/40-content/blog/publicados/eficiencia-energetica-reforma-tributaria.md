@@ -48,7 +48,7 @@ A Resolução CGIEE nº 4/2025 foi publicada no Diário Oficial em 30 de setembr
 
 [STATS:numeros-cgiee]
 
-A entrada em vigor é escalonada e vai de 2027 a 2040. As edificações públicas federais começam primeiro, com etiqueta classe A obrigatória já em 2027. Para o que interessa a quem vai construir uma casa, o marco relevante é 2030. A partir desse ano, residências e edificações comerciais em municípios com mais de 100 mil habitantes precisarão atingir o nível C de eficiência. A exigência se estende ao restante do país em 2040, e há uma tendência de subir o patamar para edificações de energia quase zero, o chamado NZEB, no setor público a partir de 2035. Vale uma ressalva, porque muitas matérias de imprensa resumem o calendário de forma diferente. A referência que prevalece é a tabela do Diário Oficial, não os releases.
+A entrada em vigor é escalonada e vai de 2027 a 2040. As edificações públicas federais começam primeiro, com etiqueta classe A obrigatória já em 2027. Para o que interessa a quem vai construir uma casa, o marco relevante é 2030. A partir desse ano, residências e edificações comerciais em municípios com mais de 100 mil habitantes precisarão atingir o nível C de eficiência. A exigência se estende aos municípios com mais de 50 mil habitantes em 2040, e há uma tendência de subir o patamar para edificações de energia quase zero, o chamado NZEB, no setor público a partir de 2035. Vale uma ressalva, porque muitas matérias de imprensa resumem o calendário de forma diferente. A referência que prevalece é a tabela do Diário Oficial, não os releases.
 
 [TIMELINE:cronograma-cgiee]
 

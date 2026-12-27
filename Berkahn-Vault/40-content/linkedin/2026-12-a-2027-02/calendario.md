@@ -1,7 +1,7 @@
 ---
 tipo: documentacao
 criado: 2026-12-21
-atualizado: 2026-12-25
+atualizado: 2026-12-27
 tags: [project/linkedin, status/active]
 ai_summary: "Calendário do LinkedIn até 31/03/2027. De 28/12 a 26/02 são 27 posts com texto e mídia prontos, refeito em 25/12. Março segue com 14. Os artigos do blog planejados até março já estão no ar."
 status: active
@@ -49,6 +49,9 @@ Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git,
 | 24/02 qua | I10 | Preço em três etapas antes da obra | carrossel PDF |
 | 26/02 sex | 10 | As seis camadas do piso | vídeo |
 
+> [!info] Fotos do lote 1
+> Em 26/12, os posts 07, 11, 15, I7, 23, 05, 21 e 13 trocaram de foto (`capas/li-*-linkedin.jpg`). São imagens geradas por IA: ilustram e nunca são apresentadas como obra da Berkahn. A do I7 sai se aparecer a foto real de Limeira.
+
 > [!note] Março
 > As tabelas abaixo continuam valendo. O texto é o `NN-<data>.txt` desta pasta, e os de marca começam com `I`.
 
@@ -56,15 +59,15 @@ Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git,
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 01/03 seg | 22 | Conta | Etiqueta de eficiência energética | vídeo, cidade que acende no ano da regra | refeito em 23/12, `graficos/22-ence-obrigatoria-etiqueta-eficiencia-casa.mp4`; texto pronto, falta publicar o artigo |
-| 03/03 qua | I11 | Marca | Por que publicamos preço | foto da equipe | texto pronto, depende da edição 2027 do artigo; se houver encontro com parceiro, troca |
+| 01/03 seg | 22 | Conta | Etiqueta de eficiência energética | vídeo, cidade que acende no ano da regra | refeito em 23/12, `graficos/22-ence-obrigatoria-etiqueta-eficiencia-casa.mp4`; texto pronto e artigo no ar desde 25/12 |
+| 03/03 qua | I11 | Marca | Por que publicamos preço | foto da equipe | texto pronto, artigo de 2027 no ar desde 25/12; se houver encontro com parceiro, troca |
 | 05/03 sex | 26 | Sistema | O que tem dentro da parede e qual a espessura | vídeo, a fachada se abre camada por camada | refeito em 23/12, `graficos/26-anatomia-parede-steel-frame.mp4` |
 
 ## Semana 12, 08/03 a 12/03
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 08/03 seg | 19 | Conta | Revenda e avaliação do banco | foto | texto pronto, falta foto de casa pronta |
+| 08/03 seg | 19 | Conta | Revenda e avaliação do banco | foto | texto pronto; usar `li-19-a-casa-habitada` do lote 1 |
 | 10/03 qua | 25 | Sistema | O prédio de 10 andares no teste de terremoto | vídeo | pronto; o I12 entra no lugar se houver uma profissional real |
 | 12/03 sex | 27 | Sistema | NBR 16970, a norma do Light Steel Frame | vídeo, o perfil passa por três gabaritos | refeito em 23/12, `graficos/27-normas-light-steel-frame-brasil.mp4` |
 
@@ -82,7 +85,7 @@ Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git,
 |---|---|---|---|---|---|
 | 22/03 seg | 30 | Conta | Terreno quitado como entrada do financiamento | vídeo, a casa cresce sobre o terreno | refeito em 23/12, `graficos/30-terreno-como-entrada-financiamento.mp4`; conferir o teto do SFH na véspera |
 | 24/03 qua | I14 | Marca | O que aprendemos nesta obra | vídeo de quem coordena a obra, 60 s (V5) | texto pronto, falta gravar |
-| 25/03 qui | 31 | Sistema | Terreno, sondagem e fundação | foto | texto pronto, falta foto: `prompts/terreno-em-declive-quanto-encarece.prompt.txt` |
+| 25/03 qui | 31 | Sistema | Terreno, sondagem e fundação | foto | texto pronto; usar `li-31-a-tripe-de-sondagem` do lote 1 |
 
 ## Semana 15, 29/03 a 02/04
 
