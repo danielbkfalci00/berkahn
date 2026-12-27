@@ -49,7 +49,7 @@ O Bruno confirmou em 22/12 que haverá vídeos institucionais. Eles ficam na lin
 
 ## V3 → I9, 17/02, Quem faz a Berkahn
 
-- **Quem:** Daniel Falci, Matheus Bertevello e Gabriel Vidal, um de cada vez e no mesmo lugar.
+- **Quem:** Daniel Falci, Matheus Bertevello e Fábio Carvalho, um de cada vez e no mesmo lugar.
 - **Duração:** 15 a 20 s por sócio, total de até 60 s.
 - **Tópicos de cada um:**
   1. Nome e o que faz na Berkahn.

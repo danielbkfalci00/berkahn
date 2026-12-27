@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-23
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags:
   - project/blog
   - project/linkedin
@@ -15,18 +15,21 @@ projeto: blog
 # Handoff: conteúdo e site
 
 > [!tip] Para retomar em outra sessão
-> Abrir a sessão em `.worktrees/conteudo-dez`, ler esta nota e seguir pela seção "Agora". As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
+> Abrir a sessão em `.worktrees/conteudo-dez` e mandar: "Leia `Berkahn-Vault/00-meta/handoff-2026-12-23-conteudo-site.md` e continue pela seção Agora". Criar branch nova a partir de `origin/main` antes de editar, porque o PR 174 foi o último desta. As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
 
 > [!info] Como manter
 > Toda entrega terminada muda esta nota no mesmo commit: sai de "Agora" ou do backlog, entra em "Feito" com a data e o PR, e a pendência que sobrar vai para a lista de quem resolve. Pendência fica só aqui, sem cópia no calendário nem nos hubs.
 
 ## Agora
 
-| O quê | Onde parou | Próximo passo |
+Situação em 27/12/2026: nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
+
+| O quê | Onde está | Próximo passo |
 |---|---|---|
-| LinkedIn até 26/02 | 27 posts prontos em `entrega-linkedin/` (fora do git, refeita por `scripts/.cache/pacote.cjs`), com página privada para copiar os textos | Bruno agenda |
-| Blog | tudo no ar em 25/12, conferido no site público | Bruno pede indexação |
-| Errata pequena | `dados/errata-custo-2026-dias-uteis.json`, preparada e não aplicada: o artigo de custo de 2026 diz que a casa ficou pronta em 58 dias; o prazo é calculado, em dias úteis e sem acabamento | aplicar com o ok |
+| LinkedIn de 28/12 a 26/02 | 27 posts em `entrega-linkedin/`, uma pasta por post com texto e mídia, e na [página privada](https://claude.ai/artifact/7iQSideZ5iqpPe9sp2aJPt) | Bruno agenda. O primeiro sai em 28/12 |
+| Blog | tudo no ar, erratas aplicadas | Bruno pede indexação dos 15 links de `entrega-linkedin/links-do-blog.txt` |
+| Próxima tarefa do Claude | Focus de 28/12 | conferir a projeção de 12,75% no post de 30/12, no vídeo e em `construir-em-2027-vale-a-pena`. Se mudar, avisar o Bruno, porque o post pode já estar agendado |
+| Março | 14 posts com texto; faltam as gravações do I13, I14 e I15 e um nome real para o I12 | montar o pacote de março no fim de fevereiro, com os números novos |
 
 ## Com data
 
@@ -43,14 +46,18 @@ projeto: blog
 
 - [ ] @bruno Agendar os 27 posts e pedir indexação dos 15 links #pendencia
 - [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
-- [ ] @bruno Aplicar a errata dos dias úteis no artigo de custo de 2026 #pendencia
-- [ ] @bruno Terceiro sócio: o site mostra um nome e os textos do LinkedIn, outro. Dizer qual vale #pendencia
 - [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
 - [ ] @bruno Resto do site: garantia de "150+ anos" contra 5 anos, números da empresa e outras frases que se contradizem. Limpar num PR? #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
 - [ ] @bruno Card vazio "Laje em steel frame: seca, mista ou steel deck", criado em 25/12 por engano: pode arquivar no admin #pendencia
+
+### Outras frentes, fora do conteúdo
+
+- PR 161, aberto desde 27/11, só traz o handoff do CRM Kanban. As pendências de lá (testar edição e arraste no admin publicado, Kanban no celular, "Secure password change" no Supabase) estão nesse arquivo. Falta o Bruno dizer se pode mergear.
+- `codex/admin-performance-mobile`, no checkout principal, tem centenas de arquivos não commitados. Decisão do Bruno; não mexer nem mergear.
+- As pastas `.worktrees/lsf-galeria` e `.worktrees/portfolio-numeros` já foram mergeadas (PRs 171 a 173) e estão limpas. Podem sair com `git worktree remove`, com o ok do Bruno. Antes, soltar o `node_modules` com `cmd /c rmdir node_modules`: ele é um atalho para `.worktrees/feedback-triage`, e apagar por dentro estraga a pasta de destino.
 
 ## Perguntas ao engenheiro
 
@@ -67,7 +74,7 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 ## Backlog do Claude, em ordem
 
 1. Editor dos vídeos institucionais pronto (`graficos/fontes/institucional.mjs`, uso na seção "Como montar" do roteiro). Testado com clipes sintéticos; falta um teste com gravação real de celular antes do V1.
-2. Limpeza do resto do site, depois da decisão do Bruno e do merge do PR 171, que mexe nos mesmos arquivos.
+2. Limpeza do resto do site, depois da decisão do Bruno. O PR 171 já entrou, então nada mais trava.
 3. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
 4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
 5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
@@ -78,6 +85,8 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 27/12 | Errata no ar no artigo de custo de 2026: 58 dias úteis calculados, sem acabamento | `dados/errata-custo-2026-dias-uteis.json` |
+| 27/12 | Terceiro sócio resolvido pela decisão de outubro: Gabriel Vidal saiu, Fábio Carvalho entrou como Diretor de Projetos ([[handoff-2026-10-27-claude-code]]). Textos do I9 e dos roteiros corrigidos | `I9-reserva.txt`, `roteiros-videos-institucionais.md` |
 | 26/12 | Lote 1: 20 imagens olhadas, oito trocadas nos posts de 04/01, 18/01, 01/02, 03/02, 05/02, 17/02, 19/02 e 22/02 | `capas/li-*-linkedin.jpg` |
 | 26/12 | Errata no ar: dias úteis no cronograma e ENCE de 2040 em municípios acima de 50 mil habitantes | `dados/errata-dias-uteis-ence.json` |
 | 25/12 | PRs 170, 171, 172 e 173 na `main`, site publicado e sitemap com os três artigos novos | `main` |
@@ -90,7 +99,7 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 | 24/12 | Editor dos vídeos institucionais: corte 4:5, legenda, tarja, marca no fim e volume de rede social | `graficos/fontes/institucional.mjs` |
 | 24/12 | Radier, comparativa de fundação e laje conferidos com a fonte, seis correções | `dados/` e `blog/drafts/` |
 | 24/12 | Roteiro e texto de três carrosséis | `carrossel-*.md` |
-| 23/12 | Galeria do `/lsf` com título "O que dá para construir" e sem metragens. Checks passando; não vista no navegador, porque a prévia da Vercel pede outra conta | PR 172, espera merge |
+| 23/12 | Galeria do `/lsf` com título "O que dá para construir" e sem metragens. Checks passando; não vista no navegador, porque a prévia da Vercel pede outra conta | PR 172 |
 | 23/12 | Vídeo do I6 com fotos reais, 20 s, plano B de 27/01. Se a obra for filmada até 22/01, o vídeo gravado entra no lugar | PR 170, `graficos/I6-mostrar-o-sistema.mp4` |
 | 23/12 | Seis artigos corrigidos ou refeitos no ar: três da CBS, projeto, entrada e parede | PR 170 |
 | 23/12 | Errata em sete artigos no ar (peso da alvenaria, links 404, uma data da CBS) | PR 170, `dados/errata-2026-12-23.json` |
@@ -101,10 +110,12 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 
 ## Como o trabalho funciona
 
-- **Pasta:** `.worktrees/conteudo-dez`, branch `conteudo/lote-1-fotos`. Commit e push nele estão liberados; o merge é do Bruno. Mudança de código do site vai em branch própria a partir de `origin/main`.
+- **Pasta:** `.worktrees/conteudo-dez`, uma branch nova por entrega, a partir de `origin/main`. Commit e push nela estão liberados; o merge é do Bruno. Mudança de código do site vai em branch própria a partir de `origin/main`.
 - **Não tocar:** o checkout principal está em `codex/admin-performance-mobile`, com mais de 260 arquivos não commitados. `secrets/` (GA4 e GSC) só existe lá. O `node_modules` daqui é um atalho para `.worktrees/feedback-triage`, então aquela pasta não pode ser apagada.
 - **Publicar artigo:** só com "Aprovo" do Bruno para aquele texto. `node --env-file=.env.local scripts/conteudo/pauta.mjs aprovar <id> --canais=blog --confirmar-aprovacao-humana --expected-updated-at=<iso>` e depois `publicar <id> --expected-updated-at=<iso>`. O comando regrava a capa local: desfazer com `git checkout`. O site leva 60 s para mostrar. O CLI pede o UUID completo.
 - **Não publicar** a comparação com alvenaria pela pauta `0197a729`, que é do artigo de custo.
+- **Corrigir artigo no ar:** montar o JSON em `dados/`, rodar `node --env-file=.env.local scripts/conteudo/errata.mjs <nome-do-arquivo.json>` (só o nome, sem caminho) e, com o ok do Bruno, repetir com `--aplicar`. A página troca depois de uma visita e uns 15 s. O texto anterior fica em `scripts/.cache/backup/`.
+- **Refazer o pacote do LinkedIn:** `node scripts/.cache/pacote.cjs` apaga e recria `entrega-linkedin/`; depois copiar `scripts/.cache/links-do-blog.txt` para dentro. Pacote, scripts de `.cache` e fonte da página privada (`scripts/.cache/pagina/`) ficam fora do git: só existem nesta pasta.
 - **Vídeos e carrosséis:** um gerador por peça em `graficos/fontes/NN.mjs`, um por vez, de 10 a 15 minutos cada vídeo.
 - **Verificar:** `check-linkedin.mjs` e `check-lote-linkedin.mjs` nos textos, `vault-validate.mjs` nas notas.
 - **Regras de conteúdo:** público de 200 m² ou mais; sem travessão, aforismo nem cara de ChatGPT; post de marca fala da empresa e não descreve a foto; imagem gerada nunca entra como obra ou projeto da Berkahn; sem volume nem histórico de entregas. `30-prompts/` é travado.

@@ -1,7 +1,7 @@
 ---
 tipo: documentacao
 criado: 2026-12-21
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags: [project/linkedin, status/active]
 ai_summary: "Calendário do LinkedIn até 31/03/2027. De 28/12 a 26/02 são 27 posts com texto e mídia prontos, refeito em 25/12. Março segue com 14. Os artigos do blog planejados até março já estão no ar."
 status: active
@@ -59,8 +59,8 @@ Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git,
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 01/03 seg | 22 | Conta | Etiqueta de eficiência energética | vídeo, cidade que acende no ano da regra | refeito em 23/12, `graficos/22-ence-obrigatoria-etiqueta-eficiencia-casa.mp4`; texto pronto, falta publicar o artigo |
-| 03/03 qua | I11 | Marca | Por que publicamos preço | foto da equipe | texto pronto, depende da edição 2027 do artigo; se houver encontro com parceiro, troca |
+| 01/03 seg | 22 | Conta | Etiqueta de eficiência energética | vídeo, cidade que acende no ano da regra | refeito em 23/12, `graficos/22-ence-obrigatoria-etiqueta-eficiencia-casa.mp4`; texto pronto e artigo no ar desde 25/12 |
+| 03/03 qua | I11 | Marca | Por que publicamos preço | foto da equipe | texto pronto, artigo de 2027 no ar desde 25/12; se houver encontro com parceiro, troca |
 | 05/03 sex | 26 | Sistema | O que tem dentro da parede e qual a espessura | vídeo, a fachada se abre camada por camada | refeito em 23/12, `graficos/26-anatomia-parede-steel-frame.mp4` |
 
 ## Semana 12, 08/03 a 12/03
