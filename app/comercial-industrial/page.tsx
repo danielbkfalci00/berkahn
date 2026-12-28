@@ -88,7 +88,7 @@ export default function ComercialIndustrialPage() {
               {
                 "@type": "Offer",
                 itemOffered: { "@type": "Service", name: "Construção Comercial" },
-                description: "Lojas, escritórios e showrooms: 50-70% mais rápido, layouts reposicionáveis.",
+                description: "Lojas, escritórios e showrooms: até 50% mais rápido, layouts reposicionáveis.",
               },
               {
                 "@type": "Offer",

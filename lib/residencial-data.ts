@@ -15,7 +15,7 @@ export const RESIDENCIAL_SERVICES = [
     title: "Construção Nova",
     src: "/images/Residencial/construcao-nova.webp",
     benefits:
-      "Construa sua casa com velocidade, precisão milimétrica e zero desperdício. Obra limpa do início ao fim.",
+      "Construa sua casa com velocidade, precisão milimétrica e desperdício abaixo de 5%. Obra limpa do início ao fim.",
   },
   {
     title: "Reformas",
@@ -44,7 +44,7 @@ export const RESIDENCIAL_BENEFITS_SCROLL = [
   {
     title: "Obra pronta em metade do tempo.",
     description:
-      "Casa pronta em 3 a 6 meses, até 70% mais rápido que a construção convencional. Menos tempo de obra e menos custo com aluguel provisório.",
+      "Casa pronta em 3 a 6 meses, até 50% mais rápido que a construção convencional. Menos tempo de obra e menos custo com aluguel provisório.",
     image: "/images/Residencial/obra-rapida.webp",
   },
   {
@@ -68,7 +68,7 @@ export const RESIDENCIAL_BENEFITS_SCROLL = [
   {
     title: "Durável, reciclável, sustentável.",
     description:
-      "Aço galvanizado com vida útil superior a 150 anos, imune a cupins e umidade. Obra a seco com economia de 99% no consumo de água e aço 100% reciclável.",
+      "Aço galvanizado imune a cupins, com vida útil de projeto de no mínimo 50 anos (NBR 15575). Obra a seco, com menos água, e aço 100% reciclável.",
     image: "/images/apresentacao/estrutura-1.webp",
   },
   {

@@ -46,8 +46,8 @@ const stats = [
     category: "EFICIÊNCIA"
   },
   {
-    value: "100%",
-    label: "Satisfação",
+    value: "5 anos",
+    label: "Garantia Estrutural",
     category: "QUALIDADE"
   },
   {
@@ -138,12 +138,11 @@ export default function EmpresaPage() {
             <p className="label-text text-white/50 text-center mb-3 md:mb-6 tracking-widest">
               TRAJETÓRIA DOS NOSSOS FUNDADORES
             </p>
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8 lg:gap-12">
+            <div className="grid grid-cols-3 gap-4 md:gap-8 lg:gap-12">
               {[
                 { value: 20, prefix: "+", label: "Anos de experiência combinada" },
                 { value: 23, prefix: "+", label: "Projetos" },
                 { value: 85, prefix: "+", suffix: " mil m²", label: "Área construída" },
-                { value: 100, suffix: "%", label: "Satisfação" },
               ].map((stat, index) => (
                 <RevealOnScroll key={stat.label} delay={index * 0.1}>
                   <div className="text-center">
@@ -151,7 +150,7 @@ export default function EmpresaPage() {
                       end={stat.value}
                       prefix={stat.prefix}
                       suffix={stat.suffix}
-                      className="text-3xl md:text-4xl lg:text-5xl font-heading font-light mb-1 md:mb-2 text-white"
+                      className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-light mb-1 md:mb-2 text-white"
                     />
                     <p className="label-text text-white/70 text-xs md:text-sm">{stat.label}</p>
                   </div>

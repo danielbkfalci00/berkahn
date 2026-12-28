@@ -254,7 +254,7 @@ export const PACOTES_TEMPLATE: PacoteInvestimento[] = [
       { nome: "Mão de Obra", valor: 4800.00 },
     ],
     cronograma: "Entrega 30 dias + acompanhamento completo durante execução",
-    garantia: "10 anos estrutura + 2 anos acompanhamento técnico",
+    garantia: "5 anos estrutura + 2 anos acompanhamento técnico",
     imagemRepresentativa: "/images/orcamento/chale-prototipo-1.webp",
     progressoCompletude: 100,
     comparativoAnterior: [

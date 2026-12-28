@@ -132,7 +132,7 @@ export const BENEFITS: Benefit[] = [
     suffix: "%",
     description: "Velocidade de construção superior",
     details:
-      "Sistema construtivo a seco elimina tempo de cura de concreto e argamassas. Componentes pré-fabricados e padronizados permitem montagem rápida com mão de obra especializada. Uma residência de 150m² pode ser concluída em 3-4 meses, contra 8-12 meses da construção convencional.",
+      "Sistema construtivo a seco elimina tempo de cura de concreto e argamassas. Componentes pré-fabricados e padronizados permitem montagem rápida com mão de obra especializada. Uma obra leva de 3 a 6 meses, dependendo do porte.",
   },
   {
     icon: "sustainability",
@@ -141,7 +141,7 @@ export const BENEFITS: Benefit[] = [
     suffix: "%",
     description: "Redução de desperdício de materiais",
     details:
-      "Pré-fabricação industrial com cortes precisos minimiza desperdício. Geração mínima de entulho no canteiro. Materiais recicláveis (aço, gesso, OSB) podem ser reaproveitados. Redução de 60% no consumo de água durante a construção comparado ao método tradicional.",
+      "Pré-fabricação industrial com cortes precisos minimiza desperdício. Geração mínima de entulho no canteiro. Materiais recicláveis (aço, gesso, OSB) podem ser reaproveitados. A montagem a seco também consome menos água que o método tradicional.",
   },
   {
     icon: "energy",
@@ -191,11 +191,11 @@ export const BENEFITS: Benefit[] = [
   {
     icon: "durability",
     title: "Durabilidade da estrutura",
-    stat: 150,
-    suffix: "+",
-    description: "Anos de garantia",
+    stat: 5,
+    suffix: " anos",
+    description: "Garantia estrutural",
     details:
-      "Aço galvanizado ASTM A653 com revestimento Z275 protege contra corrosão por décadas. Sistema multicamadas protege estrutura de umidade e intempéries. Vida útil projetada de 100+ anos com manutenção adequada, comparável ou superior à construção tradicional. Estrutura não apodrece, não é atacada por cupins ou outros insetos.",
+      "Aço galvanizado ASTM A653 com revestimento Z275 protege contra corrosão por décadas. Sistema multicamadas protege estrutura de umidade e intempéries. A NBR 15575 pede vida útil de projeto de no mínimo 50 anos para a estrutura. Estrutura não apodrece, não é atacada por cupins ou outros insetos.",
   },
 ];
 
@@ -251,7 +251,7 @@ export const TECHNICAL_SPECS: SpecCategory[] = [
       },
       {
         label: "Resistência a Vento",
-        value: "Até 60 m/s (216 km/h)",
+        value: "Calculada para o local (NBR 6123)",
       },
       {
         label: "Módulo de Elasticidade",
@@ -408,8 +408,8 @@ export const COMPARISON_DATA: ComparisonItem[] = [
   },
   {
     category: "Custo Inicial (m\u00b2)",
-    lsf: "R$ 2.500-3.500",
-    traditional: "R$ 2.000-3.000",
+    lsf: "18% a 50% maior",
+    traditional: "Menor",
     winner: "traditional",
   },
 ];
@@ -560,12 +560,12 @@ export const LSF_FAQ: FAQItem[] = [
   {
     question: "O aço do Steel Frame enferruja?",
     answer:
-      "O aço utilizado no Steel Frame recebe galvanização a quente com camada de zinco (mínimo Z275, equivalente a 275 g/m² conforme NBR 15253), que cria uma barreira protetora contra umidade. Os perfis ficam dentro de uma cavidade protegida entre as placas de fechamento, sem exposição às intempéries. Estudos do IPT (Instituto de Pesquisas Tecnológicas) comprovam vida útil superior a 90 anos em estruturas adequadamente executadas. Para regiões litorâneas (até 2 km da costa), utiliza-se galvanização reforçada Z350.",
+      "O aço utilizado no Steel Frame recebe galvanização a quente com camada de zinco (mínimo Z275, equivalente a 275 g/m² conforme NBR 15253), que cria uma barreira protetora contra umidade. Os perfis ficam dentro de uma cavidade protegida entre as placas de fechamento, sem exposição às intempéries. A NBR 15575 pede vida útil de projeto de no mínimo 50 anos para a estrutura. Para regiões litorâneas (até 2 km da costa), utiliza-se galvanização reforçada Z350.",
   },
   {
     question: "Quanto custa construir em Steel Frame comparado à alvenaria?",
     answer:
-      "O custo inicial por metro quadrado do Steel Frame é tipicamente 15 a 30% superior ao da alvenaria convencional. Porém, o custo inicial não conta a história completa. O Steel Frame oferece previsibilidade orçamentária com variação de apenas 3 a 5% (contra até 30% de estouro na alvenaria), economia de até 8% na fundação pelo menor peso estrutural, redução de 50 a 60% no prazo de obra (diminuindo custos indiretos como aluguel, supervisão e atrasos por chuva), e economia de 20 a 40% em climatização ao longo da vida útil do imóvel. Considerando o custo total de propriedade, o Steel Frame tende a ser mais econômico no longo prazo.",
+      "Nos três estudos brasileiros que orçaram os dois sistemas no mesmo projeto, o Steel Frame saiu de 18% a 50% mais caro, conforme a parte da obra comparada. Porém, o custo inicial não conta a história completa. O Steel Frame oferece previsibilidade orçamentária com variação de apenas 3 a 5% (contra até 30% de estouro na alvenaria), economia de até 8% na fundação pelo menor peso estrutural, redução de até 50% no prazo de obra (diminuindo custos indiretos como aluguel, supervisão e atrasos por chuva), e economia de 20 a 40% em climatização ao longo da vida útil do imóvel. Considerando o custo total de propriedade, o Steel Frame tende a ser mais econômico no longo prazo.",
   },
   {
     question: "É possível financiar uma casa em Steel Frame?",
@@ -585,7 +585,7 @@ export const LSF_FAQ: FAQItem[] = [
   {
     question: "A casa resiste a ventos fortes e tempestades?",
     answer:
-      "A norma brasileira exige que edificações residenciais suportem ventos de 144 km/h. Estruturas em Steel Frame são dimensionadas para resistir a ventos de até 200 a 300 km/h, mais que o dobro da exigência. A estrutura leve mas totalmente interconectada, com cada junta parafusada, distribui as forças de vento por todo o esqueleto estrutural. Além disso, a estrutura metálica funciona como uma gaiola de Faraday, conduzindo descargas atmosféricas com segurança ao redor dos ocupantes.",
+      "Sim. A estrutura é calculada para o vento do local da obra, conforme a NBR 6123, como em qualquer sistema construtivo. A velocidade de projeto muda com a região, o relevo e a altura da casa. A estrutura leve mas totalmente interconectada, com cada junta parafusada, distribui as forças de vento por todo o esqueleto estrutural. Além disso, a estrutura metálica funciona como uma gaiola de Faraday, conduzindo descargas atmosféricas com segurança ao redor dos ocupantes.",
   },
   {
     question: "O Steel Frame tem norma técnica no Brasil?",

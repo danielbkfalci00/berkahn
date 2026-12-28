@@ -79,8 +79,6 @@ const highlightIcons = [Zap, Leaf, Timer, ThumbsUp, Award, Wrench];
 const highlightDescriptions: Record<string, string> = {
   "Construção 50% mais rápida que alvenaria":
     "O sistema Light Steel Frame permite uma execução até 50% mais rápida comparado à construção tradicional, reduzindo o tempo de obra.",
-  "Seis vezes mais leve que construção convencional":
-    "A estrutura em aço galvanizado é extremamente leve, reduzindo a carga sobre a fundação.",
   "Resistente a cupins e pragas":
     "Diferente da madeira, o aço não é atacado por cupins, fungos ou outras pragas, garantindo durabilidade.",
   "Excelente isolamento termoacústico":

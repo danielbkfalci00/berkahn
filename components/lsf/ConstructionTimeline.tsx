@@ -162,7 +162,7 @@ export function ConstructionTimeline() {
               3 a 6 meses, dependendo do porte da edificação.
             </p>
             <p className="text-sm text-black-70">
-              50% mais rápido que construção tradicional em alvenaria
+              Até 50% mais rápido que construção tradicional em alvenaria
             </p>
           </div>
         </RevealOnScroll>

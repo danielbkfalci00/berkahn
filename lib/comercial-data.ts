@@ -20,9 +20,9 @@ export const SEGMENT_SOLUTIONS: SegmentSolution[] = [
     tabLabel: "Comercial",
     title: "Lojas, escritórios e showrooms",
     description:
-      "Tempo é receita. O Steel Frame reduz o prazo em 50–70%, antecipando o retorno sobre o investimento. Paredes internas reposicionáveis permitem que o layout acompanhe a vida do negócio. Construção silenciosa e limpa, viável até em shoppings e centros comerciais em operação.",
+      "Tempo é receita. O Steel Frame reduz o prazo em até 50%, antecipando o retorno sobre o investimento. Paredes internas reposicionáveis permitem que o layout acompanhe a vida do negócio. Construção silenciosa e limpa, viável até em shoppings e centros comerciais em operação.",
     paragraphs: [
-      "Para o varejo e para operações comerciais, tempo é receita. Cada mês a mais de obra é um mês a menos de faturamento. O Steel Frame reduz o prazo de construção em 50% a 70% comparado à alvenaria tradicional, o que significa que a operação começa antes, o ponto comercial gera receita mais cedo e o retorno sobre o investimento se antecipa.",
+      "Para o varejo e para operações comerciais, tempo é receita. Cada mês a mais de obra é um mês a menos de faturamento. O Steel Frame reduz o prazo de construção em até 50% comparado à alvenaria tradicional, o que significa que a operação começa antes, o ponto comercial gera receita mais cedo e o retorno sobre o investimento se antecipa.",
       "Além da velocidade, o sistema oferece flexibilidade de layout que acompanha a vida do negócio. Paredes internas em LSF são reposicionáveis com intervenções mínimas, sem quebra e sem entulho. Para operações de varejo que mudam de configuração com frequência, para showrooms que se adaptam a cada temporada ou para escritórios que precisam crescer sem mudar de endereço, essa flexibilidade é um diferencial operacional real.",
       "A construção a seco também é silenciosa e limpa, o que permite executar obras em empreendimentos já ocupados, como shoppings e centros comerciais, sem comprometer o funcionamento das operações vizinhas.",
     ],
@@ -118,10 +118,10 @@ export interface MetricCard {
 
 export const COMERCIAL_METRICS: MetricCard[] = [
   {
-    value: 70,
+    value: 50,
     prefix: "",
     suffix: "%",
-    label: "50% a 70% mais rápido",
+    label: "Até 50% mais rápido",
     description:
       "Comparado à construção convencional. Cada mês antecipado é um mês a mais de operação.",
     image: "/images/galeria/projeto-30.webp",

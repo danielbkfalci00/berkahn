@@ -34,12 +34,9 @@ const ESG_METRICS: ESGMetric[] = [
   },
   {
     icon: Droplets,
-    value: ">99%",
-    label: "Menos água que construção convencional — consumo apenas na fundação",
+    value: "Obra seca",
+    label: "Menos água que na construção convencional: a montagem dispensa argamassa e reboco",
     pillar: "E",
-    numericValue: 99,
-    suffix: "%",
-    prefix: ">",
   },
   {
     icon: Award,
@@ -49,8 +46,8 @@ const ESG_METRICS: ESGMetric[] = [
   },
   {
     icon: ShieldCheck,
-    value: "Zero entulho",
-    label: "Canteiro limpo, silencioso e seguro para trabalhadores e vizinhança",
+    value: "Pouco entulho",
+    label: "Desperdício abaixo de 5%, canteiro limpo, silencioso e seguro para trabalhadores e vizinhança",
     pillar: "S",
   },
   {

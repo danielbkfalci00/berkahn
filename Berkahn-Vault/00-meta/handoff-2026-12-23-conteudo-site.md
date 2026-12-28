@@ -22,12 +22,12 @@ projeto: blog
 
 ## Agora
 
-Situação em 28/12/2026 (branch `conteudo/marco-fotos`, sem PR ainda; juntar com a próxima entrega): nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
+Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site): nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
 
 | O quê | Onde está | Próximo passo |
 |---|---|---|
 | LinkedIn de 28/12 a 26/02 | 27 posts em `entrega-linkedin/`, uma pasta por post com texto e mídia, e na [página privada](https://claude.ai/artifact/7iQSideZ5iqpPe9sp2aJPt) | Bruno agenda. O primeiro sai em 28/12 |
-| Blog | tudo no ar, erratas aplicadas | Bruno pede indexação dos 15 links de `entrega-linkedin/links-do-blog.txt` |
+| Blog | tudo no ar, erratas aplicadas | indexação dos 15 links pedida pelo Bruno em 28/12; ver no Search Console em janeiro |
 | Próxima tarefa do Claude | nada antes de 11/01 sem o Bruno | Arquitecasa e CUB de dezembro, ver "Com data" |
 | Março | 14 posts com texto; faltam as gravações do I13, I14 e I15 e um nome real para o I12 | montar o pacote de março no fim de fevereiro, com os números novos |
 
@@ -43,11 +43,13 @@ Situação em 28/12/2026 (branch `conteudo/marco-fotos`, sem PR ainda; juntar co
 
 ## Espera o Bruno
 
-- [ ] @bruno Agendar os 27 posts e pedir indexação dos 15 links #pendencia
+- [ ] @bruno Agendar os 27 posts #pendencia
 - [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
 - [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
-- [ ] @bruno Resto do site: garantia de "150+ anos" contra 5 anos, números da empresa e outras frases que se contradizem. Limpar num PR? #pendencia
+- [ ] @bruno Merge do PR das frases contraditórias, branch `fix/site-frases-contraditorias` #pendencia
+- [ ] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" da trajetória dos fundadores são reais? #pendencia
+- [ ] @bruno Frases do site sem fonte no repositório, manter ou tirar: "Certificação ABNT" em `/orcamento`, "90% menos água" na apresentação executiva (`lib/global-steel-frame-data.ts:352`), casa de 150 m² em 4 a 6 meses com projeto incluído #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
 - [ ] @bruno Card vazio "Laje em steel frame: seca, mista ou steel deck", criado em 25/12 por engano: pode arquivar no admin #pendencia
@@ -73,7 +75,7 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 ## Backlog do Claude, em ordem
 
 1. Editor dos vídeos institucionais pronto (`graficos/fontes/institucional.mjs`, uso na seção "Como montar" do roteiro). Testado com clipes sintéticos; falta um teste com gravação real de celular antes do V1.
-2. Limpeza do resto do site, depois da decisão do Bruno. O PR 171 já entrou, então nada mais trava.
+2. Site: tirar ou ajustar o que o Bruno responder sobre `/empresa` e as frases sem fonte. Código morto com frases antigas, sem uso em página: `StatsCounter.tsx`, `AboutInstitucional.tsx`, `AboutBigNumbers.tsx`, `InfograficoLSF.tsx` e `GALLERY_IMAGES` em `lib/lsf-data.ts`.
 3. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
 4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
 5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
@@ -83,6 +85,8 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 28/12 | Indexação dos 15 links do blog pedida pelo Bruno. | Search Console |
+| 28/12 | Site com um número só por assunto: garantia estrutural de 5 anos, obra até 50% mais rápida, vida útil de projeto de 50 anos, vento pela NBR 6123, custo de 18% a 50% acima da alvenaria. Saíram "100% satisfação", "zero entulho" e ">99% menos água" | branch `fix/site-frases-contraditorias`, espera merge |
 | 28/12 | Focus conferido: 12,75% de 18/12 até o último dado, de 24/12. Post, vídeo e artigo de 30/12 ficam como estão | API do Banco Central |
 | 28/12 | Fotos dos posts de 08/03 e 25/03 recortadas do lote 1 | `capas/li-19-*`, `capas/li-31-*` |
 | 27/12 | Errata no ar no artigo de custo de 2026: 58 dias úteis calculados, sem acabamento | `dados/errata-custo-2026-dias-uteis.json` |
