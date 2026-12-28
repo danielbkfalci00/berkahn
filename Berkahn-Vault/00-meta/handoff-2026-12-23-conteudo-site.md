@@ -48,7 +48,7 @@ Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site
 - [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
 - [ ] @bruno Merge do PR 175, frases contraditórias do site #pendencia
-- [ ] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" da trajetória dos fundadores são reais? #pendencia
+- [x] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" são reais, confirmado pelo Bruno em 28/12/2026. São da trajetória dos fundadores, manter esse rótulo. #pendencia
 - [ ] @bruno Frases do site sem fonte no repositório, manter ou tirar: "Certificação ABNT" em `/orcamento`, "90% menos água" na apresentação executiva (`lib/global-steel-frame-data.ts:352`), casa de 150 m² em 4 a 6 meses com projeto incluído #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
