@@ -15,27 +15,26 @@ projeto: blog
 # Handoff: conteúdo e site
 
 > [!tip] Para retomar em outra sessão
-> Abrir a sessão em `.worktrees/conteudo-dez` e mandar: "Leia `Berkahn-Vault/00-meta/handoff-2026-12-23-conteudo-site.md` e continue pela seção Agora". Criar branch nova a partir de `origin/main` antes de editar, porque o PR 174 foi o último desta. As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
+> Abrir a sessão em `.worktrees/conteudo-dez` e mandar: "Leia `Berkahn-Vault/00-meta/handoff-2026-12-23-conteudo-site.md` e continue pela seção Agora". Criar branch nova a partir de `origin/main` antes de editar, porque cada PR mergeado encerra a branch dele. As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
 
 > [!info] Como manter
 > Toda entrega terminada muda esta nota no mesmo commit: sai de "Agora" ou do backlog, entra em "Feito" com a data e o PR, e a pendência que sobrar vai para a lista de quem resolve. Pendência fica só aqui, sem cópia no calendário nem nos hubs.
 
 ## Agora
 
-Situação em 27/12/2026: nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
+Situação em 28/12/2026 (branch `conteudo/marco-fotos`, sem PR ainda; juntar com a próxima entrega): nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
 
 | O quê | Onde está | Próximo passo |
 |---|---|---|
 | LinkedIn de 28/12 a 26/02 | 27 posts em `entrega-linkedin/`, uma pasta por post com texto e mídia, e na [página privada](https://claude.ai/artifact/7iQSideZ5iqpPe9sp2aJPt) | Bruno agenda. O primeiro sai em 28/12 |
 | Blog | tudo no ar, erratas aplicadas | Bruno pede indexação dos 15 links de `entrega-linkedin/links-do-blog.txt` |
-| Próxima tarefa do Claude | Focus de 28/12 | conferir a projeção de 12,75% no post de 30/12, no vídeo e em `construir-em-2027-vale-a-pena`. Se mudar, avisar o Bruno, porque o post pode já estar agendado |
+| Próxima tarefa do Claude | nada antes de 11/01 sem o Bruno | Arquitecasa e CUB de dezembro, ver "Com data" |
 | Março | 14 posts com texto; faltam as gravações do I13, I14 e I15 e um nome real para o I12 | montar o pacote de março no fim de fevereiro, com os números novos |
 
 ## Com data
 
 | Data | O que fazer | Quem |
 |---|---|---|
-| 28/12 | Focus novo: ver se muda a projeção de 12,75% do post de 30/12 e do artigo | Claude |
 | 11/01 | Arquitecasa e CUB de dezembro: ver se mudam o post de 29/01 e o artigo de custo | Claude |
 | 28/01 | Copom de 27/01: atualizar o vídeo do post de 15/02 (`fontes/16.mjs`), que hoje mostra a Selic até dezembro | Claude |
 | início de março | Decisão do STF sobre a CBS antes do post 28; CUB de fevereiro no 08; CUB e FipeZAP no artigo de loja | Claude |
@@ -79,12 +78,13 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
 5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
 6. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
-7. Fotos do lote 1 para março: `li-19-a-casa-habitada` no post 19 (08/03) e `li-31-a-tripe-de-sondagem` no post 31 (25/03).
 
 ## Feito
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 28/12 | Focus conferido: 12,75% de 18/12 até o último dado, de 24/12. Post, vídeo e artigo de 30/12 ficam como estão | API do Banco Central |
+| 28/12 | Fotos dos posts de 08/03 e 25/03 recortadas do lote 1 | `capas/li-19-*`, `capas/li-31-*` |
 | 27/12 | Errata no ar no artigo de custo de 2026: 58 dias úteis calculados, sem acabamento | `dados/errata-custo-2026-dias-uteis.json` |
 | 27/12 | Terceiro sócio resolvido pela decisão de outubro: Gabriel Vidal saiu, Fábio Carvalho entrou como Diretor de Projetos ([[handoff-2026-10-27-claude-code]]). Textos do I9 e dos roteiros corrigidos | `I9-reserva.txt`, `roteiros-videos-institucionais.md` |
 | 26/12 | Lote 1: 20 imagens olhadas, oito trocadas nos posts de 04/01, 18/01, 01/02, 03/02, 05/02, 17/02, 19/02 e 22/02 | `capas/li-*-linkedin.jpg` |
