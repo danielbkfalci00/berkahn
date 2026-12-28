@@ -47,7 +47,7 @@ Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site
 - [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
 - [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
-- [ ] @bruno Merge do PR das frases contraditórias, branch `fix/site-frases-contraditorias` #pendencia
+- [ ] @bruno Merge do PR 175, frases contraditórias do site #pendencia
 - [ ] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" da trajetória dos fundadores são reais? #pendencia
 - [ ] @bruno Frases do site sem fonte no repositório, manter ou tirar: "Certificação ABNT" em `/orcamento`, "90% menos água" na apresentação executiva (`lib/global-steel-frame-data.ts:352`), casa de 150 m² em 4 a 6 meses com projeto incluído #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
@@ -86,7 +86,7 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 | Data | Entrega | Onde |
 |---|---|---|
 | 28/12 | Indexação dos 15 links do blog pedida pelo Bruno. | Search Console |
-| 28/12 | Site com um número só por assunto: garantia estrutural de 5 anos, obra até 50% mais rápida, vida útil de projeto de 50 anos, vento pela NBR 6123, custo de 18% a 50% acima da alvenaria. Saíram "100% satisfação", "zero entulho" e ">99% menos água" | branch `fix/site-frases-contraditorias`, espera merge |
+| 28/12 | Site com um número só por assunto: garantia estrutural de 5 anos, obra até 50% mais rápida, vida útil de projeto de 50 anos, vento pela NBR 6123, custo de 18% a 50% acima da alvenaria. Saíram "100% satisfação", "zero entulho" e ">99% menos água" | PR 175, espera merge |
 | 28/12 | Focus conferido: 12,75% de 18/12 até o último dado, de 24/12. Post, vídeo e artigo de 30/12 ficam como estão | API do Banco Central |
 | 28/12 | Fotos dos posts de 08/03 e 25/03 recortadas do lote 1 | `capas/li-19-*`, `capas/li-31-*` |
 | 27/12 | Errata no ar no artigo de custo de 2026: 58 dias úteis calculados, sem acabamento | `dados/errata-custo-2026-dias-uteis.json` |

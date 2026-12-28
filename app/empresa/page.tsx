@@ -41,7 +41,7 @@ export const metadata = {
 // Stats com categorias - foco em compromissos e entregas
 const stats = [
   {
-    value: "50%",
+    value: "Até 50%",
     label: "Redução no Tempo de Obra",
     category: "EFICIÊNCIA"
   },
