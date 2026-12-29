@@ -135,7 +135,7 @@ export function CTAFinal({
           <div className={cn("flex flex-wrap justify-center gap-4", isPDFMode ? "mb-4" : "mb-16")}>
             {[
               { icon: Shield, text: "5 Anos de Garantia Estrutural" },
-              { icon: Award, text: "Certificação ABNT" },
+              { icon: Award, text: "Projeto conforme as normas ABNT" },
               { icon: CheckCircle2, text: "Qualidade Garantida" },
             ].map((item, index) => (
               <motion.div

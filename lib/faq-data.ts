@@ -62,7 +62,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "Quanto tempo leva do projeto à entrega?",
         answer:
-          "O prazo total depende da complexidade e metragem do projeto. Como referência: uma residência de 150 m² pode ficar pronta em **4 a 6 meses**, incluindo projeto, fabricação e montagem. Projetos comerciais de porte médio ficam entre **3 e 5 meses**. A fase de projeto e aprovações geralmente leva de 30 a 60 dias, e a execução da obra em si é **até 50% mais rápida** que na construção convencional. O cronograma detalhado é definido na fase de planejamento e compartilhado com o cliente antes do início da obra.",
+          "O prazo total depende da metragem, da complexidade do projeto e do tempo de aprovação na prefeitura. A fase de projeto e aprovações geralmente leva de 30 a 60 dias, e a execução da obra em si é **até 50% mais rápida** que na construção convencional. O cronograma detalhado é definido na fase de planejamento e compartilhado com o cliente antes do início da obra.",
       },
       {
         question: "Preciso ter terreno para iniciar?",
