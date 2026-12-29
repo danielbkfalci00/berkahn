@@ -49,8 +49,7 @@ Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
 - [ ] @bruno Merge do PR 175, frases contraditórias do site #pendencia
 - [x] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" são reais, confirmado pelo Bruno em 28/12/2026. São da trajetória dos fundadores, manter esse rótulo. #pendencia
-- [x] @bruno Frases sem fonte, trocadas em 28/12/2026 com o ok do Bruno, no PR 175: "Certificação ABNT" virou "Projeto conforme as normas ABNT" em `/orcamento`; "90% menos água" virou "Obra seca" na apresentação; saíram os prazos fixos do FAQ (150 m² em 4 a 6 meses, comercial em 3 a 5) #pendencia
-- [ ] @bruno "90% menos resíduos" na apresentação executiva (`lib/global-steel-frame-data.ts`, `SUSTAINABILITY_STATS`) também está sem fonte, manter ou tirar? #pendencia
+- [x] @bruno Frases sem fonte, trocadas em 28/12/2026 com o ok do Bruno, no PR 175: "Certificação ABNT" virou "Projeto conforme as normas ABNT" em `/orcamento`; "90% menos água" virou "Obra seca" na apresentação (slide `SlideGlobalLeaders` está desligado, não aparecia; se for religado, "90% menos resíduos" também está sem fonte); saíram os prazos fixos do FAQ (150 m² em 4 a 6 meses, comercial em 3 a 5) #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
 - [ ] @bruno Card vazio "Laje em steel frame: seca, mista ou steel deck", criado em 25/12 por engano: pode arquivar no admin #pendencia
