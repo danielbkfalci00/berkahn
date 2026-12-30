@@ -87,7 +87,7 @@ export default function ResidencialPage() {
               {
                 "@type": "Offer",
                 itemOffered: { "@type": "Service", name: "Construção Nova Residencial" },
-                description: "Casa pronta em 3-6 meses, até 70% mais rápido que construção convencional.",
+                description: "Casa pronta em 3-6 meses, até 50% mais rápido que construção convencional.",
                 priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "BRL", unitText: "m²" },
               },
               {

@@ -281,11 +281,17 @@ export function SlideGlobalLeaders() {
               >
                 {Icon && <Icon className="w-6 h-6 text-white/30 flex-shrink-0" />}
                 <div>
-                  <CountUp
-                    end={stat.stat}
-                    suffix={stat.suffix}
-                    className="font-heading text-2xl sm:text-3xl font-extrabold text-white tracking-tight"
-                  />
+                  {stat.stat !== undefined ? (
+                    <CountUp
+                      end={stat.stat}
+                      suffix={stat.suffix}
+                      className="font-heading text-2xl sm:text-3xl font-extrabold text-white tracking-tight"
+                    />
+                  ) : (
+                    <p className="font-heading text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                      {stat.text}
+                    </p>
+                  )}
                   <p className="text-[10px] sm:text-xs text-white/50 mt-0.5">{stat.label}</p>
                 </div>
               </motion.div>

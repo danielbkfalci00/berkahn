@@ -68,7 +68,6 @@ const highlightIcons = [Zap, Leaf, Timer, ThumbsUp, Award, Wrench];
 // Descrições expandidas para os diferenciais
 const highlightDescriptions: Record<string, string> = {
   "Construção 50% mais rápida que alvenaria": "O sistema Light Steel Frame permite uma execução até 50% mais rápida comparado à construção tradicional, reduzindo o tempo de obra e permitindo que você desfrute do seu imóvel mais cedo.",
-  "Seis vezes mais leve que construção convencional": "A estrutura em aço galvanizado é extremamente leve, reduzindo a carga sobre a fundação e permitindo construções em terrenos com menor capacidade de suporte.",
   "Resistente a cupins e pragas": "Diferente da madeira, o aço não é atacado por cupins, fungos ou outras pragas, garantindo durabilidade e eliminando custos com tratamentos preventivos.",
   "Excelente isolamento termoacústico": "Os painéis preenchidos com lã de vidro ou lã de rocha proporcionam conforto térmico e acústico superior, mantendo a temperatura agradável e reduzindo ruídos externos.",
   "100% reciclável e sustentável": "O aço é totalmente reciclável e a construção gera menos resíduos. Uma escolha consciente para quem se preocupa com o meio ambiente.",

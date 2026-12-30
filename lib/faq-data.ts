@@ -21,12 +21,12 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "O que é Light Steel Frame?",
         answer:
-          "Light Steel Frame (LSF) é um sistema construtivo industrializado que utiliza **perfis de aço galvanizado leve** como estrutura principal. As paredes, pisos e coberturas são formados por painéis pré-fabricados com alta precisão dimensional, preenchidos com isolamento termoacústico e fechados com placas (cimentícias, OSB, gesso acartonado). O resultado é uma construção **até 70% mais rápida** que a alvenaria, com menos desperdício, maior eficiência energética e durabilidade comprovada superior a **90 anos**.",
+          "Light Steel Frame (LSF) é um sistema construtivo industrializado que utiliza **perfis de aço galvanizado leve** como estrutura principal. As paredes, pisos e coberturas são formados por painéis pré-fabricados com alta precisão dimensional, preenchidos com isolamento termoacústico e fechados com placas (cimentícias, OSB, gesso acartonado). O resultado é uma construção **até 50% mais rápida** que a alvenaria, com menos desperdício, maior eficiência energética e vida útil de projeto de no mínimo **50 anos** para a estrutura.",
       },
       {
         question: "O aço do Steel Frame enferruja?",
         answer:
-          "O aço utilizado no Steel Frame recebe **galvanização a quente** com camada de zinco (**mínimo Z275**, equivalente a 275 g/m² conforme [NBR 15253](/atualidades/normas-light-steel-frame-brasil)), que cria uma barreira protetora contra umidade. Os perfis ficam dentro de uma cavidade protegida entre as placas de fechamento, sem exposição às intempéries. Estudos do IPT (Instituto de Pesquisas Tecnológicas) comprovam vida útil superior a **90 anos** em estruturas adequadamente executadas. Para regiões litorâneas (até 2 km da costa), utiliza-se **galvanização reforçada Z350**.",
+          "O aço utilizado no Steel Frame recebe **galvanização a quente** com camada de zinco (**mínimo Z275**, equivalente a 275 g/m² conforme [NBR 15253](/atualidades/normas-light-steel-frame-brasil)), que cria uma barreira protetora contra umidade. Os perfis ficam dentro de uma cavidade protegida entre as placas de fechamento, sem exposição às intempéries. A NBR 15575 pede vida útil de projeto de no mínimo **50 anos** para a estrutura. Para regiões litorâneas (até 2 km da costa), utiliza-se **galvanização reforçada Z350**.",
       },
       {
         question: "Uma casa em Steel Frame é segura contra incêndios?",
@@ -36,7 +36,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "A casa resiste a ventos fortes e tempestades?",
         answer:
-          "A norma brasileira exige que edificações residenciais suportem ventos de 144 km/h. Estruturas em Steel Frame são dimensionadas para resistir a ventos de **até 200 a 300 km/h**, mais que o dobro da exigência. A estrutura leve mas totalmente interconectada, com cada junta parafusada, distribui as forças de vento por todo o esqueleto estrutural. Além disso, a estrutura metálica funciona como uma **gaiola de Faraday**, conduzindo descargas atmosféricas com segurança ao redor dos ocupantes.",
+          "Sim. A estrutura é calculada para o vento do local da obra, conforme a **NBR 6123**, como em qualquer sistema construtivo. A velocidade de projeto muda com a região, o relevo e a altura da casa. A estrutura leve mas totalmente interconectada, com cada junta parafusada, distribui as forças de vento por todo o esqueleto estrutural. Além disso, a estrutura metálica funciona como uma **gaiola de Faraday**, conduzindo descargas atmosféricas com segurança ao redor dos ocupantes.",
       },
       {
         question: "Posso pendurar quadros, TV e armários nas paredes?",
@@ -62,7 +62,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "Quanto tempo leva do projeto à entrega?",
         answer:
-          "O prazo total depende da complexidade e metragem do projeto. Como referência: uma residência de 150 m² pode ficar pronta em **4 a 6 meses**, incluindo projeto, fabricação e montagem. Projetos comerciais de porte médio ficam entre **3 e 5 meses**. A fase de projeto e aprovações geralmente leva de 30 a 60 dias, e a execução da obra em si é **50 a 70% mais rápida** que na construção convencional. O cronograma detalhado é definido na fase de planejamento e compartilhado com o cliente antes do início da obra.",
+          "O prazo total depende da metragem, da complexidade do projeto e do tempo de aprovação na prefeitura. A fase de projeto e aprovações geralmente leva de 30 a 60 dias, e a execução da obra em si é **até 50% mais rápida** que na construção convencional. O cronograma detalhado é definido na fase de planejamento e compartilhado com o cliente antes do início da obra.",
       },
       {
         question: "Preciso ter terreno para iniciar?",
@@ -88,7 +88,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "Quanto custa construir em Steel Frame comparado à alvenaria?",
         answer:
-          "O custo inicial por metro quadrado do Steel Frame é tipicamente **15 a 30% superior** ao da alvenaria convencional. Porém, o custo inicial não conta a história completa. O Steel Frame oferece **previsibilidade orçamentária** com variação de apenas **3 a 5%** (contra até 30% de estouro na alvenaria), economia de até 8% na fundação pelo menor peso estrutural, redução de **50 a 60% no prazo de obra** (diminuindo custos indiretos como aluguel, supervisão e atrasos por chuva), e economia de 20 a 40% em climatização ao longo da vida útil do imóvel. Considerando o custo total de propriedade, o Steel Frame tende a ser **mais econômico no longo prazo**.",
+          "Nos três estudos brasileiros que orçaram os dois sistemas no mesmo projeto, o Steel Frame saiu de **18% a 50% mais caro**, conforme a parte da obra comparada. Porém, o custo inicial não conta a história completa. O Steel Frame oferece **previsibilidade orçamentária** com variação de apenas **3 a 5%** (contra até 30% de estouro na alvenaria), economia de até 8% na fundação pelo menor peso estrutural, redução de **até 50% no prazo de obra** (diminuindo custos indiretos como aluguel, supervisão e atrasos por chuva), e economia de 20 a 40% em climatização ao longo da vida útil do imóvel. Considerando o custo total de propriedade, o Steel Frame tende a ser **mais econômico no longo prazo**.",
       },
       {
         question: "É possível financiar uma casa em Steel Frame?",
@@ -119,7 +119,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "Qual a garantia da construção?",
         answer:
-          "A Berkahn oferece garantia conforme a **[NBR 15575](/atualidades/normas-light-steel-frame-brasil)** (Norma de Desempenho de Edificações), que estabelece prazos de garantia por sistema: estrutura (**mínimo 5 anos**), vedações e revestimentos (2 a 3 anos), instalações elétricas e hidráulicas (1 a 3 anos), entre outros. Além da garantia formal, mantemos um **canal de atendimento pós-obra** para orientações sobre uso e manutenção. O aço galvanizado da estrutura tem vida útil comprovada superior a **90 anos**, garantindo a solidez do investimento por gerações.",
+          "A Berkahn oferece garantia conforme a **[NBR 15575](/atualidades/normas-light-steel-frame-brasil)** (Norma de Desempenho de Edificações), que estabelece prazos de garantia por sistema: estrutura (**mínimo 5 anos**), vedações e revestimentos (2 a 3 anos), instalações elétricas e hidráulicas (1 a 3 anos), entre outros. Além da garantia formal, mantemos um **canal de atendimento pós-obra** para orientações sobre uso e manutenção. A mesma norma pede vida útil de projeto de no mínimo **50 anos** para a estrutura.",
       },
       {
         question: "Como funciona a manutenção de uma casa Steel Frame?",
@@ -170,7 +170,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
       {
         question: "A Berkahn trabalha com projetos comerciais e industriais?",
         answer:
-          "Sim. Além de residências, executamos projetos comerciais (lojas, escritórios, showrooms), industriais (galpões, centros de distribuição, áreas técnicas), temporários (estandes, canteiros de obra) e reformas corporativas. O Steel Frame é especialmente vantajoso no contexto corporativo pela **velocidade de execução** (50 a 70% mais rápido), pela possibilidade de **obra limpa e silenciosa** em ambientes já ocupados, e pela flexibilidade de layout que permite adaptações futuras com **intervenções mínimas**.",
+          "Sim. Além de residências, executamos projetos comerciais (lojas, escritórios, showrooms), industriais (galpões, centros de distribuição, áreas técnicas), temporários (estandes, canteiros de obra) e reformas corporativas. O Steel Frame é especialmente vantajoso no contexto corporativo pela **velocidade de execução** (até 50% mais rápido), pela possibilidade de **obra limpa e silenciosa** em ambientes já ocupados, e pela flexibilidade de layout que permite adaptações futuras com **intervenções mínimas**.",
       },
     ],
   },

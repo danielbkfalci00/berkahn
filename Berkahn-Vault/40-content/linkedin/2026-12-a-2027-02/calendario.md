@@ -67,7 +67,7 @@ Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git,
 
 | Data | Post | Linha | Tema | Formato | Situação |
 |---|---|---|---|---|---|
-| 08/03 seg | 19 | Conta | Revenda e avaliação do banco | foto | texto pronto; usar `li-19-a-casa-habitada` do lote 1 |
+| 08/03 seg | 19 | Conta | Revenda e avaliação do banco | foto | texto e foto prontos, `capas/li-19-a-casa-habitada-linkedin.jpg` |
 | 10/03 qua | 25 | Sistema | O prédio de 10 andares no teste de terremoto | vídeo | pronto; o I12 entra no lugar se houver uma profissional real |
 | 12/03 sex | 27 | Sistema | NBR 16970, a norma do Light Steel Frame | vídeo, o perfil passa por três gabaritos | refeito em 23/12, `graficos/27-normas-light-steel-frame-brasil.mp4` |
 
@@ -85,7 +85,7 @@ Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git,
 |---|---|---|---|---|---|
 | 22/03 seg | 30 | Conta | Terreno quitado como entrada do financiamento | vídeo, a casa cresce sobre o terreno | refeito em 23/12, `graficos/30-terreno-como-entrada-financiamento.mp4`; conferir o teto do SFH na véspera |
 | 24/03 qua | I14 | Marca | O que aprendemos nesta obra | vídeo de quem coordena a obra, 60 s (V5) | texto pronto, falta gravar |
-| 25/03 qui | 31 | Sistema | Terreno, sondagem e fundação | foto | texto pronto; usar `li-31-a-tripe-de-sondagem` do lote 1 |
+| 25/03 qui | 31 | Sistema | Terreno, sondagem e fundação | foto | texto e foto prontos, `capas/li-31-a-tripe-de-sondagem-linkedin.jpg` |
 
 ## Semana 15, 29/03 a 02/04
 

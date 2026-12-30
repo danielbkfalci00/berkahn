@@ -15,27 +15,26 @@ projeto: blog
 # Handoff: conteúdo e site
 
 > [!tip] Para retomar em outra sessão
-> Abrir a sessão em `.worktrees/conteudo-dez` e mandar: "Leia `Berkahn-Vault/00-meta/handoff-2026-12-23-conteudo-site.md` e continue pela seção Agora". Criar branch nova a partir de `origin/main` antes de editar, porque o PR 174 foi o último desta. As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
+> Abrir a sessão em `.worktrees/conteudo-dez` e mandar: "Leia `Berkahn-Vault/00-meta/handoff-2026-12-23-conteudo-site.md` e continue pela seção Agora". Criar branch nova a partir de `origin/main` antes de editar, porque cada PR mergeado encerra a branch dele. As datas dos posts estão no [[calendario]] da pasta `40-content/linkedin/2026-12-a-2027-02/`.
 
 > [!info] Como manter
 > Toda entrega terminada muda esta nota no mesmo commit: sai de "Agora" ou do backlog, entra em "Feito" com a data e o PR, e a pendência que sobrar vai para a lista de quem resolve. Pendência fica só aqui, sem cópia no calendário nem nos hubs.
 
 ## Agora
 
-Situação em 27/12/2026: nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
+Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site): nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
 
 | O quê | Onde está | Próximo passo |
 |---|---|---|
 | LinkedIn de 28/12 a 26/02 | 27 posts em `entrega-linkedin/`, uma pasta por post com texto e mídia, e na [página privada](https://claude.ai/artifact/7iQSideZ5iqpPe9sp2aJPt) | Bruno agenda. O primeiro sai em 28/12 |
-| Blog | tudo no ar, erratas aplicadas | Bruno pede indexação dos 15 links de `entrega-linkedin/links-do-blog.txt` |
-| Próxima tarefa do Claude | Focus de 28/12 | conferir a projeção de 12,75% no post de 30/12, no vídeo e em `construir-em-2027-vale-a-pena`. Se mudar, avisar o Bruno, porque o post pode já estar agendado |
+| Blog | tudo no ar, erratas aplicadas | indexação dos 15 links pedida pelo Bruno em 28/12; ver no Search Console em janeiro |
+| Próxima tarefa do Claude | nada antes de 11/01 sem o Bruno | Arquitecasa e CUB de dezembro, ver "Com data" |
 | Março | 14 posts com texto; faltam as gravações do I13, I14 e I15 e um nome real para o I12 | montar o pacote de março no fim de fevereiro, com os números novos |
 
 ## Com data
 
 | Data | O que fazer | Quem |
 |---|---|---|
-| 28/12 | Focus novo: ver se muda a projeção de 12,75% do post de 30/12 e do artigo | Claude |
 | 11/01 | Arquitecasa e CUB de dezembro: ver se mudam o post de 29/01 e o artigo de custo | Claude |
 | 28/01 | Copom de 27/01: atualizar o vídeo do post de 15/02 (`fontes/16.mjs`), que hoje mostra a Selic até dezembro | Claude |
 | início de março | Decisão do STF sobre a CBS antes do post 28; CUB de fevereiro no 08; CUB e FipeZAP no artigo de loja | Claude |
@@ -44,11 +43,13 @@ Situação em 27/12/2026: nada pela metade do lado do Claude. Os 27 posts passar
 
 ## Espera o Bruno
 
-- [ ] @bruno Agendar os 27 posts e pedir indexação dos 15 links #pendencia
+- [ ] @bruno Agendar os 27 posts #pendencia
 - [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
 - [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
-- [ ] @bruno Resto do site: garantia de "150+ anos" contra 5 anos, números da empresa e outras frases que se contradizem. Limpar num PR? #pendencia
+- [ ] @bruno Merge do PR 175, frases contraditórias do site #pendencia
+- [x] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" são reais, confirmado pelo Bruno em 28/12/2026. São da trajetória dos fundadores, manter esse rótulo. #pendencia
+- [x] @bruno Frases sem fonte, trocadas em 28/12/2026 com o ok do Bruno, no PR 175: "Certificação ABNT" virou "Projeto conforme as normas ABNT" em `/orcamento`; "90% menos água" virou "Obra seca" na apresentação (slide `SlideGlobalLeaders` está desligado, não aparecia; se for religado, "90% menos resíduos" também está sem fonte); saíram os prazos fixos do FAQ (150 m² em 4 a 6 meses, comercial em 3 a 5) #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
 - [ ] @bruno Dois rascunhos antigos fora do plano, manutenção da casa e TV na parede: revisar e publicar? #pendencia
 - [ ] @bruno Card vazio "Laje em steel frame: seca, mista ou steel deck", criado em 25/12 por engano: pode arquivar no admin #pendencia
@@ -74,17 +75,20 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 ## Backlog do Claude, em ordem
 
 1. Editor dos vídeos institucionais pronto (`graficos/fontes/institucional.mjs`, uso na seção "Como montar" do roteiro). Testado com clipes sintéticos; falta um teste com gravação real de celular antes do V1.
-2. Limpeza do resto do site, depois da decisão do Bruno. O PR 171 já entrou, então nada mais trava.
+2. Site: tirar ou ajustar o que o Bruno responder sobre `/empresa` e as frases sem fonte. Código morto com frases antigas, sem uso em página: `StatsCounter.tsx`, `AboutInstitucional.tsx`, `AboutBigNumbers.tsx`, `InfograficoLSF.tsx` e `GALLERY_IMAGES` em `lib/lsf-data.ts`.
 3. Quando cada lote de imagem chegar: olhar uma a uma, escolher, recortar, montar e mostrar.
 4. Arte dos três carrosséis novos, depois do lote 4. Texto e roteiro prontos: [[carrossel-parede-por-comodo]], [[carrossel-radier-em-etapas]] e [[carrossel-calendario-manutencao]].
 5. Oito vídeos propostos para abril, depois do lote 5 e do ok do Bruno para o tema.
 6. Cards do admin: 03, 05, 06, 11 a 14, 19, 20 e 23 guardam texto antigo. Combinar antes de trocar, porque parte já foi publicada entre setembro e novembro.
-7. Fotos do lote 1 para março: `li-19-a-casa-habitada` no post 19 (08/03) e `li-31-a-tripe-de-sondagem` no post 31 (25/03).
 
 ## Feito
 
 | Data | Entrega | Onde |
 |---|---|---|
+| 28/12 | Indexação dos 15 links do blog pedida pelo Bruno. | Search Console |
+| 28/12 | Site com um número só por assunto: garantia estrutural de 5 anos, obra até 50% mais rápida, vida útil de projeto de 50 anos, vento pela NBR 6123, custo de 18% a 50% acima da alvenaria. Saíram "100% satisfação", "zero entulho" e ">99% menos água" | PR 175, espera merge |
+| 28/12 | Focus conferido: 12,75% de 18/12 até o último dado, de 24/12. Post, vídeo e artigo de 30/12 ficam como estão | API do Banco Central |
+| 28/12 | Fotos dos posts de 08/03 e 25/03 recortadas do lote 1 | `capas/li-19-*`, `capas/li-31-*` |
 | 27/12 | Errata no ar no artigo de custo de 2026: 58 dias úteis calculados, sem acabamento | `dados/errata-custo-2026-dias-uteis.json` |
 | 27/12 | Terceiro sócio resolvido pela decisão de outubro: Gabriel Vidal saiu, Fábio Carvalho entrou como Diretor de Projetos ([[handoff-2026-10-27-claude-code]]). Textos do I9 e dos roteiros corrigidos | `I9-reserva.txt`, `roteiros-videos-institucionais.md` |
 | 26/12 | Lote 1: 20 imagens olhadas, oito trocadas nos posts de 04/01, 18/01, 01/02, 03/02, 05/02, 17/02, 19/02 e 22/02 | `capas/li-*-linkedin.jpg` |

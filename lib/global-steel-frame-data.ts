@@ -47,9 +47,11 @@ export interface SpeedRecord {
 
 export interface SustainabilityStat {
   icon: string;
-  stat: number;
-  suffix: string;
+  stat?: number;
+  suffix?: string;
   label: string;
+  /** Texto no lugar do número, quando não há dado com fonte */
+  text?: string;
 }
 
 export interface BrazilMarketYear {
@@ -349,7 +351,7 @@ export const STRIKING_FACTS: StrikingFact[] = [
 
 export const SUSTAINABILITY_STATS: SustainabilityStat[] = [
   { icon: "recycle", stat: 100, suffix: "%", label: "Aço reciclável infinitamente" },
-  { icon: "droplets", stat: 90, suffix: "%", label: "Menos água na obra" },
+  { icon: "droplets", text: "Obra seca", label: "Montagem sem argamassa e reboco" },
   { icon: "trash-2", stat: 90, suffix: "%", label: "Menos resíduos" },
 ];
 
