@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-23
-atualizado: 2026-12-27
+atualizado: 2026-12-30
 tags:
   - project/blog
   - project/linkedin
@@ -22,7 +22,7 @@ projeto: blog
 
 ## Agora
 
-Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site): nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
+Situação em 30/12/2026, com o PR 175 no ar (fotos de março e frases do site): nada pela metade do lado do Claude. Os 27 posts passaram no verificador, um a um e em conjunto, e os 15 links do blog respondem 200.
 
 | O quê | Onde está | Próximo passo |
 |---|---|---|
@@ -47,7 +47,7 @@ Situação em 28/12/2026 (as fotos de março vão no mesmo PR das frases do site
 - [ ] @bruno Passar ao engenheiro as perguntas abaixo. Os artigos foram ao ar sem as frases que não tinham fonte (carga três a quatro vezes menor e ordem de preço das lajes) #pendencia
 - [ ] @bruno Foto real de Limeira para o post de 03/02 (hoje sai com a maquete do lote 1); gravar V1 até 04/01 e V3 quando der #pendencia
 - [ ] @bruno Rodar o lote 4 no Codex para os três carrosséis novos #pendencia
-- [ ] @bruno Merge do PR 175, frases contraditórias do site #pendencia
+- [x] @bruno Merge do PR 175, feito em 30/12/2026; site no ar conferido #pendencia
 - [x] @bruno `/empresa`: "+23 projetos" e "+85 mil m²" são reais, confirmado pelo Bruno em 28/12/2026. São da trajetória dos fundadores, manter esse rótulo. #pendencia
 - [x] @bruno Frases sem fonte, trocadas em 28/12/2026 com o ok do Bruno, no PR 175: "Certificação ABNT" virou "Projeto conforme as normas ABNT" em `/orcamento`; "90% menos água" virou "Obra seca" na apresentação (slide `SlideGlobalLeaders` está desligado, não aparecia; se for religado, "90% menos resíduos" também está sem fonte); saíram os prazos fixos do FAQ (150 m² em 4 a 6 meses, comercial em 3 a 5) #pendencia
 - [ ] @bruno Contador ler `reforma-tributaria-empreitada-incorporacao` antes do post 28 #pendencia
@@ -86,7 +86,7 @@ Servem aos artigos de radier, comparativa de fundação e laje.
 | Data | Entrega | Onde |
 |---|---|---|
 | 28/12 | Indexação dos 15 links do blog pedida pelo Bruno. | Search Console |
-| 28/12 | Site com um número só por assunto: garantia estrutural de 5 anos, obra até 50% mais rápida, vida útil de projeto de 50 anos, vento pela NBR 6123, custo de 18% a 50% acima da alvenaria. Saíram "100% satisfação", "zero entulho" e ">99% menos água" | PR 175, espera merge |
+| 28/12 | Site com um número só por assunto: garantia estrutural de 5 anos, obra até 50% mais rápida, vida útil de projeto de 50 anos, vento pela NBR 6123, custo de 18% a 50% acima da alvenaria. Saíram "100% satisfação", "zero entulho" e ">99% menos água" | PR 175, no ar em 30/12 |
 | 28/12 | Focus conferido: 12,75% de 18/12 até o último dado, de 24/12. Post, vídeo e artigo de 30/12 ficam como estão | API do Banco Central |
 | 28/12 | Fotos dos posts de 08/03 e 25/03 recortadas do lote 1 | `capas/li-19-*`, `capas/li-31-*` |
 | 27/12 | Errata no ar no artigo de custo de 2026: 58 dias úteis calculados, sem acabamento | `dados/errata-custo-2026-dias-uteis.json` |
