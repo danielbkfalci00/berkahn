@@ -1,7 +1,7 @@
 ---
 tipo: meta
 criado: 2026-12-23
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 tags:
   - project/blog
   - project/linkedin
@@ -26,7 +26,7 @@ Situação em 30/12/2026, com o PR 175 no ar (fotos de março e frases do site):
 
 | O quê | Onde está | Próximo passo |
 |---|---|---|
-| LinkedIn de 28/12 a 26/02 | 27 posts em `entrega-linkedin/`, uma pasta por post com texto e mídia, e na [página privada](https://claude.ai/artifact/7iQSideZ5iqpPe9sp2aJPt) | Bruno agenda. O primeiro sai em 28/12 |
+| LinkedIn de 31/12 a 26/02 | 27 posts em `entrega-linkedin/`, uma pasta por post com texto e mídia, e na [página privada](https://claude.ai/artifact/7iQSideZ5iqpPe9sp2aJPt) | Bruno publica. Em 31/12 ele disse que nada tinha saído ainda; os três primeiros passam para 31/12, 01/01 e 02/01, e de 04/01 em diante segue o calendário |
 | Blog | tudo no ar, erratas aplicadas | indexação dos 15 links pedida pelo Bruno em 28/12; ver no Search Console em janeiro |
 | Próxima tarefa do Claude | nada antes de 11/01 sem o Bruno | Arquitecasa e CUB de dezembro, ver "Com data" |
 | Março | 14 posts com texto; faltam as gravações do I13, I14 e I15 e um nome real para o I12 | montar o pacote de março no fim de fevereiro, com os números novos |

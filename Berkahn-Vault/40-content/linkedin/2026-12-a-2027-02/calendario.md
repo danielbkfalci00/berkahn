@@ -3,7 +3,7 @@ tipo: documentacao
 criado: 2026-12-21
 atualizado: 2026-12-27
 tags: [project/linkedin, status/active]
-ai_summary: "Calendário do LinkedIn até 31/03/2027. De 28/12 a 26/02 são 27 posts com texto e mídia prontos, refeito em 25/12. Março segue com 14. Os artigos do blog planejados até março já estão no ar."
+ai_summary: "Calendário do LinkedIn até 31/03/2027. De 31/12 a 26/02 são 27 posts com texto e mídia prontos, refeito em 25/12. Março segue com 14. Os artigos do blog planejados até março já estão no ar."
 status: active
 projeto: linkedin
 ---
@@ -15,15 +15,15 @@ projeto: linkedin
 
 Refeito em 25/12/2026. O Bruno não publicou os posts de 21 a 23/12, então 03 e I1 passaram para a semana seguinte, 05 foi para 17/02 e o 10 para 26/02. O I2 virou reserva, porque dependia de foto e repetia o I1. O I9 virou reserva até os sócios gravarem. O 25 foi para 10/03, no lugar do I12. O I3 sai com foto e troca pelo vídeo se for gravado a tempo.
 
-## De 28/12 a 26/02, 27 posts prontos
+## De 31/12 a 26/02, 27 posts prontos
 
 Todos têm texto e mídia. A pasta `entrega-linkedin/` da worktree, fora do git, traz um diretório por post.
 
 | Data | Post | Tema | Formato |
 |---|---|---|---|
-| 28/12 seg | 03 | Cronograma da casa de 250 m² | carrossel PDF |
-| 29/12 ter | I1 | Fim de ano da Berkahn | 2 fotos |
-| 30/12 qua | 06 | Construir em 2027 vale a pena | vídeo |
+| 31/12 qui | 03 | Cronograma da casa de 250 m² | carrossel PDF |
+| 01/01 sex | I1 | Ano novo da Berkahn | 2 fotos |
+| 02/01 sáb | 06 | Construir em 2027 vale a pena | vídeo |
 | 04/01 seg | 07 | O que muda na construção em 2027 | foto |
 | 06/01 qua | I3 | Que empresa a gente quer ser | foto |
 | 08/01 sex | 14 | Calor e parede leve | vídeo |
