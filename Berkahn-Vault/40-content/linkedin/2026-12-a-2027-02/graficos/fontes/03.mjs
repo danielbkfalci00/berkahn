@@ -10,14 +10,13 @@ const fimVedacoes = fimMontagem + DIAS.vedacoes;
 
 // passo: bloco do carrossel em que a etapa entra
 const etapas = [
-  { nome: 'Radier', ini: 0, fim: DIAS.radier, passo: 1 },
-  { nome: 'Cura do concreto', ini: DIAS.radier, fim: fimCura, passo: 2 },
-  { nome: 'Fabricação dos painéis', ini: DIAS.radier, fim: fimCura, passo: 2 },
-  { nome: 'Montagem e cobertura', ini: fimCura, fim: fimMontagem, passo: 3 },
-  { nome: 'Vedações e instalações', ini: fimMontagem, fim: fimVedacoes, passo: 4 },
-  { nome: 'Acabamento', ini: fimVedacoes, fim: total, passo: 5 },
+  { nome: 'Radier', semanas: 'semana 1', ini: 0, fim: DIAS.radier, passo: 1 },
+  { nome: 'Cura do concreto', semanas: 'semanas 1 a 5', ini: DIAS.radier, fim: fimCura, passo: 2 },
+  { nome: 'Fabricação dos painéis', semanas: 'semanas 1 a 5', ini: DIAS.radier, fim: fimCura, passo: 2 },
+  { nome: 'Montagem e cobertura', semanas: 'semanas 5 a 13', ini: fimCura, fim: fimMontagem, passo: 3 },
+  { nome: 'Vedações e instalações', semanas: 'semanas 13 a 16', ini: fimMontagem, fim: fimVedacoes, passo: 4 },
+  { nome: 'Acabamento', semanas: 'semanas 16 a 29', ini: fimVedacoes, fim: total, passo: 5 },
 ];
-const marcos = [[1, DIAS.radier], [5, fimCura], [13, fimMontagem], [16, fimVedacoes], [29, total]];
 const pc = d => (d / total) * 100;
 
 const estado = (passo, atual) => {
@@ -25,11 +24,10 @@ const estado = (passo, atual) => {
   return passo < atual ? 'antes' : 'depois';
 };
 
-/** atual 0: tudo em preto. Senão, o bloco atual em preto, os anteriores em cinza e os próximos só na linha. */
-const cronograma = atual => `<div class="dir crono">${etapas.map(e => `<div class="etapa ${estado(e.passo, atual)}"><span>${e.nome}</span>
+/** atual 0: tudo em preto. Senão, o bloco atual em preto, os anteriores em cinza e os próximos em cinza claro. A semana fica na linha da própria etapa. */
+const cronograma = atual => `<div class="dir crono">${etapas.map(e => `<div class="etapa ${estado(e.passo, atual)}"><p><span>${e.nome}</span><b>${e.semanas}</b></p>
 <div><i style="left:${pc(e.ini)}%;width:${pc(e.fim - e.ini)}%"></i></div></div>`).join('')}
-<div class="eixo">${marcos.map(([s, d]) => `<b style="left:${pc(d)}%">${s}</b>`).join('')}</div>
-<p class="legenda">semanas depois do alvará</p></div>`;
+<p class="legenda">Semanas contadas a partir do alvará</p></div>`;
 
 const capa = readFileSync('Berkahn-Vault/40-content/linkedin/2026-12-a-2027-02/capas/03-carrossel-capa.jpg', 'base64');
 const perguntas = [
@@ -58,15 +56,13 @@ const slides = [
 
 const css = `
 .foto{position:absolute;right:0;top:0;width:1040px;height:1080px;object-fit:cover}
-.crono{top:130px}.etapa{height:106px}.etapa span{font-size:38px;font-weight:500;letter-spacing:-.03em}
-.etapa div{position:relative;height:20px;margin-top:8px}
-.etapa div:before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:#D9D6CC}
-.etapa i{position:absolute;top:0;bottom:0;background:#000}
-.antes span{color:#666}.antes i{background:#8C8C8C}.depois span{color:#8F8C84}.depois i{display:none}
-.eixo{position:relative;height:44px;margin-top:12px}
-.eixo b{position:absolute;transform:translateX(-50%);font-size:32px;font-weight:600;letter-spacing:-.03em}
-.eixo b:last-child{transform:translateX(-100%)}
-.legenda{font-size:27px;font-weight:500;color:#666;letter-spacing:-.01em}
+.crono{top:130px}.etapa{height:112px}
+.etapa p{display:flex;justify-content:space-between;align-items:baseline;font-size:38px;font-weight:500;letter-spacing:-.03em}
+.etapa b{font-size:34px;font-weight:600;letter-spacing:-.02em}
+.etapa div{position:relative;height:18px;margin-top:12px;background:#E9E6DD}
+.etapa i{position:absolute;top:0;bottom:0;min-width:18px;background:#000}
+.antes p{color:#666}.antes i{background:#8C8C8C}.depois p{color:#77746C}.depois i{background:#C9C5B9}
+.legenda{margin-top:0;font-size:28px;font-weight:500;color:#666;letter-spacing:-.01em}
 .perguntas{top:130px;list-style:none;padding:0}
 .perguntas li{font-size:43px;line-height:1.25;font-weight:500;letter-spacing:-.035em;padding-bottom:46px;margin-bottom:46px;border-bottom:2px solid #D9D6CC}`;
 
